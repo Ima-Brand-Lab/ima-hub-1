@@ -1,0 +1,30 @@
+{
+ "base": {
+  "enviando": {
+   "status": "Saving the request…",
+   "ocupado": true
+  },
+  "depois_de_4s": {
+   "status": "Saving the request…",
+   "ocupado": true
+  },
+  "pedidos_apos_reenvio": 1,
+  "reenvio_mesmo_id": null,
+  "pedidos_apos_alteracao": 1,
+  "alterado_ganha_id_novo": null
+ },
+ "c6": {
+  "enviando": {
+   "status": "Saving the request…",
+   "ocupado": true
+  },
+  "depois_de_4s": {
+   "status": "The request failed. Your answers are still here: try again.",
+   "ocupado": false
+  },
+  "pedidos_apos_reenvio": 2,
+  "reenvio_mesmo_id": true,
+  "pedidos_apos_alteracao": 3,
+  "alterado_ganha_id_novo": true
+ }
+}

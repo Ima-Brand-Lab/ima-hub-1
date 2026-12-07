@@ -1,0 +1,56 @@
+# Copia temporaria do site V04; build --seed --production (conteudo de content/, nao o banco do painel). 05/12/2026.
+total MB 20.27 241
+.mp4    n=  17     13729 KB
+.webp   n=  83      3677 KB
+.jpg    n=  17      1120 KB
+.html   n=  75      1094 KB  gzip=338 KB
+.css    n=  12        59 KB  gzip=19 KB
+.svg    n=  21        49 KB  gzip=20 KB
+.js     n=   7        39 KB  gzip=15 KB
+.xml    n=   6        24 KB  gzip=3 KB
+.json   n=   1         4 KB  gzip=1 KB
+.ico    n=   1         1 KB
+.txt    n=   1         0 KB
+maiores:
+     5291 KB assets/sayfold/b/video/film.mp4
+     2594 KB assets/sayfold/a/video/film.mp4
+     2058 KB assets/sayfold/b/video/ad.mp4
+     1167 KB assets/sayfold/a/video/ad.mp4
+      667 KB assets/ima/pattern-concentric.webp
+      501 KB assets/ima/pattern-waves.webp
+      301 KB assets/saas/firstlight-loop.mp4
+      286 KB assets/experiments/orbe-mobile-loop.mp4
+      237 KB assets/experiments/sayfold-signal-mobile-loop.mp4
+      231 KB assets/experiments/sayfold-onboarding-mobile-loop.mp4
+      216 KB assets/experiments/voltra-mobile-loop.mp4
+      213 KB assets/experiments/orbe-loop.mp4
+      203 KB assets/experiments/sayfold-signal-loop.mp4
+      201 KB assets/saas/duewell-loop.mp4
+      201 KB assets/saas/frontage-loop.mp4
+{'paginas': 75, 'img': 601, 'img_lazy': 466, 'img_sem_dim': 3, 'img_srcset': 0, 'script_src': 161, 'script_sem_defer': 4, 'pagina_pede__fonts': 70, 'pagina_google_fonts': 9, 'video': 110, 'preload': 137}
+hosts [('ima.example', 307), ('fonts.googleapis.com', 13), ('fonts.gstatic.com', 5)]
+{'font-face': 15, 'font-display': 11, 'content-visibility': 0, 'reduced-motion': 3}
+IntersectionObserver 7
+requestAnimationFrame 6
+visibilitychange 5
+debounce 0
+setTimeout 6
+fetch( 1
+AbortSignal 0
+AbortController 0
+disabled 4
+sendBeacon 1
+addEventListener("scroll 1
+addEventListener("resize 2
+
+65 arquivos sem citacao pelo nome, 3871 KB
+  667 assets/ima/pattern-concentric.webp
+  501 assets/ima/pattern-waves.webp
+  286 assets/experiments/orbe-mobile-loop.mp4
+  237 assets/experiments/sayfold-signal-mobile-loop.mp4
+  231 assets/experiments/sayfold-onboarding-mobile-loop.mp4
+  203 assets/experiments/sayfold-signal-loop.mp4
+  179 assets/experiments/sayfold-onboarding-loop.mp4
+  96 assets/saas/firstlight-loop.jpg
+  94 assets/saas/frontage-loop.jpg
+  84 assets/saas/duewell-loop.jpg

@@ -1,0 +1,20 @@
+{
+ "pagina": "cortes/index.html",
+ "tamanhos": [
+  "1440x900",
+  "390x844"
+ ],
+ "titulos_conferidos": 2,
+ "problemas": [
+  "1440x900: elemento fixo cobre controle: Pausar",
+  "1440x900: elemento fixo cobre texto: Pausar",
+  "1440x900: elemento fixo cobre controle: Agendar visita",
+  "1440x900: elemento fixo cobre texto: Agendar visita",
+  "1440x900: corte em \"ATENÇÃO À ÁREA\nÚNICA AÇÃO\" (376 pixels; passa 0px da tela)",
+  "390x844: elemento fixo cobre controle: Pausar",
+  "390x844: elemento fixo cobre texto: Pausar",
+  "390x844: elemento fixo cobre controle: Agendar visita",
+  "390x844: elemento fixo cobre texto: Agendar visita",
+  "390x844: corte em \"ATENÇÃO À ÁREA\nÚNICA AÇÃO\" (181 pixels; passa 0px da tela)"
+ ]
+}

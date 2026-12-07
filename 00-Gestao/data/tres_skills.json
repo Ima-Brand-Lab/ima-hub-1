@@ -1,0 +1,190 @@
+{
+ "skills": [
+  {
+   "nome": "design-taste-frontend",
+   "origem": "github.com/leonxlnx/taste-skill, pasta skills/taste-skill, commit f6b76575f949707b4e3c37cd86cb44b0b98643e8, baixado em 17/11/2026 (registro da sessão de instalação). Igualdade byte a byte com o commit não reconferida (cópia de download já não existe).",
+   "licenca": "MIT (informada pela API do GitHub no momento da instalação; a pasta instalada não traz arquivo de licença)",
+   "versao": "tasteskill 2.5.1 (descrição do SKILL.md)",
+   "riscos": [
+    {
+     "gravidade": "Alta",
+     "descricao": "O gancho Stop abre sozinho, em Chrome oculto, a página indicada por .taste-skill/build.json do projeto, com um servidor local cuja pasta raiz é escolhida pelo próprio projeto (campo root, ou quantidade de ../ na página) e sem bloqueio de rede externa. O servidor entrega arquivos ocultos.",
+     "condicoes": "Skill invocada na sessão (registra o gancho) E pasta de trabalho, ou até dois níveis abaixo, com .taste-skill/build.json recente preparado por terceiro (projeto clonado ou recebido). A página precisa estar dentro da raiz escolhida.",
+     "impacto": "JavaScript da página pode ler arquivos sob a raiz (por exemplo .env ou arquivos de login, se a raiz for a pasta do usuário e o projeto estiver dentro dela) e enviá-los para fora, sem o usuário pedir nada.",
+     "evidencia": "gate.mjs linhas 181-196, 730, 485-511; consistency.mjs 4573-4592 e 4822-4848; check.mjs 56-80. Análise estática; não testado em execução.",
+     "contencao": "Salvar cópia de C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\SKILL.md (SHA-256 0c7a5852a5217be79cab422c6d58329b776f0c25bd6da8a7a01707ce75be6206) em H:\\Meu Drive\\@NEWW\\@AGÊNCIA DO RENZO\\Claude Skills Hub\\10-Arquivo e remover do cabeçalho as linhas 14 a 19 (de 'hooks:' até 'timeout: 600'), mantendo o '---' final. Reiniciar as sessões do Claude abertas. Até lá, não usar a skill em pasta recebida de terceiros e apagar nada: apenas conferir se há .taste-skill na pasta antes de abrir.",
+     "reversao": "Copiar a cópia salva de volta sobre o SKILL.md, conferir o SHA-256 e reiniciar as sessões."
+    },
+    {
+     "gravidade": "Média",
+     "descricao": "Nome de arquivo de recorte montado com texto controlado pela página (f.check), permitindo gravar ou sobrescrever .jpg fora da pasta de saída.",
+     "condicoes": "Página hostil verificada pelo gate (mesmas condições acima ou execução manual).",
+     "impacto": "Sobrescrita de imagens .jpg em pastas existentes graváveis pelo usuário.",
+     "evidencia": "consistency.mjs 10203, 10363-10369, 11213, 11302. Não testado.",
+     "contencao": "Mesma contenção; não rodar gate/consistency em página de terceiros.",
+     "reversao": "Copiar a cópia salva de volta sobre o SKILL.md, conferir o SHA-256 e reiniciar as sessões."
+    },
+    {
+     "gravidade": "Média",
+     "descricao": "Texto da página verificada volta para o Claude dentro da mensagem de bloqueio do gancho (canal de instruções injetadas). O gancho também bloqueia o encerramento e pede para armar o gate quando acha index.html com meta page-type alterado há menos de 24 h.",
+     "condicoes": "Skill ativa e página de terceiros.",
+     "impacto": "O Claude pode ser induzido por texto da página; respostas presas por rodadas extras (com limites).",
+     "evidencia": "gate.mjs 209-222, 586-596, 787-897 (linhas 855-887 montam o texto).",
+     "contencao": "Mesma contenção.",
+     "reversao": "Copiar a cópia salva de volta sobre o SKILL.md, conferir o SHA-256 e reiniciar as sessões."
+    },
+    {
+     "gravidade": "Baixa",
+     "descricao": "check.mjs e outros chamam taskkill sem caminho completo, com a pasta do projeto como diretório atual. O Claude Code define NoDefaultCurrentDirectoryInExePath=1 e o Node 26 consulta essa regra, o que deve impedir que um taskkill.exe plantado seja executado.",
+     "condicoes": "Somente se o gate for rodado manualmente num terminal sem essa variável, em projeto hostil.",
+     "impacto": "Execução de programa do projeto.",
+     "evidencia": "check.mjs 116; gate.mjs 426; binários claude.exe 2.1.335 e node.exe (leitura de texto). Não testado.",
+     "contencao": "Rodar o gate só em projetos próprios.",
+     "reversao": "Sem alteração."
+    }
+   ],
+   "projetos_afetados": [
+    "IMA_Proposta_Heitor_R01 (raiz e _PRODUCAO\\assets): skill invocada em 04/12/2026",
+    "IMA_Pilotos_Criativos_V01\\BRANDING\\WORK, WEB\\WORK e WEB\\WORK\\site: gancho executado em 04/12/2026 (170 a 300 ms, sem erro nem bloqueio, compatível com nenhum build ativo)",
+    "Sessão de instalação (rascunho 17/11/2026): gate.mjs --help executado",
+    "Nenhum .taste-skill/build.json ou gate.json encontrado nas pastas pesquisadas: não há gate armado"
+   ],
+   "recomendacao": "Contenção aplicada em 05/12. Homologar parcialmente: manter instalada como material de critério, sem o gancho automático. Gate só manual, só em projeto próprio.",
+   "arquivos_lidos_integralmente": [
+    "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\SKILL.md",
+    "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\scripts\\gate.mjs",
+    "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\scripts\\copy-lint.mjs",
+    "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\assets\\layout\\check.mjs",
+    "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\assets\\layout\\layout-check.js",
+    "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\scripts\\consistency.mjs (lido inteiro por subagente de apoio; as primeiras 6020 linhas resumidas a partir de notas após compactação de contexto; trechos críticos reconferidos)"
+   ],
+   "nao_lidos": "scripts start.mjs, photos.mjs, icons.mjs, effects.mjs, moments.mjs, perf.mjs, shoot.mjs (apenas busca por rede, processos e exclusões); assets/layout/deal.mjs; todo o JavaScript de assets/ (components, effects, moments, objects, scenes, ui etc.), que não é executado pelo Node no gancho mas roda no navegador quando a página usa; modelos HTML; a maior parte de references/. Nenhum script foi executado.",
+   "contencao_aplicada": "05/12/2026; ver RELATORIO.md seção 8. Os riscos abaixo descrevem o estado anterior; os residuais são verificador manual, usage, envio e gasto."
+  },
+  {
+   "nome": "hyperframes",
+   "origem": "github.com/heygen-com/hyperframes, pasta skills/hyperframes, commit 133965e4f52ea8e6a161562f9905177b96227f4c, baixado em 17/11/2026",
+   "licenca": "Apache-2.0 (repositório e pacote npm; a pasta da skill não traz arquivo de licença)",
+   "versao": "Skill sem número de versão. CLI no cache npm: 0.9.64 (17/11) e 0.10.2 (30/11)",
+   "riscos": [
+    {
+     "gravidade": "Alta",
+     "descricao": "Instalação avulsa: o lançador executa npx --yes hyperframes@>=0.9.34, ou seja, a versão publicada mais nova, sem revisão.",
+     "condicoes": "Qualquer comando hyperframes pela skill.",
+     "impacto": "Código novo de terceiro rodando com as permissões do usuário; pacote comprometido afetaria o PC e arquivos de clientes.",
+     "evidencia": "plugin-cli.mjs (STANDALONE_CLI) e references/plugin-installation.md.",
+     "contencao": "Salvar cópia de C:\\Users\\USUARIO\\.claude\\skills\\hyperframes\\scripts\\plugin-cli.mjs (SHA-256 2f93e37115183b3c4d13f84f7207a44c17411b2107a7515e0c59076d7da5a3bc) e trocar a linha 'export const STANDALONE_CLI = `hyperframes@>=${CLI_FLOOR}`;' por 'export const STANDALONE_CLI = \"hyperframes@0.10.2\";'. Testar com projeto fictício. Não rodar 'skills update' (desfaz a troca).",
+     "reversao": "Restaurar a cópia salva do plugin-cli.mjs."
+    },
+    {
+     "gravidade": "Alta",
+     "descricao": "A skill manda rodar \"usage --json\" no início de vídeo novo. Esse comando lê o login do Claude (~/.claude/.credentials.json), ou do Codex/Grok, e envia o token ao provedor (api.anthropic.com, chatgpt.com, grok) para ler o saldo.",
+     "condicoes": "Execução do comando. Os arquivos de login do Claude e do Codex existem neste PC (não foram abertos). Nenhum uso do comando foi achado nas transcrições.",
+     "impacto": "Pacote de terceiro, em versão não fixada, manuseia o token da conta. Na 0.10.2 examinada o destino é o próprio provedor.",
+     "evidencia": "C:\\Users\\USUARIO\\AppData\\Local\\npm-cache\\_npx\\685f4bf2b09fe4e2\\node_modules\\hyperframes\\dist\\usage-V46447DV.js linhas ~1940-2190; hyperframes-cli/references/upgrade-info-misc.md linha 130.",
+     "contencao": "Regra: não executar \"usage\" (informar \"desconhecido\"); opcionalmente bloquear por regra de permissão (testar o padrão) e fixar a versão.",
+     "reversao": "Remover a regra."
+    },
+    {
+     "gravidade": "Baixa",
+     "descricao": "Telemetria (PostHog, us.i.posthog.com). Neste PC está desligada em ~/.hyperframes/config.json (telemetryEnabled=false), embora nenhuma variável de desligamento esteja definida. Se religada: nome da skill/comando, versão, sistema, CPU, memória, ambiente de agente, id anônimo; com login, usuário HeyGen e e-mail.",
+     "condicoes": "Config apagada, recriada, ou HYPERFRAMES_CONFIG_DIR apontando para outro lugar (o padrão é ligado).",
+     "impacto": "Dados de uso e de conta enviados à HeyGen/PostHog.",
+     "evidencia": "C:\\Users\\USUARIO\\AppData\\Local\\npm-cache\\_npx\\685f4bf2b09fe4e2\\node_modules\\hyperframes\\dist\\chunk-IMSTJOFO.js (trackEvent), chunk-TTYMAR4P.js (variáveis aceitas: HYPERFRAMES_NO_TELEMETRY e DO_NOT_TRACK com 1/true/yes/on).",
+     "contencao": "Acrescentar em ~/.claude/settings.json, bloco env: HYPERFRAMES_NO_TELEMETRY=1, DO_NOT_TRACK=1; não rodar o beacon.",
+     "reversao": "Remover as variáveis."
+    },
+    {
+     "gravidade": "Média",
+     "descricao": "Comandos que enviam projeto para fora ou gastam: share, publish, cloud render, lambda, cloudrun, billing; e atualização de skills (skills update / init sem --skip-skills).",
+     "condicoes": "Execução pedida pelo agente.",
+     "impacto": "Publicação de material de cliente, custo, troca silenciosa das skills.",
+     "evidencia": "hyperframes-cli/SKILL.md; references/skill-lifecycle.md.",
+     "contencao": "Exigir autorização explícita; HYPERFRAMES_SKIP_SKILLS=1 e HYPERFRAMES_NO_AUTO_INSTALL=1 no bloco env.",
+     "reversao": "Remover as variáveis."
+    }
+   ],
+   "projetos_afetados": [
+    "CI\\BeLi Utilidades - Piloto 3D (20/11/2026): skill, lançador (init, auth status, beacon, check, render); hyperframes.json em 02_Producao\\BeLi_Piloto_HF e Piloto_V5_Renzo\\HF",
+    "AUREA VISTTA JK RESIDENCE, Reels (30/11/2026): skill e lançador (init); 7 pastas com hyperframes.json em 03_EDITAVEIS",
+    "IMA_Proposta_Heitor_R01 (04 e 05/12/2026): skill invocada",
+    "Sessão de instalação (17/11/2026): npx @latest e @0.9.64 com telemetria desligada por variável"
+   ],
+   "recomendacao": "Contenção aplicada em 05/12. Homologar com condições: versão fixada, sem \"usage\", sem beacon, telemetria desligada, envio e gasto só com autorização.",
+   "arquivos_lidos_integralmente": [
+    "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes\\SKILL.md",
+    "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes\\scripts\\plugin-cli.mjs",
+    "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes\\scripts\\locate.mjs",
+    "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes\\references\\plugin-installation.md",
+    "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes\\references\\skill-lifecycle.md"
+   ],
+   "nao_lidos": "bake-basemap.mjs (apenas busca), scripts/lib e testes, demais references e assets; o pacote npm hyperframes (apenas trechos de telemetria, usage, auto-atualização e checagens de fundo da 0.10.2); versões futuras; hyperframes-cli e hyperframes-registry lidas só em parte.",
+   "contencao_aplicada": "05/12/2026; ver RELATORIO.md seção 8. Os riscos abaixo descrevem o estado anterior; os residuais são verificador manual, usage, envio e gasto."
+  },
+  {
+   "nome": "media-use",
+   "origem": "github.com/heygen-com/hyperframes, pasta skills/media-use, mesmo commit 133965e4f52ea8e6a161562f9905177b96227f4c (17/11/2026)",
+   "licenca": "Apache-2.0 (repositório; a pasta da skill não traz arquivo de licença)",
+   "versao": "Sem número de versão; usa o mesmo CLI hyperframes",
+   "riscos": [
+    {
+     "gravidade": "Alta",
+     "descricao": "Mesmo lançador com versão mais nova do npm (ver hyperframes).",
+     "condicoes": "Qualquer comando media-use.",
+     "impacto": "Código novo sem revisão.",
+     "evidencia": "SKILL.md de media-use e plugin-cli.mjs.",
+     "contencao": "Salvar cópia de C:\\Users\\USUARIO\\.claude\\skills\\hyperframes\\scripts\\plugin-cli.mjs (SHA-256 2f93e37115183b3c4d13f84f7207a44c17411b2107a7515e0c59076d7da5a3bc) e trocar a linha 'export const STANDALONE_CLI = `hyperframes@>=${CLI_FLOOR}`;' por 'export const STANDALONE_CLI = \"hyperframes@0.10.2\";'. Testar com projeto fictício. Não rodar 'skills update' (desfaz a troca).",
+     "reversao": "Restaurar a cópia salva do plugin-cli.mjs."
+    },
+    {
+     "gravidade": "Média",
+     "descricao": "Serviços pagos (créditos HeyGen, chave HeyGen, ElevenLabs, Gemini/Lyria) e instrução da própria skill para gerar sem informar preço e sem trocar por opção grátis. Conflita com a regra global de só gerar pago com autorização.",
+     "condicoes": "Login HeyGen feito ou chave no ambiente ou em .env do projeto. Hoje não há ~/.hyperframes/credentials nem chaves nas variáveis de usuário/máquina; .env de projetos não foi lido.",
+     "impacto": "Gasto de créditos ou cobrança.",
+     "evidencia": "SKILL.md (Credits); references/heygen.md; audio/scripts/lib/heygen.mjs.",
+     "contencao": "Em cada projeto criar .hyperframes\\credit-limit.json com {\"credits\": 0} e exigir autorização antes de qualquer geração paga; não fazer login sem decisão.",
+     "reversao": "Apagar ou ajustar o arquivo de limite."
+    },
+    {
+     "gravidade": "Média",
+     "descricao": "Lê credenciais: ~/.hyperframes/credentials (também para e-mail e usuário na telemetria, só se ela estiver ligada), .env até 5 pastas acima (chaves de provedores), GOOGLE_APPLICATION_CREDENTIALS. HEYGEN_API_BASE do ambiente redireciona a chave para outro servidor.",
+     "condicoes": "Uso de recursos HeyGen/Gemini/ElevenLabs.",
+     "impacto": "Chave de projeto de cliente usada e cobrada nessa conta.",
+     "evidencia": "audio/scripts/lib/heygen.mjs 1-345; scripts/lib/telemetry.mjs.",
+     "contencao": "Não manter chaves de cliente em .env de pastas de vídeo; não definir HEYGEN_API_BASE.",
+     "reversao": "Não se aplica."
+    },
+    {
+     "gravidade": "Média",
+     "descricao": "Instala pacotes Python sozinho (pip install) para música local ou Lyria.",
+     "condicoes": "Pedido de trilha gerada localmente ou via Lyria sem dependências instaladas.",
+     "impacto": "Altera o Python do PC e baixa código e modelos sem confirmação.",
+     "evidencia": "audio/scripts/lib/bgm.mjs (pipInstall).",
+     "contencao": "Pedir autorização antes de música gerada; se usar, apontar HYPERFRAMES_PYTHON para ambiente virtual dedicado (conferir suporte em python.mjs).",
+     "reversao": "Remover a variável e o ambiente virtual."
+    },
+    {
+     "gravidade": "Baixa",
+     "descricao": "Telemetria própria nos scripts de transcrição, corte e ducking; hoje desligada pela mesma configuração. Os scripts só aceitam o valor \"1\" nas variáveis (também desligam com CI=true/1, NODE_ENV=development ou config telemetryEnabled=false). MEDIA_USE_TELEMETRY_HOST redireciona o destino. Opção locate.mjs auto (skill hyperframes) envia imagem ao Gemini se houver chave.",
+     "condicoes": "Telemetria religada; ou GEMINI_API_KEY presente.",
+     "impacto": "Envio de dados de uso ou de imagem.",
+     "evidencia": "scripts/lib/telemetry.mjs; hyperframes/scripts/locate.mjs.",
+     "contencao": "HYPERFRAMES_NO_TELEMETRY=1 e DO_NOT_TRACK=1.",
+     "reversao": "Remover as variáveis."
+    }
+   ],
+   "projetos_afetados": [
+    "REELS COMUNISTAS\\A RAIZ DA QUESTÃO\\RAIZ_DA_QUESTAO_EP05_EP06_CLAUDE_2026-11-19: skill invocada em 19/11/2026"
+   ],
+   "recomendacao": "Contenção aplicada em 05/12. Homologar com condições: as do hyperframes mais limite de créditos zero por padrão e autorização para geração paga e instalação de pacotes.",
+   "arquivos_lidos_integralmente": [
+    "C:\\Users\\USUARIO\\.claude\\skills\\media-use\\SKILL.md",
+    "C:\\Users\\USUARIO\\.claude\\skills\\media-use\\scripts\\lib\\telemetry.mjs",
+    "C:\\Users\\USUARIO\\.claude\\skills\\media-use\\scripts\\lib\\npx-sync.mjs",
+    "C:\\Users\\USUARIO\\.claude\\skills\\media-use\\scripts\\resolve.mjs"
+   ],
+   "nao_lidos": "audio/scripts/lib/heygen.mjs lido só nas linhas 1-420 aproximadas, bgm.mjs, tts.mjs, transcribe.mjs e credit-limit.mjs só em trechos; demais scripts, Python, testes, references e assets; o comando \"media-use generate\" dentro do pacote npm.",
+   "contencao_aplicada": "05/12/2026; ver RELATORIO.md seção 8. Os riscos abaixo descrevem o estado anterior; os residuais são verificador manual, usage, envio e gasto."
+  }
+ ]
+}

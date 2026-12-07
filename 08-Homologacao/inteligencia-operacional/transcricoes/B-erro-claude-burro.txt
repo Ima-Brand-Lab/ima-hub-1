@@ -1,0 +1,12 @@
+[000.0-003.9] Quanto mais tempo você passa falando com o Cloud numa sessão, mais burro ele fica.
+[004.1-007.8] Isso porque existe um gráfico de token e eficiência do Cloud.
+[007.9-011.9] Quanto mais tokens de contexto você provê para o Cloud no início, mais eficiente ele fica.
+[011.9-015.5] Mas depois de um tempo, a maior parte é só poluição e ele acaba se perdendo.
+[015.6-019.6] E se você utilizar o comando de compactar a conversa, isso não vai resolver.
+[020.0-024.6] Porque ele só reduz o tamanho da conversa e acaba ficando as coisas boas e as coisas ruins.
+[024.6-029.8] Então o que você deve fazer é limpar a conversa utilizando o comando barra clear.
+[030.0-033.5] Mas antes disso, pede para o Cloud gerar um documento de handoff.
+[033.7-038.2] Você vai pedir para o Cloud criar esse documento com o objetivo do projeto que você quer construir,
+[038.5-042.7] o estado atual do projeto, quais foram os erros e quais foram os acertos.
+[043.0-048.8] Então você pega esse documento de handoff, inicia uma nova sessão e pode construir economizando seus tokens.
+[048.8-054.3] Se quiser o prompt exato para criar esse documento de handoff, me segue e comenta handoff que eu te entrego agora.

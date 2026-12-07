@@ -1,0 +1,24 @@
+{
+ "comando": "codex debug prompt-input (nao chama o modelo)",
+ "codex_cli": "0.167.0-alpha.4.1",
+ "codex_home": "isolado",
+ "skills_listadas": [
+  "imagegen",
+  "openai-docs",
+  "skill-creator",
+  "skill-installer",
+  "emil-design-eng",
+  "ima-continuidade",
+  "ima-metodo-web",
+  "ima-publicacao-web",
+  "ima-qa-web",
+  "ima-rastreamento-privacidade",
+  "ima-referencias-psd",
+  "ui-animation",
+  "web-design-guidelines"
+ ],
+ "agents_md_carregado": true,
+ "agente_revisor_visual_listado": true,
+ "frontend_design_fora_da_lista_implicita": true,
+ "caracteres_do_contexto_inicial": 58414
+}

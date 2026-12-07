@@ -1,0 +1,7 @@
+{
+ "destino": "D:\\HUB_PRESERVACAO",
+ "profundidade_projetos": 4,
+ "raizes_extras": [],
+ "portatil_incluir": ["*.md", "00-Gestao/tools/*.py", "00-Gestao/tools/*.json", "00-Gestao/painel/template.html", "00-Gestao/painel/v4.js", "07-Base-de-Conhecimento/Playbooks/*.md", "07-Base-de-Conhecimento/Submissoes/*.md"],
+ "portatil_marcas_de_confidencial": ["Ímã", "IMA_", "Urban Garden", "Ética", "Flex ON", "Toca do Leão", "Heitor", "Vistta", "Mapila", "Aurea", "B3 Hotels", "BeLi", "Banana Menina", "Pluri", "Places OS"]
+}

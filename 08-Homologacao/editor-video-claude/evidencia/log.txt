@@ -1,0 +1,27 @@
+Python: 3.13.17
+ffmpeg: C:\Users\USUARIO\AppData\Local\Microsoft\WinGet\Links\ffmpeg.EXE
+ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+ffprobe: C:\Users\USUARIO\AppData\Local\Microsoft\WinGet\Links\ffprobe.EXE
+ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers
+Remotion: opcional e separado. Para motions avançados, instalar Node.js e a skill oficial do Remotion.
+--- montagem
+Preparando cena 1/3: a.png
+Preparando cena 2/3: b.png
+Preparando cena 3/3: c.mp4
+Montando transições...
+Adicionando trilha...
+Pronto: C:\Users\USUARIO\AppData\Local\Temp\claude\s\900948078850\scratchpad\teste-editor\resultado.mp4 (3.90 s)
+Atenção: este montador prioriza B-roll, silencia áudios originais dos clipes e não faz transcrição.
+exit 0
+--- ffprobe
+codec_name=h264
+width=360
+height=640
+r_frame_rate=30/1
+codec_name=aac
+r_frame_rate=0/0
+duration=3.900000
+--- repetir (deve recusar sobrescrever)
+usage: montar_video.py [-h] roteiro
+montar_video.py: error: A saída já existe: C:\Users\USUARIO\AppData\Local\Temp\claude\s\900948078850\scratchpad\teste-editor\resultado.mp4. Altere o nome para preservar o arquivo.
+exit 2

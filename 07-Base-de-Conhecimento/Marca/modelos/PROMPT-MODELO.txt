@@ -1,0 +1,9 @@
+Execute a demanda de marca desta pasta. A pasta atual é a raiz da demanda.
+
+1. Leia, nesta ordem: 00_INICIO.md (se existir), BRIEFING.md, a ficha de referências do segmento indicada no briefing, e as entregas de régua citadas no briefing (somente leitura).
+2. Se o escopo não estiver claro, faça UMA pergunta listando os módulos; sem resposta, siga a entrega completa.
+3. Abra as referências visuais de verdade e registre o que viu. Se não conseguir abrir, declare a lacuna.
+4. Execute a Fase A: três territórios visuais reais, comparáveis, com vetores e duas aplicações cada. PARE no Gate A com recomendação e aguarde aprovação humana. Não avance sozinho.
+5. Aproveite só as skills e ferramentas que resolvem a tarefa, com evidência de uso. Não acione tudo. Sem instalação global, sem gasto, sem publicar, sem enviar.
+6. Registre STATUS, DECISIONS, SKILLS_USO, QA e README_ENTREGA na pasta. Confira os arquivos salvos antes de dizer que terminou.
+7. Não confunda plano com execução. Comece agora.

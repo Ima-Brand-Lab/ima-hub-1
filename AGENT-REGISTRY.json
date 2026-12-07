@@ -1,0 +1,457 @@
+{
+ "gerado_em": "2026-12-05T14:15:42",
+ "gerado_por": "00-Gestao/tools/registries.py (não editar à mão)",
+ "agentes": [
+  {
+   "nome": "Atlas",
+   "sistema": "Places OS",
+   "funcao": "Coordenação e pré-produção",
+   "evidencia": "places_os/atlas.py, gateway.py; reports/COMPETENCIAS.json",
+   "competencias_recomendadas_pelo_hub": [
+    "completude de briefing",
+    "entregáveis verificáveis e critérios mensuráveis",
+    "conferência de dados comerciais",
+    "retomada"
+   ],
+   "autoridade": "Places OS; o Hub só recomenda"
+  },
+  {
+   "nome": "Apolo",
+   "sistema": "Places OS",
+   "funcao": "Direção de arte",
+   "evidencia": "places_os/apolo.py; pareceres 8,2 e 8,4 corrigir",
+   "competencias_recomendadas_pelo_hub": [
+    "inventário de identidade",
+    "curadoria de referências",
+    "direção criativa justificada",
+    "crítica visual",
+    "DESIGN.md"
+   ],
+   "autoridade": "Places OS; o Hub só recomenda"
+  },
+  {
+   "nome": "Íris",
+   "sistema": "Places OS",
+   "funcao": "Design e produção gráfica",
+   "evidencia": "places_os/derivacao.py, pilot.py; FASE3_2.md; FASE5_7A.md",
+   "competencias_recomendadas_pelo_hub": [
+    "operações Adobe",
+    "tipografia e composição",
+    "tratamento fotográfico fiel",
+    "fechamento e pré-voo",
+    "autocrítica sobre prova renderizada"
+   ],
+   "autoridade": "Places OS; o Hub só recomenda"
+  },
+  {
+   "nome": "Hermes",
+   "sistema": "Places OS",
+   "funcao": "Gateway de auditoria (código, sem IA)",
+   "evidencia": "places_os/hermes.py",
+   "competencias_recomendadas_pelo_hub": [
+    "empacotamento e hash",
+    "pré-voo",
+    "comparação de texto",
+    "pacote cego"
+   ],
+   "autoridade": "Places OS; o Hub só recomenda"
+  },
+  {
+   "nome": "Atena",
+   "sistema": "Places OS",
+   "funcao": "Auditoria independente externa (ChatGPT, manual)",
+   "evidencia": "docs/ATENA.md; homologação não executada",
+   "competencias_recomendadas_pelo_hub": [
+    "rubrica calibrada",
+    "auditoria integrada",
+    "legibilidade e contraste",
+    "separar erro, sugestão e pendência"
+   ],
+   "autoridade": "Places OS; o Hub só recomenda"
+  },
+  {
+   "nome": "Orfeu",
+   "sistema": "Places OS",
+   "funcao": "Audiovisual (não ativado)",
+   "evidencia": "01_AGENTS; roteamento.py",
+   "competencias_recomendadas_pelo_hub": [
+    "montagem e motion",
+    "áudio",
+    "QA do render"
+   ],
+   "autoridade": "Places OS; o Hub só recomenda"
+  },
+  {
+   "nome": "Dédalo",
+   "sistema": "Places OS",
+   "funcao": "Web e automação (não ativado)",
+   "evidencia": "01_AGENTS; docs/PLANEJAMENTO_ESPECIALISTAS.md",
+   "competencias_recomendadas_pelo_hub": [
+    "segurança e testes",
+    "acessibilidade e privacidade",
+    "frontend",
+    "endurecimento da ponte"
+   ],
+   "autoridade": "Places OS; o Hub só recomenda"
+  },
+  {
+   "nome": "Clio",
+   "sistema": "Places OS",
+   "funcao": "Redação sob demanda (standby)",
+   "evidencia": "01_AGENTS; POLITICA_MODELOS.json",
+   "competencias_recomendadas_pelo_hub": [
+    "redação e voz de marca",
+    "revisão em português quando pedida"
+   ],
+   "autoridade": "Places OS; o Hub só recomenda"
+  },
+  {
+   "nome": "icon-creator:icon-designer",
+   "sistema": "plugin da conta Claude",
+   "funcao": "",
+   "evidencia": "manifesto do plugin",
+   "estado": "disponível"
+  },
+  {
+   "nome": "auditor.md",
+   "sistema": "Agency OS",
+   "funcao": "Auditor independente de qualidade — ID: `auditor` | Fase: piloto | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\auditor.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "comercial.md",
+   "sistema": "Agency OS",
+   "funcao": "Inteligência comercial / Inva — ID: `comercial` | Fase: futuro | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\comercial.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "coordenador.md",
+   "sistema": "Agency OS",
+   "funcao": "Coordenador operacional — ID: `coordenador` | Fase: piloto | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\coordenador.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "designer.md",
+   "sistema": "Agency OS",
+   "funcao": "Designer / produtor — ID: `designer` | Fase: piloto | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\designer.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "direcao-arte.md",
+   "sistema": "Agency OS",
+   "funcao": "Diretor de arte — ID: `direcao-arte` | Fase: futuro | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\direcao-arte.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "engenharia.md",
+   "sistema": "Agency OS",
+   "funcao": "Engenheiro de automação — ID: `engenharia` | Fase: futuro | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\engenharia.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "pesquisa.md",
+   "sistema": "Agency OS",
+   "funcao": "Pesquisa e inteligência — ID: `pesquisa` | Fase: futuro | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\pesquisa.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "planejamento.md",
+   "sistema": "Agency OS",
+   "funcao": "Planejamento estratégico — ID: `planejamento` | Fase: futuro | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\planejamento.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "redator.md",
+   "sistema": "Agency OS",
+   "funcao": "Redação e roteiros — ID: `redator` | Fase: futuro | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\redator.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "video.md",
+   "sistema": "Agency OS",
+   "funcao": "Editor de vídeo e motion — ID: `video` | Fase: futuro | Status: PROPOSTO",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\perfis\\video.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "coordenador.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\coordenador.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "designer.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\designer.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "auditor.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\auditor.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "planejamento.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\planejamento.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "pesquisa.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\pesquisa.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "redator.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\redator.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "direcao-arte.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\direcao-arte.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "video.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\video.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "engenharia.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\engenharia.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "comercial.md",
+   "sistema": "Agency OS",
+   "funcao": "Governança comum — baseline para homologação — O operador humano define escopo, estratégia, mudanças de direção, condições comerciais e entrega externa. Use dados oficiais vigentes e aprovações rastre",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\compilados\\comercial.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "coordenador.md",
+   "sistema": "Agency OS",
+   "funcao": "Coordenador — instrução profissional V2 — Use o perfil base em `agentes/perfis/coordenador.md` e estas regras adicionais.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\v2\\coordenador.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "designer.md",
+   "sistema": "Agency OS",
+   "funcao": "Designer — instrução profissional V2 — Use o perfil base em `agentes/perfis/designer.md` e estas regras adicionais.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\v2\\designer.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "auditor.md",
+   "sistema": "Agency OS",
+   "funcao": "Auditor — instrução profissional V2 — Use o perfil base em `agentes/perfis/auditor.md` e estas regras adicionais.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\v2\\auditor.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "video.md",
+   "sistema": "Agency OS",
+   "funcao": "Vídeo — instrução profissional V2 — Use o perfil base em `agentes/perfis/video.md` e estas regras adicionais.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\v2\\video.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "arquiteto.md",
+   "sistema": "Agency OS",
+   "funcao": "Arquiteto de Inteligência Artificial — instrução profissional V2 — Você mantém a inteligência operacional do AGENCY OS. Consulte o repositório central, os artefatos reais, os scripts preservados, os r",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\v2\\arquiteto.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "pesquisador.md",
+   "sistema": "Agency OS",
+   "funcao": "Pesquisador e Inteligência — instrução profissional V2 — Use o pacote de produção do Coordenador e consulte o ClickUp conectado quando a",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\AGENCY_OS\\AGENCY_OS\\agentes\\v2\\pesquisador.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "brand",
+   "sistema": "Flex ON",
+   "funcao": "Executa a frente Branding do Growth Pitch Lab com entregas verificáveis e sem publicação.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\@VISTTO\\FLEX ON - Growth Pitch Lab\\.claude\\agents\\brand.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "commercial",
+   "sistema": "Flex ON",
+   "funcao": "Executa a frente Commercial do Growth Pitch Lab com entregas verificáveis e sem publicação.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\@VISTTO\\FLEX ON - Growth Pitch Lab\\.claude\\agents\\commercial.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "creative",
+   "sistema": "Flex ON",
+   "funcao": "Executa a frente Creative + Flow do Growth Pitch Lab com entregas verificáveis e sem publicação.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\@VISTTO\\FLEX ON - Growth Pitch Lab\\.claude\\agents\\creative.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "growth",
+   "sistema": "Flex ON",
+   "funcao": "Executa a frente Growth do Growth Pitch Lab com entregas verificáveis e sem publicação.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\@VISTTO\\FLEX ON - Growth Pitch Lab\\.claude\\agents\\growth.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "motion",
+   "sistema": "Flex ON",
+   "funcao": "Executa a frente Motion do Growth Pitch Lab com entregas verificáveis e sem publicação.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\@VISTTO\\FLEX ON - Growth Pitch Lab\\.claude\\agents\\motion.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "pitch",
+   "sistema": "Flex ON",
+   "funcao": "Executa a frente Video pitch do Growth Pitch Lab com entregas verificáveis e sem publicação.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\@VISTTO\\FLEX ON - Growth Pitch Lab\\.claude\\agents\\pitch.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "qa-playbook",
+   "sistema": "Flex ON",
+   "funcao": "Executa a frente QA + Playbook do Growth Pitch Lab com entregas verificáveis e sem publicação.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\@VISTTO\\FLEX ON - Growth Pitch Lab\\.claude\\agents\\qa-playbook.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "research",
+   "sistema": "Flex ON",
+   "funcao": "Executa a frente Research do Growth Pitch Lab com entregas verificáveis e sem publicação.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\@VISTTO\\FLEX ON - Growth Pitch Lab\\.claude\\agents\\research.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "web",
+   "sistema": "Flex ON",
+   "funcao": "Executa a frente Web do Growth Pitch Lab com entregas verificáveis e sem publicação.",
+   "evidencia": "H:\\Meu Drive\\@NEWW\\@VISTTO\\FLEX ON - Growth Pitch Lab\\.claude\\agents\\web.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "editor-audiovisual",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Produza reels e valide reprodução.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\agents\\editor-audiovisual.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "auditor-visual",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Audite arquivos de outro produtor; reporte e reteste falhas.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\agents\\auditor-visual.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "diretor-de-arte",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Associe cada peça a uma matriz e imagem; mantenha identidade.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\agents\\diretor-de-arte.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "especialista-imagem",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Selecione fotos e humanize somente quando necessário.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\agents\\especialista-imagem.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "pesquisador-visual",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Investigue matrizes e ativos; não modifique originais.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\agents\\pesquisador-visual.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "especialista-photoshop",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Produza nativos PSD e exportações; verifique no Photoshop.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\agents\\especialista-photoshop.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "editor-audiovisual",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Produza reels e valide reprodução.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\agents\\editor-audiovisual.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "especialista-photoshop",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Produza nativos PSD e exportações; verifique no Photoshop.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\agents\\especialista-photoshop.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "diretor-de-arte",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Associe cada peça a uma matriz e imagem; mantenha identidade.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\agents\\diretor-de-arte.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "especialista-imagem",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Selecione fotos e humanize somente quando necessário.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\agents\\especialista-imagem.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "pesquisador-visual",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Investigue matrizes e ativos; não modifique originais.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\agents\\pesquisador-visual.md",
+   "estado": "definição encontrada; execução não comprovada"
+  },
+  {
+   "nome": "auditor-visual",
+   "sistema": "Cliente: B3 Hotels",
+   "funcao": "Audite arquivos de outro produtor; reporte e reteste falhas.",
+   "evidencia": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\agents\\auditor-visual.md",
+   "estado": "definição encontrada; execução não comprovada"
+  }
+ ],
+ "subagentes_disparados_por_pasta_de_sessao": {
+  "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 31,
+  "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO-Claude-Skills-Hub": 18,
+  "H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab": 8,
+  "H--Meu-Drive--NEWW-CI-Places--Home-office---PLURI--m----Prospec--o-de-branding": 5,
+  "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO": 4,
+  "I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-URBAN-GARDEN-LAB-CRIATIVO": 2,
+  "H--Meu-Drive--REELS-COMUNISTAS-A-RAIZ-DA-QUEST-O-RAIZ-DA-QUESTAO-EP05-EP06-CLAUDE-2026-11-19": 1,
+  "I--Drives-compartilhados-01-2026-CRIA--O-AUREA-VISTTA-JK-RESIDENCE-17tvpaud4r1-Vistta-JK---Produ--o-de-Criativos-em-Reels---Tr-fego-Pago": 1,
+  "I--Drives-compartilhados-01-2026-CRIA--O-EXPAND-O-SIS-DA-AMAZ-NIA-17tvpau3rvt-Praia-do-Agro---Tutorial-de-ingresso": 1
+ },
+ "agentes_pessoais_do_claude": []
+}

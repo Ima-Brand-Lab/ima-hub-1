@@ -1,0 +1,2162 @@
+[
+ {
+  "nome": "auditar-entrega",
+  "id": "skill-auditar-entrega",
+  "situacao": "real",
+  "classe": "confidencial-cliente",
+  "base": {
+   "hash": "f7b19b7d54e475e0",
+   "copias": [
+    {
+     "origem": "projeto-instalada",
+     "projeto": "Cliente: B3 Hotels",
+     "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\skills\\auditar-entrega\\SKILL.md",
+     "data": "2026-12-04",
+     "versao": "",
+     "arquivos": 1
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "88a420c8a481d04d",
+    "tipo": "real",
+    "semelhanca": 0.667,
+    "linhas_so_na_outra": 2,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "projeto-instalada",
+      "projeto": "Cliente: B3 Hotels",
+      "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\skills\\auditar-entrega\\SKILL.md",
+      "data": "2026-12-04",
+      "versao": "",
+      "arquivos": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "built-in-browser",
+  "id": "skill-built-in-browser",
+  "situacao": "pequena",
+  "classe": "externo",
+  "base": {
+   "hash": "d34aaad88d87f4d6",
+   "copias": [
+    {
+     "origem": "claude-chat-sincronizada",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\built-in-browser\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "fe4ced3751c2d24b",
+    "tipo": "pequena",
+    "semelhanca": 0.952,
+    "linhas_so_na_outra": 1,
+    "linhas_so_na_base": 1,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\built-in-browser\\SKILL.md",
+      "data": "2026-12-02",
+      "versao": "",
+      "arquivos": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "canvas-design",
+  "id": "skill-canvas-design",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "3dface8f268bce47",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\canvas-design\\SKILL.md",
+     "data": "2026-11-16",
+     "versao": "",
+     "arquivos": 83
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "chrome-browser",
+  "id": "skill-chrome-browser",
+  "situacao": "pequena",
+  "classe": "externo",
+  "base": {
+   "hash": "d1edf3f4d3f1563c",
+   "copias": [
+    {
+     "origem": "claude-chat-sincronizada",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\chrome-browser\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "afdeb08ed83474e7",
+    "tipo": "pequena",
+    "semelhanca": 0.971,
+    "linhas_so_na_outra": 1,
+    "linhas_so_na_base": 1,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\chrome-browser\\SKILL.md",
+      "data": "2026-12-02",
+      "versao": "",
+      "arquivos": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "color-expert",
+  "id": "skill-color-expert",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "83ec5f35ab26ca28",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\color-expert\\SKILL.md",
+     "data": "2026-10-21",
+     "versao": "",
+     "arquivos": 203
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "computer-use",
+  "id": "skill-computer-use",
+  "situacao": "homonima",
+  "classe": "externo",
+  "base": {
+   "hash": "e676a60c55d053d3",
+   "copias": [
+    {
+     "origem": "claude-chat-sincronizada",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\computer-use\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "3ecbf14b0cc84954",
+    "tipo": "pequena",
+    "semelhanca": 0.977,
+    "linhas_so_na_outra": 1,
+    "linhas_so_na_base": 1,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\computer-use\\SKILL.md",
+      "data": "2026-12-02",
+      "versao": "",
+      "arquivos": 2
+     }
+    ]
+   },
+   {
+    "hash": "3afee01398880c51",
+    "tipo": "homonima",
+    "semelhanca": 0.0,
+    "linhas_so_na_outra": 16,
+    "linhas_so_na_base": 43,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "codex-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-bundled\\computer-use\\26.1123.101703\\skills\\computer-use\\SKILL.md",
+      "data": "2026-11-11",
+      "versao": "",
+      "arquivos": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "deck-swiss-international",
+  "id": "skill-deck-swiss-international",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "a4294c0119b2f23c",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\deck-swiss-international\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 3
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "derivar-photoshop",
+  "id": "skill-derivar-photoshop",
+  "situacao": "real",
+  "classe": "confidencial-cliente",
+  "base": {
+   "hash": "718defb1ceba5e7c",
+   "copias": [
+    {
+     "origem": "projeto-instalada",
+     "projeto": "Cliente: B3 Hotels",
+     "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\skills\\derivar-photoshop\\SKILL.md",
+     "data": "2026-12-04",
+     "versao": "",
+     "arquivos": 1
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "a3c53238703216e1",
+    "tipo": "real",
+    "semelhanca": 0.667,
+    "linhas_so_na_outra": 2,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "projeto-instalada",
+      "projeto": "Cliente: B3 Hotels",
+      "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\skills\\derivar-photoshop\\SKILL.md",
+      "data": "2026-12-04",
+      "versao": "",
+      "arquivos": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "design-brief",
+  "id": "skill-design-brief",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "ba7cd557204acb26",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\design-brief\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "design-taste-frontend",
+  "id": "skill-design-taste-frontend",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "eac87a4fd221f130",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\SKILL.md",
+     "data": "2026-11-07",
+     "versao": "",
+     "arquivos": 601
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "direcao-editorial",
+  "id": "skill-direcao-editorial",
+  "situacao": "real",
+  "classe": "confidencial-cliente",
+  "base": {
+   "hash": "ac53308555035b2b",
+   "copias": [
+    {
+     "origem": "projeto-instalada",
+     "projeto": "Cliente: B3 Hotels",
+     "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\skills\\direcao-editorial\\SKILL.md",
+     "data": "2026-12-04",
+     "versao": "",
+     "arquivos": 1
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "16b300c05c344936",
+    "tipo": "real",
+    "semelhanca": 0.667,
+    "linhas_so_na_outra": 2,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "projeto-instalada",
+      "projeto": "Cliente: B3 Hotels",
+      "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\skills\\direcao-editorial\\SKILL.md",
+      "data": "2026-12-04",
+      "versao": "",
+      "arquivos": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "docx",
+  "id": "skill-docx",
+  "situacao": "pequena",
+  "classe": "externo",
+  "base": {
+   "hash": "50a31e744fefd058",
+   "copias": [
+    {
+     "origem": "claude-chat-sincronizada",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\docx\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 61
+    },
+    {
+     "origem": "claude-desktop-plugin",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\docx\\SKILL.md",
+     "data": "2026-12-04",
+     "versao": "",
+     "arquivos": 62
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "8088fb78b84784f6",
+    "tipo": "pequena",
+    "semelhanca": 0.902,
+    "linhas_so_na_outra": 4,
+    "linhas_so_na_base": 8,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\bee2d3e8-7eaf-4908-8917-96382bd6db12\\d66210e8-6040-4cf5-9c98-f2545462f371\\skills\\docx\\SKILL.md",
+      "data": "2026-09-17",
+      "versao": "",
+      "arquivos": 61
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "emil-design-eng",
+  "id": "skill-emil-design-eng",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "43ab76da69452be9",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\emil-design-eng\\SKILL.md",
+     "data": "2026-11-15",
+     "versao": "",
+     "arquivos": 1
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "figma",
+  "id": "skill-figma",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "cdf8b97598a10ef3",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\figma\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 3
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "frame-flowchart-sticky",
+  "id": "skill-frame-flowchart-sticky",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "ca999186ef4c0f36",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\frame-flowchart-sticky\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 4
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "frame-glitch-title",
+  "id": "skill-frame-glitch-title",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "c88d956ffeb55d75",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\frame-glitch-title\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 4
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "frontend-design",
+  "id": "skill-frontend-design",
+  "situacao": "so-difere-de-cache",
+  "classe": "externo",
+  "base": {
+   "hash": "c3d0d3ea592ad4f0",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\frontend-design\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "",
+     "arquivos": 2
+    },
+    {
+     "origem": "claude-plugin-sincronizado",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\2ca4e30e-2482-4c94-8644-6c26adf27391\\skills\\frontend-design\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 2
+    },
+    {
+     "origem": "claude-desktop-plugin",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_011XJXyLY2skJXTKdTJcsNBn\\skills\\frontend-design\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "google-workspace",
+  "id": "skill-google-workspace",
+  "situacao": "pequena",
+  "classe": "externo",
+  "base": {
+   "hash": "0f846cf1be64c864",
+   "copias": [
+    {
+     "origem": "claude-chat-sincronizada",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\google-workspace\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 9
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "6ce3ed8f52b9cdc1",
+    "tipo": "pequena",
+    "semelhanca": 0.93,
+    "linhas_so_na_outra": 6,
+    "linhas_so_na_base": 4,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\google-workspace\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "",
+      "arquivos": 9
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "hand-drawn-diagrams",
+  "id": "skill-hand-drawn-diagrams",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "fd6f6e87c3634fe9",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\hand-drawn-diagrams\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 1
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "high-end-visual-design",
+  "id": "skill-high-end-visual-design",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "740fed395265be46",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\high-end-visual-design\\SKILL.md",
+     "data": "2026-10-19",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "html-ppt",
+  "id": "skill-html-ppt",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "a26f54d40090c6ce",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\html-ppt\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 225
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "html-ppt-product-launch",
+  "id": "skill-html-ppt-product-launch",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "1b7c243b6907c284",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\html-ppt-product-launch\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "html-ppt-taste-editorial",
+  "id": "skill-html-ppt-taste-editorial",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "28fdfae92315bcf0",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\html-ppt-taste-editorial\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "humanizar-fotos",
+  "id": "skill-humanizar-fotos",
+  "situacao": "real",
+  "classe": "confidencial-cliente",
+  "base": {
+   "hash": "9b8ac290031ea7f3",
+   "copias": [
+    {
+     "origem": "projeto-instalada",
+     "projeto": "Cliente: B3 Hotels",
+     "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\skills\\humanizar-fotos\\SKILL.md",
+     "data": "2026-12-04",
+     "versao": "",
+     "arquivos": 1
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "422d364cb49f2e3a",
+    "tipo": "real",
+    "semelhanca": 0.667,
+    "linhas_so_na_outra": 2,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "projeto-instalada",
+      "projeto": "Cliente: B3 Hotels",
+      "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\skills\\humanizar-fotos\\SKILL.md",
+      "data": "2026-12-04",
+      "versao": "",
+      "arquivos": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "hyperframes",
+  "id": "skill-hyperframes",
+  "situacao": "so-difere-de-cache",
+  "classe": "externo",
+  "base": {
+   "hash": "fb05f95eae7e1c11",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 81
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "hyperframes-cli",
+  "id": "skill-hyperframes-cli",
+  "situacao": "so-difere-de-cache",
+  "classe": "externo",
+  "base": {
+   "hash": "9793424f4fe3a0f5",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes-cli\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 13
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "hyperframes-registry",
+  "id": "skill-hyperframes-registry",
+  "situacao": "so-difere-de-cache",
+  "classe": "externo",
+  "base": {
+   "hash": "c9840668ea3e44bc",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes-registry\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 13
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "impeccable",
+  "id": "skill-impeccable",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "92fd4f279b4114ef",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\SKILL.md",
+     "data": "2026-11-15",
+     "versao": "4.9.2",
+     "arquivos": 63
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "import-memory",
+  "id": "skill-import-memory",
+  "situacao": "pequena",
+  "classe": "externo",
+  "base": {
+   "hash": "6ca4b62e439d17c2",
+   "copias": [
+    {
+     "origem": "claude-chat-sincronizada",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\import-memory\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 1
+    },
+    {
+     "origem": "claude-desktop-plugin",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\import-memory\\SKILL.md",
+     "data": "2026-11-24",
+     "versao": "",
+     "arquivos": 1
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "bf4f12578f915d78",
+    "tipo": "pequena",
+    "semelhanca": 0.98,
+    "linhas_so_na_outra": 1,
+    "linhas_so_na_base": 1,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\bee2d3e8-7eaf-4908-8917-96382bd6db12\\d66210e8-6040-4cf5-9c98-f2545462f371\\skills\\import-memory\\SKILL.md",
+      "data": "2026-09-17",
+      "versao": "",
+      "arquivos": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "industrial-brutalist-ui",
+  "id": "skill-industrial-brutalist-ui",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "7fcac7a96bcdfda9",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\industrial-brutalist-ui\\SKILL.md",
+     "data": "2026-10-19",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "investigar-psd",
+  "id": "skill-investigar-psd",
+  "situacao": "real",
+  "classe": "confidencial-cliente",
+  "base": {
+   "hash": "cde9b60b2170979e",
+   "copias": [
+    {
+     "origem": "projeto-instalada",
+     "projeto": "Cliente: B3 Hotels",
+     "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\skills\\investigar-psd\\SKILL.md",
+     "data": "2026-12-04",
+     "versao": "",
+     "arquivos": 1
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "c4074d48cd7de2cd",
+    "tipo": "real",
+    "semelhanca": 0.667,
+    "linhas_so_na_outra": 2,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "projeto-instalada",
+      "projeto": "Cliente: B3 Hotels",
+      "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\skills\\investigar-psd\\SKILL.md",
+      "data": "2026-12-04",
+      "versao": "",
+      "arquivos": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "kami-deck",
+  "id": "skill-kami-deck",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "c2ab5091de9d42eb",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\kami-deck\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 3
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "kami-landing",
+  "id": "skill-kami-landing",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "1ad6724b80250477",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\kami-landing\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 3
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "magazine-web-ppt",
+  "id": "skill-magazine-web-ppt",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "a9cf5e0612addcc1",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\guizang-ppt\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 12
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "media-use",
+  "id": "skill-media-use",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "7673570322e3347b",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\media-use\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 129
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "minimalist-ui",
+  "id": "skill-minimalist-ui",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "ecaa623d7008893c",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\minimalist-ui\\SKILL.md",
+     "data": "2026-10-19",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "open-design-landing",
+  "id": "skill-open-design-landing",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "d4ecef0f17806f73",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\open-design-landing\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 37
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "open-design-landing-deck",
+  "id": "skill-open-design-landing-deck",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "331e61a31f8fdbb1",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\open-design-landing-deck\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 6
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "pdf",
+  "id": "skill-pdf",
+  "situacao": "homonima",
+  "classe": "externo",
+  "base": {
+   "hash": "a0b7693ae36afef8",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\pdf\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "",
+     "arquivos": 12
+    },
+    {
+     "origem": "claude-chat-sincronizada",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\pdf\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 12
+    },
+    {
+     "origem": "claude-desktop-plugin",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\pdf\\SKILL.md",
+     "data": "2026-12-01",
+     "versao": "",
+     "arquivos": 12
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "45ae673774c27895",
+    "tipo": "metadados",
+    "semelhanca": 1.0,
+    "linhas_so_na_outra": 0,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\bee2d3e8-7eaf-4908-8917-96382bd6db12\\d66210e8-6040-4cf5-9c98-f2545462f371\\skills\\pdf\\SKILL.md",
+      "data": "2026-09-01",
+      "versao": "",
+      "arquivos": 12
+     }
+    ]
+   },
+   {
+    "hash": "7eea3cbf6b70550a",
+    "tipo": "homonima",
+    "semelhanca": 0.052,
+    "linhas_so_na_outra": 106,
+    "linhas_so_na_base": 225,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "codex-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-primary-runtime\\pdf\\26.1130.10127\\skills\\pdf\\SKILL.md",
+      "data": "2026-11-19",
+      "versao": "",
+      "arquivos": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "poster-hero",
+  "id": "skill-poster-hero",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "6f73692045b60e48",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\poster-hero\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 4
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "pptx",
+  "id": "skill-pptx",
+  "situacao": "real",
+  "classe": "externo",
+  "base": {
+   "hash": "c9ff147c5adc9175",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\pptx\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "",
+     "arquivos": 58
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "040c58010c8e5f29",
+    "tipo": "pequena",
+    "semelhanca": 0.995,
+    "linhas_so_na_outra": 1,
+    "linhas_so_na_base": 1,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-chat-sincronizada",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\pptx\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "",
+      "arquivos": 58
+     }
+    ]
+   },
+   {
+    "hash": "8936f64efd328d37",
+    "tipo": "pequena",
+    "semelhanca": 0.99,
+    "linhas_so_na_outra": 2,
+    "linhas_so_na_base": 2,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\pptx\\SKILL.md",
+      "data": "2026-12-04",
+      "versao": "",
+      "arquivos": 59
+     }
+    ]
+   },
+   {
+    "hash": "59d106c46972f44c",
+    "tipo": "real",
+    "semelhanca": 0.861,
+    "linhas_so_na_outra": 14,
+    "linhas_so_na_base": 39,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\bee2d3e8-7eaf-4908-8917-96382bd6db12\\d66210e8-6040-4cf5-9c98-f2545462f371\\skills\\pptx\\SKILL.md",
+      "data": "2026-09-17",
+      "versao": "",
+      "arquivos": 56
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "pptx-html-fidelity-audit",
+  "id": "skill-pptx-html-fidelity-audit",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "afd8da53511af60e",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\pptx-html-fidelity-audit\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 8
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "reels",
+  "id": "skill-reels",
+  "situacao": "real",
+  "classe": "confidencial-cliente",
+  "base": {
+   "hash": "6bc7b802793b0c8c",
+   "copias": [
+    {
+     "origem": "projeto-instalada",
+     "projeto": "Cliente: B3 Hotels",
+     "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\.claude\\skills\\reels\\SKILL.md",
+     "data": "2026-12-04",
+     "versao": "",
+     "arquivos": 1
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "9ae552edcebd1945",
+    "tipo": "real",
+    "semelhanca": 0.667,
+    "linhas_so_na_outra": 2,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "projeto-instalada",
+      "projeto": "Cliente: B3 Hotels",
+      "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\B3 HOTELS\\HOTSPRINGS\\17tvpaucaed [HOTSPRINGS] Mensal de Dezembro - Conteúdos Orgânicos\\.claude\\skills\\reels\\SKILL.md",
+      "data": "2026-12-04",
+      "versao": "",
+      "arquivos": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "reference-design-contract",
+  "id": "skill-reference-design-contract",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "cead8721f322d0de",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\reference-design-contract\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 4
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "remotion-best-practices",
+  "id": "skill-remotion-best-practices",
+  "situacao": "real",
+  "classe": "externo",
+  "base": {
+   "hash": "72058c31f24f12c3",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-best-practices\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 133
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "2fba908db7e1f2c5",
+    "tipo": "real",
+    "semelhanca": 0.478,
+    "linhas_so_na_outra": 5,
+    "linhas_so_na_base": 43,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-best-practices\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 126
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-best-practices\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 126
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-captions",
+  "id": "skill-remotion-captions",
+  "situacao": "pequena",
+  "classe": "externo",
+  "base": {
+   "hash": "8954954d8e1c53ed",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-captions\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 6
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "95100e9817176f5a",
+    "tipo": "pequena",
+    "semelhanca": 0.933,
+    "linhas_so_na_outra": 0,
+    "linhas_so_na_base": 3,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-captions\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 6
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-captions\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-create",
+  "id": "skill-remotion-create",
+  "situacao": "real",
+  "classe": "externo",
+  "base": {
+   "hash": "a5642cf0d1a49add",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-create\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 5
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "e4617ff8288ab1d6",
+    "tipo": "real",
+    "semelhanca": 0.602,
+    "linhas_so_na_outra": 22,
+    "linhas_so_na_base": 15,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-create\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 5
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-create\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-docs",
+  "id": "skill-remotion-docs",
+  "situacao": "pequena",
+  "classe": "externo",
+  "base": {
+   "hash": "49f0d0e1572ab475",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-docs\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 3
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "0eecefecf328b4a7",
+    "tipo": "pequena",
+    "semelhanca": 0.967,
+    "linhas_so_na_outra": 1,
+    "linhas_so_na_base": 1,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-docs\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 3
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-docs\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-interactivity",
+  "id": "skill-remotion-interactivity",
+  "situacao": "real",
+  "classe": "externo",
+  "base": {
+   "hash": "94e001a2b0deb45c",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-interactivity\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 5
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "abeff916a361f582",
+    "tipo": "real",
+    "semelhanca": 0.615,
+    "linhas_so_na_outra": 53,
+    "linhas_so_na_base": 127,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-interactivity\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 3
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-interactivity\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-maps",
+  "id": "skill-remotion-maps",
+  "situacao": "metadados",
+  "classe": "externo",
+  "base": {
+   "hash": "7aff2a300ed75bef",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-maps\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 23
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "be2880d84ddcd39e",
+    "tipo": "metadados",
+    "semelhanca": 1.0,
+    "linhas_so_na_outra": 0,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-maps\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 26
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-maps\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 26
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-markup",
+  "id": "skill-remotion-markup",
+  "situacao": "real",
+  "classe": "externo",
+  "base": {
+   "hash": "b584048fb3cd70ee",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-markup\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 59
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "493a407b992c0894",
+    "tipo": "real",
+    "semelhanca": 0.613,
+    "linhas_so_na_outra": 99,
+    "linhas_so_na_base": 79,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-markup\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 58
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-markup\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 58
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-multimedia",
+  "id": "skill-remotion-multimedia",
+  "situacao": "metadados",
+  "classe": "externo",
+  "base": {
+   "hash": "a5a25384b4973fe8",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-multimedia\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 6
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "6fcc6d6ac58b8e43",
+    "tipo": "metadados",
+    "semelhanca": 1.0,
+    "linhas_so_na_outra": 0,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-multimedia\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 6
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-multimedia\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-render",
+  "id": "skill-remotion-render",
+  "situacao": "real",
+  "classe": "externo",
+  "base": {
+   "hash": "46b18744cdf1e1aa",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-render\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 5
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "9e36e5418f5d58d5",
+    "tipo": "real",
+    "semelhanca": 0.472,
+    "linhas_so_na_outra": 1,
+    "linhas_so_na_base": 37,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-render\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 4
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-render\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-saas",
+  "id": "skill-remotion-saas",
+  "situacao": "metadados",
+  "classe": "externo",
+  "base": {
+   "hash": "cca0b8b9d6245071",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-saas\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 6
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "480d2f8a6ece75d2",
+    "tipo": "metadados",
+    "semelhanca": 1.0,
+    "linhas_so_na_outra": 0,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-saas\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 6
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-saas\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-studio",
+  "id": "skill-remotion-studio",
+  "situacao": "real",
+  "classe": "externo",
+  "base": {
+   "hash": "f117fc9afa9cdf22",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-studio\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 3
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "6e33c909cd1b441d",
+    "tipo": "real",
+    "semelhanca": 0.71,
+    "linhas_so_na_outra": 2,
+    "linhas_so_na_base": 7,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-studio\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 3
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-studio\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "remotion-to-hyperframes",
+  "id": "skill-remotion-to-hyperframes",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "a93fb643dddff8e1",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-to-hyperframes\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 76
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "remotion-upgrade",
+  "id": "skill-remotion-upgrade",
+  "situacao": "pequena",
+  "classe": "externo",
+  "base": {
+   "hash": "aee5cf74aeaaf841",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-upgrade\\SKILL.md",
+     "data": "2026-11-26",
+     "versao": "4.0.547",
+     "arquivos": 3
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "99c493c4c874cb6f",
+    "tipo": "pequena",
+    "semelhanca": 0.944,
+    "linhas_so_na_outra": 1,
+    "linhas_so_na_base": 1,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-plugin-sincronizado",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\c21dd3e3-2c37-4d53-a75a-a465de3f3f6e\\skills\\remotion-upgrade\\SKILL.md",
+      "data": "2026-11-30",
+      "versao": "4.0.528",
+      "arquivos": 3
+     },
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JDeXWVDGBcvjLeLqQwb5bB\\skills\\remotion-upgrade\\SKILL.md",
+      "data": "2026-11-17",
+      "versao": "4.0.528",
+      "arquivos": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "reverse-any-video",
+  "id": "skill-reverse-any-video",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "751cfc34ae0c2376",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\reverse-any-video\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 5
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "review-animations",
+  "id": "skill-review-animations",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "e25219151f8e4be2",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\review-animations\\SKILL.md",
+     "data": "2026-11-15",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "shadcn",
+  "id": "skill-shadcn",
+  "situacao": "so-difere-de-cache",
+  "classe": "externo",
+  "base": {
+   "hash": "92d54b79d875d4ff",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\shadcn\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 21
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "skill-creator",
+  "id": "skill-skill-creator",
+  "situacao": "homonima",
+  "classe": "externo",
+  "base": {
+   "hash": "6147b68c648cc9f8",
+   "copias": [
+    {
+     "origem": "claude-chat-sincronizada",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skill-creator\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 18
+    },
+    {
+     "origem": "claude-desktop-plugin",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\skill-creator\\SKILL.md",
+     "data": "2026-11-23",
+     "versao": "",
+     "arquivos": 18
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "2773385d0ef9c9e0",
+    "tipo": "real",
+    "semelhanca": 0.891,
+    "linhas_so_na_outra": 28,
+    "linhas_so_na_base": 44,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\bee2d3e8-7eaf-4908-8917-96382bd6db12\\d66210e8-6040-4cf5-9c98-f2545462f371\\skills\\skill-creator\\SKILL.md",
+      "data": "2026-09-17",
+      "versao": "",
+      "arquivos": 18
+     }
+    ]
+   },
+   {
+    "hash": "a2fa8da9ce13d832",
+    "tipo": "homonima",
+    "semelhanca": 0.055,
+    "linhas_so_na_outra": 123,
+    "linhas_so_na_base": 326,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "codex-pessoal",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\.codex\\skills\\.system\\skill-creator\\SKILL.md",
+      "data": "2026-12-02",
+      "versao": "",
+      "arquivos": 9
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nome": "slack-gif-creator",
+  "id": "skill-slack-gif-creator",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "b3b4db4aeb66256e",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\slack-gif-creator\\SKILL.md",
+     "data": "2026-11-16",
+     "versao": "",
+     "arquivos": 7
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "slideshow",
+  "id": "skill-slideshow",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "c025a57124fae298",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\slideshow\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "style-sampling",
+  "id": "skill-style-sampling",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "ef64c33702d83828",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\style-sampling\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "ui-ux-pro-max",
+  "id": "skill-ui-ux-pro-max",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "232031b454703301",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\SKILL.md",
+     "data": "2026-11-15",
+     "versao": "",
+     "arquivos": 77
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "web-design-guidelines",
+  "id": "skill-web-design-guidelines",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "2d3c50393a954a06",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\web-design-guidelines\\SKILL.md",
+     "data": "2026-12-05",
+     "versao": "1.1.0",
+     "arquivos": 3
+    },
+    {
+     "origem": "arquivo-de-projeto",
+     "projeto": "Cliente: Aurea",
+     "caminho": "I:\\Drives compartilhados\\01.2026\\CRIAÇÃO\\AUREA\\AYA\\17tvpaue4zk AYA - LANDING PAGE\\work\\vendor\\web_guidelines\\SKILL.md",
+     "data": "2026-12-04",
+     "versao": "1.1.0",
+     "arquivos": 3
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "web-prototype-taste-brutalist",
+  "id": "skill-web-prototype-taste-brutalist",
+  "situacao": "so-difere-de-cache",
+  "classe": "a-classificar",
+  "base": {
+   "hash": "a7d902b93a84663e",
+   "copias": [
+    {
+     "origem": "claude-pessoal",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\web-prototype-taste-brutalist\\SKILL.md",
+     "data": "2026-11-17",
+     "versao": "",
+     "arquivos": 2
+    }
+   ]
+  },
+  "outras": []
+ },
+ {
+  "nome": "xlsx",
+  "id": "skill-xlsx",
+  "situacao": "real",
+  "classe": "externo",
+  "base": {
+   "hash": "43a75799a327a635",
+   "copias": [
+    {
+     "origem": "claude-chat-sincronizada",
+     "projeto": "Global",
+     "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\xlsx\\SKILL.md",
+     "data": "2026-11-30",
+     "versao": "",
+     "arquivos": 53
+    }
+   ]
+  },
+  "outras": [
+   {
+    "hash": "c4e94acf8bce72c7",
+    "tipo": "pequena",
+    "semelhanca": 0.993,
+    "linhas_so_na_outra": 1,
+    "linhas_so_na_base": 0,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\1c4dfae0-4d86-4808-a234-f6b01090f510\\6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skills\\xlsx\\SKILL.md",
+      "data": "2026-12-04",
+      "versao": "",
+      "arquivos": 55
+     }
+    ]
+   },
+   {
+    "hash": "ccbfa6f6ca0847ae",
+    "tipo": "real",
+    "semelhanca": 0.767,
+    "linhas_so_na_outra": 14,
+    "linhas_so_na_base": 20,
+    "so_em_backup_ou_zip": false,
+    "copias": [
+     {
+      "origem": "claude-desktop-plugin",
+      "projeto": "Global",
+      "caminho": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\local-agent-mode-sessions\\skills-plugin\\bee2d3e8-7eaf-4908-8917-96382bd6db12\\d66210e8-6040-4cf5-9c98-f2545462f371\\skills\\xlsx\\SKILL.md",
+      "data": "2026-09-17",
+      "versao": "",
+      "arquivos": 53
+     }
+    ]
+   }
+  ]
+ }
+]

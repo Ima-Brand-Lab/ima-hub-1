@@ -1,0 +1,62 @@
+{
+ "web-design-guidelines": {
+  "estado": "homologada-funcional-preliminar",
+  "evidencia": "08-Homologacao/web-design-guidelines/HOMOLOGACAO.md"
+ },
+ "frontend-design": {
+  "estado": "homologada-funcional-preliminar",
+  "evidencia": "08-Homologacao/frontend-design/HOMOLOGACAO.md"
+ },
+ "editor-video-claude": {
+  "estado": "homologada-funcional-preliminar",
+  "evidencia": "08-Homologacao/editor-video-claude/HOMOLOGACAO.md"
+ },
+ "image-generation": {
+  "estado": "homologada-funcional-preliminar",
+  "evidencia": "08-Homologacao/image-generation/HOMOLOGACAO.md"
+ },
+ "places-entregaveis-projeto": {
+  "estado": "homologada-funcional-preliminar",
+  "evidencia": "08-Homologacao/places-entregaveis-projeto/HOMOLOGACAO.md"
+ },
+ "canvas-design": {
+  "estado": "homologada-funcional-preliminar",
+  "evidencia": "08-Homologacao/canvas-design/HOMOLOGACAO.md"
+ },
+ "motion-design": {
+  "estado": "homologada-funcional-preliminar",
+  "evidencia": "08-Homologacao/motion-design/HOMOLOGACAO.md"
+ },
+ "remotion-best-practices": {
+  "estado": "testada-aguardando-decisao",
+  "evidencia": "08-Homologacao/remotion-best-practices/HOMOLOGACAO.md"
+ },
+ "pptx": {
+  "estado": "registrada-dependente-de-plataforma",
+  "evidencia": "08-Homologacao/HOMOLOGACOES.json"
+ },
+ "built-in-browser": {
+  "estado": "registrada-dependente-de-plataforma",
+  "evidencia": "08-Homologacao/HOMOLOGACOES.json"
+ },
+ "chrome-browser": {
+  "estado": "registrada-dependente-de-plataforma",
+  "evidencia": "08-Homologacao/HOMOLOGACOES.json"
+ },
+ "computer-use": {
+  "estado": "registrada-dependente-de-plataforma",
+  "evidencia": "08-Homologacao/HOMOLOGACOES.json"
+ },
+ "hyperframes": {
+  "estado": "homologacao-parcial",
+  "evidencia": "08-Homologacao/hyperframes/HOMOLOGACAO.md"
+ },
+ "media-use": {
+  "estado": "contencao-aplicada-nao-homologada",
+  "evidencia": "08-Homologacao/investigacao-3-skills/RELATORIO.md"
+ },
+ "design-taste-frontend": {
+  "estado": "contencao-aplicada-nao-homologada",
+  "evidencia": "08-Homologacao/investigacao-3-skills/RELATORIO.md"
+ }
+}

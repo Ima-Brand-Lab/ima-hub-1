@@ -1,0 +1,644 @@
+[
+  {
+    "id": "illustrator-com-jsx-runner",
+    "nome": "Runner de scripts Illustrator via COM",
+    "categoria": "5-producao",
+    "definicao": "Execucao de JSX por processo, com retentativas, UTF-8 com BOM e checagem de sintaxe",
+    "finalidade": "Gerar nativos e exportacoes de forma repetivel",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Illustrator",
+      "PowerShell",
+      "Node"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/02_METODOS_DE_PRODUCAO.md",
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/04_ERROS_CORRECOES_E_REGRESSOES.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "dialogos travam o COM; usa area de transferencia; caminhos absolutos",
+    "restricoes": "",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "media",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "biblioteca-identidade-urban-garden",
+    "nome": "Cadeia de bibliotecas JSX da identidade Urban Garden",
+    "categoria": "5-producao",
+    "definicao": "Paleta, texto, logo, grafismos e exportacao em codigo",
+    "finalidade": "Consistencia entre formatos",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Illustrator",
+      "fontes Adobe"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/05_EXPERIMENTACAO"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "",
+    "restricoes": "exclusiva do cliente; nao generalizar",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "baixa",
+    "escopo": "cliente",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "difusao-foto-textura",
+    "nome": "Difusao foto para textura (difusao.py/difusao7.py)",
+    "categoria": "5-producao",
+    "definicao": "Rampas longas parametrizadas que fundem foto e textura",
+    "finalidade": "Legibilidade sem esconder o assunto",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Python",
+      "Pillow",
+      "numpy"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/02_METODOS_DE_PRODUCAO.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "uso automatico gera formula; parametros por peca",
+    "restricoes": "",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "matriz-e-familias-de-composicao",
+    "nome": "Peca matriz aprovada e familias de composicao",
+    "categoria": "1-conhecimento",
+    "definicao": "Escolher uma matriz com pessoa e derivar por familias ligadas ao argumento",
+    "finalidade": "Escalar sem repetir formula",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/00_HANDOFF_CONTINUIDADE/02_DIRECAO_DE_ARTE.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "",
+    "restricoes": "familias concretas sao imobiliarias",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "leitura-por-amostragem"
+  },
+  {
+    "id": "segunda-direcao-arte-outro-modelo",
+    "nome": "Segunda direcao de arte por outro modelo, com parecer bruto salvo",
+    "categoria": "6-qualidade",
+    "definicao": "Pranchas numeradas, impeditivos, nota e liberar/corrigir",
+    "finalidade": "Critica externa a sessao produtora",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "ChatGPT desktop",
+      "controle de computador"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/00_HANDOFF_CONTINUIDADE/07_VALIDACOES_CHATGPT.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "nao detectou erro anatomico grave; envia material do cliente a outro servico; interface fragil",
+    "restricoes": "nao substitui aprovacao humana",
+    "custos": "assinaturas; valor nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "media",
+    "escopo": "agencia",
+    "procedencia": "metodo definido pelo usuario",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "humanizacao-situacional-ia",
+    "nome": "Humanizacao situacional a partir de imagem real ou render",
+    "categoria": "5-producao",
+    "definicao": "Novo angulo, atividade visivel, ambiente preservado, inspecao anatomica ampliada e rotulo",
+    "finalidade": "Vender o uso do espaco",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Flow ou GPT Image"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/05_SKILLS_PROPOSTAS.md",
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/02_METODOS_DE_PRODUCAO.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "anatomia, alteracao de arquitetura, identificacao legal",
+    "restricoes": "imagem ilustrativa sempre sinalizada; excecoes exigem juridico",
+    "custos": "creditos de geracao",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "media",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "correcao-asset-na-origem",
+    "nome": "Correcao de asset na origem",
+    "categoria": "6-qualidade",
+    "definicao": "Rastrear usos, arquivar com motivo, rerenderizar todas as pecas",
+    "finalidade": "Evitar erro replicado",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/02_METODOS_DE_PRODUCAO.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "",
+    "restricoes": "",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "leitura-por-amostragem"
+  },
+  {
+    "id": "consolidacao-entrega-sha256",
+    "nome": "Consolidacao de entrega com manifesto sha256, comparativos e PDF",
+    "categoria": "7-persistencia",
+    "definicao": "Pasta por entrega, inventario com hash, antes/depois",
+    "finalidade": "Rastrear versoes e detectar regressao",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Python"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/18_ENTREGA_18_FINAL_POS-AUDITORIA_2026-12-03/05_CONTROLE_QA/04_AUDITORIA_REGRESSAO.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "",
+    "restricoes": "",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "ponte-local-flow-cors",
+    "nome": "Servidor local com CORS para ponte com o Flow (srv.py)",
+    "categoria": "4-integracao",
+    "definicao": "Servidor HTTP local com leitura e escrita",
+    "finalidade": "Levar arquivos ao Flow e trazer resultados",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Python",
+      "navegador embutido"
+    ],
+    "estado": "em-revisao",
+    "evidencias": [
+      "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/scripts_reutilizaveis/LEIA-ME.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "CORS com escrita PUT; fragil; Flow chegou a bloquear automacao",
+    "restricoes": "somente localhost e durante a tarefa; nao distribuir sem revisao",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "baixa",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "risco-identificado"
+  },
+  {
+    "id": "render-local-node-chrome-ffmpeg",
+    "nome": "Motor local de PNG, MP4 e PDF a partir de HTML",
+    "categoria": "5-producao",
+    "definicao": "render.mjs controla Chrome headless e FFmpeg, com quadros deterministicos",
+    "finalidade": "Produzir sem instalar dependencias",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Node 22+",
+      "Chrome",
+      "FFmpeg"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/SHARED/tools/render.mjs",
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE/PREFLIGHT_FERRAMENTAS.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "PDF com fonte variavel como Type3; permite acesso a arquivos locais no Chrome",
+    "restricoes": "",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "leitura-por-amostragem"
+  },
+  {
+    "id": "contrato-marca-claims-evidencias",
+    "nome": "Contrato de marca e copy com claims rastreaveis",
+    "categoria": "1-conhecimento",
+    "definicao": "Fonte unica de tokens, usos proibidos e claims com ID de evidencia",
+    "finalidade": "Alinhar frentes paralelas e evitar promessa indevida",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE/CONTRATO_MARCA.md",
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES/01_RESEARCH/CLAIMS_LIBERADOS.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "contrato rigido pode estreitar a exploracao (hipotese)",
+    "restricoes": "",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "leitura-por-amostragem"
+  },
+  {
+    "id": "orquestracao-frentes-subagentes",
+    "nome": "Coordenador com subagentes por frente e dono unico por arquivo",
+    "categoria": "3-agentes",
+    "definicao": "Ondas e gates com agentes definidos no projeto",
+    "finalidade": "Volume em prazo curto",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Claude Code"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE/ORQUESTRACAO.md",
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/.claude/agents"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "coerencia sem aceite criativo; QA independente nao disparado",
+    "restricoes": "",
+    "custos": "consumo de tokens de varios agentes",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "pacote escrito para o caso; autor nao verificado",
+    "avaliacao_seguranca": "leitura-integral"
+  },
+  {
+    "id": "gate-styleframes-antirreferencias",
+    "nome": "Gate de direcao com auditoria negativa, referencias e piloto",
+    "categoria": "6-qualidade",
+    "definicao": "Antirreferencias, territorios concorrentes, piloto integrado e validacao humana",
+    "finalidade": "Evitar multiplicar direcao fraca",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [],
+    "estado": "em-investigacao",
+    "evidencias": [
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/WORK_R03/00_curadoria",
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/00_AUDITORIA/LEIA.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "resultado da R03 ainda desconhecido",
+    "restricoes": "referencias externas sao estudo, nao asset",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "leitura-por-amostragem"
+  },
+  {
+    "id": "kit-svg-editavel-formas-da-logo",
+    "nome": "Kit gerador de SVG editavel a partir das formas da logo",
+    "categoria": "5-producao",
+    "definicao": "kit.mjs compoe formas extraidas, texto vivo e fotos vinculadas",
+    "finalidade": "Familia grafica e digitais",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Node"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/WORK_R02/tools/kit.mjs"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "aplicacao repetitiva reprovada na R02",
+    "restricoes": "",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "media",
+    "escopo": "projeto",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "leitura-por-amostragem"
+  },
+  {
+    "id": "qa-funcional-site-local-cdp",
+    "nome": "Teste funcional de site local pelo protocolo do Chrome",
+    "categoria": "6-qualidade",
+    "definicao": "Teclado, movel, movimento reduzido, links, formulario e rede",
+    "finalidade": "Verificar demonstracao antes de apresentar",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Node",
+      "Chrome"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/WORK_R02/02_web/qa/QA_FUNCIONAL.md",
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES/05_WEB/qa/resultado-testes.txt"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "",
+    "restricoes": "nao cobre outros navegadores nem aparelho real",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "leitura-por-amostragem"
+  },
+  {
+    "id": "banco-fotografico-flow-com-proveniencia",
+    "nome": "Banco fotografico conceitual no Flow com proveniencia",
+    "categoria": "5-producao",
+    "definicao": "Prompts com negativo comum, selecao, rotulo de IA e registro de origem",
+    "finalidade": "Direcao fotografica antes de haver fotos reais",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [
+      "Google Flow com login"
+    ],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/SHARED/foto/LEIA-ME.md",
+      "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES/04_CREATIVE/FLOW_PROMPTS.md"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "resolucao baixa, EPI incorreto, termos de uso nao verificados",
+    "restricoes": "",
+    "custos": "creditos; valor nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "alta",
+    "escopo": "agencia",
+    "procedencia": "criado no projeto",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "skill-frontend-design",
+    "nome": "frontend-design",
+    "categoria": "2-competencias",
+    "definicao": "Skill de orientacao de design de interface",
+    "finalidade": "Direcao e construcao web",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "invocada nas transcricoes R01 e R02"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "",
+    "restricoes": "uso nao prova qualidade",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "media",
+    "escopo": "agencia",
+    "procedencia": "terceiro; origem nao verificada neste trabalho",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "skill-motion-design",
+    "nome": "motion-design",
+    "categoria": "2-competencias",
+    "definicao": "Skill de criterio de motion",
+    "finalidade": "Planejar animacao",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "invocada na transcricao R01"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "",
+    "restricoes": "",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "media",
+    "escopo": "agencia",
+    "procedencia": "terceiro; origem nao verificada neste trabalho",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "skill-hyperframes",
+    "nome": "hyperframes",
+    "categoria": "2-competencias",
+    "definicao": "Skill de video a partir de HTML",
+    "finalidade": "Filme comercial",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "flex-on",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [],
+    "estado": "em-investigacao",
+    "evidencias": [
+      "invocada na transcricao R02; filme nao encontrado no retrato"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "flex-on"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "",
+    "restricoes": "",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "media",
+    "escopo": "agencia",
+    "procedencia": "terceiro; origem nao verificada neste trabalho",
+    "avaliacao_seguranca": "nao-avaliada"
+  },
+  {
+    "id": "skill-canvas-design",
+    "nome": "canvas-design",
+    "categoria": "2-competencias",
+    "definicao": "Skill de composicao visual estatica",
+    "finalidade": "Estudos de peca",
+    "origem_descoberta": "investigacao de cases 05/12/2026",
+    "projeto_origem": "urban-garden",
+    "referencias": [],
+    "versao": "nao-identificada",
+    "dependencias": [],
+    "estado": "utilizada-com-evidencias",
+    "evidencias": [
+      "uma invocacao em sessao auxiliar de 21 a 23/11"
+    ],
+    "aplicacoes": [],
+    "projetos_beneficiados": [
+      "urban-garden"
+    ],
+    "compatibilidade": "Windows",
+    "riscos": "",
+    "restricoes": "contribuicao nao identificada",
+    "custos": "nao identificado",
+    "proximas_acoes": "homologar em copia antes de distribuir",
+    "places_os": "nao avaliado",
+    "portabilidade": "media",
+    "escopo": "agencia",
+    "procedencia": "terceiro; origem nao verificada neste trabalho",
+    "avaliacao_seguranca": "nao-avaliada"
+  }
+]

@@ -1,0 +1,2 @@
+{"formato":"teste","fps":30,"saida":"resultado.mp4","musica":"m.wav","transicao":{"tipo":"fade","duracao":0.3},
+ "cenas":[{"arquivo":"a.png","duracao":1.5,"texto":"Empreendimento Fictício"},{"arquivo":"b.png","duracao":1.5,"movimento":"afastar"},{"arquivo":"c.mp4","inicio":0.5,"duracao":1.5,"texto":"Teste: ação & cor"}]}

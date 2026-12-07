@@ -1,0 +1,210 @@
+[
+ {
+  "prioridade": "P1",
+  "item": "Conter o gancho automático da design-taste-frontend",
+  "impacto": "segurança",
+  "maturidade": "aplicada em 05/12",
+  "proximo": "conferir em sessão nova e testar com projeto fictício",
+  "autorizacao": "concedida"
+ },
+ {
+  "prioridade": "P1",
+  "item": "Fixar a versão do HyperFrames e proibir 'usage' e gasto sem pedido",
+  "impacto": "segurança e custo",
+  "maturidade": "aplicada e testada em 05/12",
+  "proximo": "primeiro uso real baixa dependências; observar",
+  "autorizacao": "concedida"
+ },
+ {
+  "prioridade": "P1",
+  "item": "Preservar memórias e transcrições dos cases fora de pasta compartilhada",
+  "impacto": "preservação das evidências",
+  "maturidade": "cópia local feita e restauração de arquivos ensaiada em 05/12",
+  "proximo": "rotina semanal; decidir criptografia e cópia fora do computador",
+  "autorizacao": "concedida"
+ },
+ {
+  "prioridade": "P1",
+  "item": "Cópia local dos plugins e skills da conta (as versões podem mudar)",
+  "impacto": "reprodutibilidade",
+  "maturidade": "cópia local feita em 05/12",
+  "proximo": "testar carregamento a partir da cópia no ensaio de migração",
+  "autorizacao": "sim (licenças incertas)"
+ },
+ {
+  "prioridade": "P1",
+  "item": "Places OS: controlar saída de rede e acesso por demanda antes de ligar agentes Adobe",
+  "impacto": "segurança do Places OS",
+  "maturidade": "proposta PR-01 e PR-02",
+  "proximo": "entregar ao projeto Places OS",
+  "autorizacao": "decisão do Places OS"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Rodar a suíte E1 (sites): frontend-design x Taste sem gancho x Impeccable",
+  "impacto": "qualidade criativa",
+  "maturidade": "plano",
+  "proximo": "escrever briefing fictício e rubrica",
+  "autorizacao": "sim (consumo de tokens)"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Suíte E9: ganho real de subagentes",
+  "impacto": "custo e qualidade",
+  "maturidade": "plano",
+  "proximo": "definir tarefa fixa",
+  "autorizacao": "sim (consumo de tokens)"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Rubrica criativa comum, avaliada às cegas por pessoa",
+  "impacto": "qualidade; falta também no Places OS",
+  "maturidade": "critérios esboçados",
+  "proximo": "validar a rubrica com o usuário",
+  "autorizacao": "não"
+ },
+ {
+  "prioridade": "P2",
+  "item": "RAG de verdade para o patrimônio (começar por busca lexical sobre registros e playbooks)",
+  "impacto": "recuperação de conhecimento",
+  "maturidade": "não implementado no Hub; Places OS tem busca lexical",
+  "proximo": "protótipo local sem dados de cliente",
+  "autorizacao": "não para protótipo"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Pilotar humanizer, unslop e diagram-design em sessão isolada",
+  "impacto": "texto, desenho visual e diagramas",
+  "maturidade": "quarentena, leitura estática",
+  "proximo": "ambiente descartável e suíte comparativa",
+  "autorizacao": "não instalar globalmente sem pedido"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Remotion: decidir homologação e confirmar licença para a agência",
+  "impacto": "vídeo em código",
+  "maturidade": "testado em ambiente isolado",
+  "proximo": "ler termos oficiais",
+  "autorizacao": "decisão do usuário"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Backup e controle de versão para scripts valiosos dos cases",
+  "impacto": "evitar perda (já houve sobrescrita no Urban Garden)",
+  "maturidade": "lacuna",
+  "proximo": "propor por projeto",
+  "autorizacao": "sim (projetos ativos)"
+ },
+ {
+  "prioridade": "P3",
+  "item": "Avaliar Skill Creator e book-to-skill para estruturar playbooks maduros",
+  "impacto": "formalização",
+  "maturidade": "disponível / quarentena",
+  "proximo": "só depois de um playbook validado",
+  "autorizacao": "não instalar sem pedido"
+ },
+ {
+  "prioridade": "P3",
+  "item": "Ensaiar a migração em outro perfil ou computador",
+  "impacto": "portabilidade",
+  "maturidade": "documentada",
+  "proximo": "executar MIGRATION-PLAN em ambiente de teste",
+  "autorizacao": "sim"
+ },
+ {
+  "prioridade": "P3",
+  "item": "Inventariar servidor Z:, Branding Lab em outras origens e conversas do ChatGPT/claude.ai",
+  "impacto": "lacunas de evidência",
+  "maturidade": "inacessível hoje",
+  "proximo": "aguardar acesso ou exportação",
+  "autorizacao": "exportações dependem do usuário"
+ },
+ {
+  "prioridade": "P2",
+  "item": "VoiceStudio: testar voz em português com modelo de licença comercial",
+  "impacto": "produção de voz e custo",
+  "maturidade": "avaliado por leitura (08-Homologacao/voicestudio)",
+  "proximo": "teste isolado com VoxCPM2 e voz autorizada",
+  "autorizacao": "sim (instalar e baixar modelo)"
+ },
+ {
+  "prioridade": "P1",
+  "item": "Site da Ímã: fontes licenciadas no build, formulário real com timeout, hospedagem e textos legais",
+  "impacto": "bloqueia publicação",
+  "maturidade": "achados confirmados",
+  "proximo": "decidir licença e hospedagem (relatório web-performance, seção 9)",
+  "autorizacao": "sim (projeto Ímã e decisões comerciais)"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Web performance: aplicar ao site da Ímã as 3 correções aprovadas no piloto (H4)",
+  "impacto": "qualidade técnica vendável",
+  "maturidade": "testadas em cópia",
+  "proximo": "ponto de recuperação, aplicar, testes, aceite visual",
+  "autorizacao": "sim (altera o site)"
+ },
+ {
+  "prioridade": "P3",
+  "item": "Medição de usuários reais (web-vitals) nos sites publicados",
+  "impacto": "Core Web Vitals reais",
+  "maturidade": "documentado",
+  "proximo": "depende de publicação, endpoint e privacidade",
+  "autorizacao": "sim"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Superpowers: piloto comparativo T0, T3 e T4 (suíte E11)",
+  "impacto": "qualidade e retrabalho em desenvolvimento, contra custo em tokens",
+  "maturidade": "T0 aprovado no CLI; T3 e T4 suspensos",
+  "proximo": "retomar só depois da auditoria de eficiência e consumo do Hub",
+  "autorizacao": "sim (religar em pasta de teste e tokens)"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Níveis de execução N0 a N3 (playbook 12 candidato)",
+  "impacto": "evita fluxo pesado em tarefa simples",
+  "maturidade": "proposta de metodologia transversal; não implementada",
+  "proximo": "validar com o usuário; depois linha no índice global",
+  "autorizacao": "sim para alterar o índice fora do Hub"
+ },
+ {
+  "prioridade": "P3",
+  "item": "Agent Browser: comparativo E12 de navegação e regressão",
+  "impacto": "regressão visual e funcional repetível",
+  "maturidade": "documentado; não instalado",
+  "proximo": "página fictícia com defeitos; instalar em pasta isolada junto com Playwright",
+  "autorizacao": "sim (download e instalação)"
+ },
+ {
+  "prioridade": "P1",
+  "item": "Cópia de preservação fora deste computador, criptografada",
+  "impacto": "recuperação em furto ou defeito",
+  "maturidade": "não existe",
+  "proximo": "escolher disco externo ou pacote criptografado",
+  "autorizacao": "sim"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Reprodução do HyperFrames 0.10.2 com npm ci --offline e lançador local",
+  "impacto": "repetibilidade",
+  "maturidade": "arquivos preservados; não ensaiado",
+  "proximo": "ensaiar em pasta isolada",
+  "autorizacao": "sim (instalação)"
+ },
+ {
+  "prioridade": "P2",
+  "item": "Pacote portátil sanitizado do método próprio",
+  "impacto": "portabilidade",
+  "maturidade": "só simulado: 29 prontos, 81 a limpar",
+  "proximo": "generalizar cases e caminhos antes de gerar",
+  "autorizacao": "sim"
+ },
+ {
+  "prioridade": "P1",
+  "item": "Auditoria de eficiência e consumo do Hub",
+  "impacto": "condição para retomar T3 e T4",
+  "maturidade": "não iniciada",
+  "proximo": "definir escopo com o usuário",
+  "autorizacao": "a definir"
+ }
+]

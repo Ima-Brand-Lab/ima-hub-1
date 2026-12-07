@@ -1,0 +1,28 @@
+{
+  "skillOverrides": {
+    "slack-gif-creator": "user-invocable-only",
+    "frame-data-chart-nyt": "user-invocable-only",
+    "figma": "user-invocable-only",
+    "slideshow": "user-invocable-only",
+    "remotion-to-hyperframes": "user-invocable-only",
+    "frame-light-leak-cinema": "user-invocable-only",
+    "frame-liquid-bg-hero": "user-invocable-only",
+    "threejs": "user-invocable-only",
+    "html-ppt-taste-editorial": "user-invocable-only",
+    "deck-swiss-international": "user-invocable-only",
+    "open-design-landing-deck": "user-invocable-only",
+    "html-ppt-product-launch": "user-invocable-only",
+    "article-magazine": "user-invocable-only",
+    "kami-landing": "user-invocable-only",
+    "high-end-visual-design": "user-invocable-only",
+    "minimalist-ui": "user-invocable-only",
+    "industrial-brutalist-ui": "user-invocable-only",
+    "web-prototype-taste-brutalist": "user-invocable-only",
+    "apple-design": "user-invocable-only",
+    "impeccable": "user-invocable-only",
+    "html-ppt": "user-invocable-only",
+    "magazine-web-ppt": "user-invocable-only",
+    "kami-deck": "user-invocable-only",
+    "open-design-landing": "user-invocable-only"
+  }
+}

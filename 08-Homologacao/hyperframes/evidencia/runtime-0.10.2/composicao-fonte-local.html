@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "MarcaLocal"; src: url("assets/arial.ttf"); font-weight: 400; }
+      @font-face { font-family: "MarcaLocal"; src: url("assets/arialbd.ttf"); font-weight: 700; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #14231d; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: "MarcaLocal"; color: #f4efe4; }
+      #titulo { position: absolute; left: 96px; right: 96px; top: 700px; font-size: 118px; line-height: 1.05; font-weight: 700; }
+      #sub { position: absolute; left: 96px; right: 96px; top: 1080px; font-size: 52px; }
+      #barra { position: absolute; left: 96px; top: 1010px; width: 600px; height: 14px; background: #e0a24a; transform-origin: left center; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="1080" data-height="1920">
+      <h1 id="titulo" class="clip" data-start="0" data-duration="3" data-track-index="0">Café Serra Quieta</h1>
+      <div id="barra" class="clip" data-start="0" data-duration="3" data-track-index="1"></div>
+      <p id="sub" class="clip" data-start="0" data-duration="3" data-track-index="2">Torra de domingo. Marca fictícia.</p>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#titulo", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.8, ease: "power3.out" }, 0);
+      tl.fromTo("#barra", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power2.inOut" }, 0.5);
+      tl.fromTo("#sub", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 1.0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

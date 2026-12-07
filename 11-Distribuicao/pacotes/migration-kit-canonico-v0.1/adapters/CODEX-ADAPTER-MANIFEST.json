@@ -1,0 +1,194 @@
+{
+  "schema": "capability-adapter/codex/0.1",
+  "package": "migration-kit-canonico-v0.1",
+  "read_only_preparation": true,
+  "capabilities": [
+    {
+      "capability_id": "cap-ima-method",
+      "canonical_source": "method/ima/SKILL.md",
+      "expected_location": "codex projeto/.agents/skills/ima-metodo-web",
+      "adaptation": "conteúdo comum; sem plugin; ler referências antes de construir",
+      "dependencies": "project-local and explicit",
+      "license_status": "Método IMA próprio",
+      "sensitivity": "interno-metodo",
+      "current_state": "diretamente portável por conteúdo",
+      "quality_state": "não comparada"
+    },
+    {
+      "capability_id": "cap-ima-continuity",
+      "canonical_source": "continuity/SKILL.md",
+      "expected_location": "codex projeto/.agents/skills/ima-continuidade",
+      "adaptation": "arquivos ESTADO, DECISOES, PENDENCIAS, EVIDENCIAS e handoff",
+      "dependencies": "project-local and explicit",
+      "license_status": "Continuidade própria",
+      "sensitivity": "interno-metodo",
+      "current_state": "diretamente portável por arquivos",
+      "quality_state": "retomada a frio pendente"
+    },
+    {
+      "capability_id": "cap-ima-qa",
+      "canonical_source": "qa/SKILL.md",
+      "expected_location": "codex projeto/.agents/skills/ima-qa-web",
+      "adaptation": "scripts locais e navegador por projeto",
+      "dependencies": "project-local and explicit",
+      "license_status": "QA próprio",
+      "sensitivity": "interno-ferramentas",
+      "current_state": "adaptador de ferramentas",
+      "quality_state": "qualidade comparativa pendente"
+    },
+    {
+      "capability_id": "cap-web-taste",
+      "canonical_source": "taste/SKILL.md",
+      "expected_location": "codex skill de projeto sob chamada explícita",
+      "adaptation": "copiar apenas conteúdo autorizado; assets e scripts excluídos",
+      "dependencies": "project-local and explicit",
+      "license_status": "terceiro; licença não identificada no catálogo",
+      "sensitivity": "terceiro-licenca-revisao",
+      "current_state": "adaptador e revisão de licença",
+      "quality_state": "não homologada"
+    },
+    {
+      "capability_id": "cap-web-impeccable",
+      "canonical_source": "impeccable/SKILL.md",
+      "expected_location": "codex skill de projeto sob chamada explícita",
+      "adaptation": "scripts, download e font index ficam fora",
+      "dependencies": "project-local and explicit",
+      "license_status": "Apache 2.0 declarado no SKILL.md",
+      "sensitivity": "terceiro-apache-2.0",
+      "current_state": "adaptador de comandos e permissões",
+      "quality_state": "não homologada"
+    },
+    {
+      "capability_id": "cap-frontend-design",
+      "canonical_source": "frontend-design/SKILL.md no inventário",
+      "expected_location": "codex skill de projeto",
+      "adaptation": "conteúdo e licença devem acompanhar o lock",
+      "dependencies": "project-local and explicit",
+      "license_status": "Apache-2.0 conforme licença original",
+      "sensitivity": "terceiro-apache-2.0",
+      "current_state": "diretamente compatível por conteúdo",
+      "quality_state": "Claude funcional preliminar; Codex pendente"
+    },
+    {
+      "capability_id": "cap-ui-animation",
+      "canonical_source": "Claude global ui-animation",
+      "expected_location": "codex projeto/.agents/skills/ui-animation após revisão",
+      "adaptation": "FFmpeg, Python e processos são dependências externas",
+      "dependencies": "project-local and explicit",
+      "license_status": "MIT conforme arquivo de licença",
+      "sensitivity": "terceiro-mit",
+      "current_state": "adaptador de dependências",
+      "quality_state": "não avaliada"
+    },
+    {
+      "capability_id": "cap-motion-design",
+      "canonical_source": "Claude global motion-design",
+      "expected_location": "codex procedimento ou referência licenciada",
+      "adaptation": "preservar planejamento, não copiar conteúdo sem permissão",
+      "dependencies": "project-local and explicit",
+      "license_status": "redistribuição restrita conforme registro",
+      "sensitivity": "terceiro-licenca-restrita",
+      "current_state": "adaptador de procedimento",
+      "quality_state": "planejamento preliminar"
+    },
+    {
+      "capability_id": "cap-hyperframes",
+      "canonical_source": "Claude global hyperframes",
+      "expected_location": "codex skill de projeto e runtime separado",
+      "adaptation": "CLI, rede, telemetry beacon e runtime não entram no pacote",
+      "dependencies": "project-local and explicit",
+      "license_status": "licença e conta/runtime a revisar",
+      "sensitivity": "terceiro-runtime-revisao",
+      "current_state": "adaptador de runtime",
+      "quality_state": "homologação parcial Claude"
+    },
+    {
+      "capability_id": "cap-remotion",
+      "canonical_source": "Claude global família Remotion",
+      "expected_location": "codex referência e skill por função",
+      "adaptation": "separar criação, captions, render, studio e licença",
+      "dependencies": "project-local and explicit",
+      "license_status": "licença Remotion e decisão pendente",
+      "sensitivity": "terceiro-licenca-revisao",
+      "current_state": "adaptador por função",
+      "quality_state": "parcial; melhor practices aguardando decisão"
+    },
+    {
+      "capability_id": "cap-remotion-hyperframes",
+      "canonical_source": "Claude global remotion-to-hyperframes",
+      "expected_location": "codex procedimento de conversão por projeto",
+      "adaptation": "corpus de teste e verificação frame a frame fora do lote",
+      "dependencies": "project-local and explicit",
+      "license_status": "licença e comandos a revisar",
+      "sensitivity": "terceiro-runtime-revisao",
+      "current_state": "adaptador de tradução",
+      "quality_state": "não homologada"
+    },
+    {
+      "capability_id": "cap-video-ffmpeg",
+      "canonical_source": "editor-video-claude e ffmpeg-qc de projeto",
+      "expected_location": "codex script e procedimento por projeto",
+      "adaptation": "FFmpeg não é redistribuído pelo kit",
+      "dependencies": "project-local and explicit",
+      "license_status": "CC0 declarado para editor; FFmpeg e dependências próprias",
+      "sensitivity": "interno-e-cli",
+      "current_state": "adaptador de CLI",
+      "quality_state": "Claude preliminar; Codex pendente"
+    },
+    {
+      "capability_id": "cap-adobe-production",
+      "canonical_source": "scripts próprios derivados de projetos",
+      "expected_location": "codex procedimento e script fictício por projeto",
+      "adaptation": "não copiar arquivos nativos ou dados de cliente",
+      "dependencies": "project-local and explicit",
+      "license_status": "origem e licença de cada script a revisar",
+      "sensitivity": "interno-projeto-revisao",
+      "current_state": "adaptador por aplicativo",
+      "quality_state": "não comparada"
+    },
+    {
+      "capability_id": "cap-superpowers-procedures",
+      "canonical_source": "procedimentos e submissão do Hub",
+      "expected_location": "codex procedimento sem ativação global",
+      "adaptation": "não transportar plugin automaticamente",
+      "dependencies": "project-local and explicit",
+      "license_status": "licença do plugin a revisar",
+      "sensitivity": "terceiro-licenca-revisao",
+      "current_state": "adaptador de procedimento",
+      "quality_state": "T0 parcial"
+    },
+    {
+      "capability_id": "cap-web-performance",
+      "canonical_source": "playbook e ferramentas IMA",
+      "expected_location": "Claude skill/playbook",
+      "adaptation": "sem Lighthouse ou axe instalado pelo kit",
+      "dependencies": "project-local and explicit",
+      "license_status": "interno-metodo",
+      "sensitivity": "codex QA por projeto",
+      "current_state": "adaptador de dependências",
+      "quality_state": "piloto sem aceite final"
+    },
+    {
+      "capability_id": "cap-reference-contract",
+      "canonical_source": "method/ima/SKILL.md",
+      "expected_location": "Codex documentação do projeto e contrato de referência",
+      "adaptation": "document-driven; carregar antes de planejar, executar e validar",
+      "dependencies": "project-local and explicit",
+      "license_status": "Método IMA próprio",
+      "sensitivity": "interno-metodo",
+      "current_state": "diretamente portável por documentação",
+      "quality_state": "conteúdo presente; comparação de qualidade pendente"
+    },
+    {
+      "capability_id": "cap-market-intelligence",
+      "canonical_source": "schema ima.market.v1; fonte de hash mantida fora do pacote",
+      "expected_location": "Codex procedimento de pesquisa por projeto",
+      "adaptation": "carregar apenas esquema e procedimentos; excluir dados de clientes e fontes brutas",
+      "dependencies": "project-local and explicit",
+      "license_status": "Método IMA próprio; fontes externas sob suas licenças",
+      "sensitivity": "interno-metodo",
+      "current_state": "adaptador de esquema e procedimento",
+      "quality_state": "esquema identificado; homologação de qualidade pendente"
+    }
+  ]
+}

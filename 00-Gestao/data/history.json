@@ -1,0 +1,59 @@
+[
+ {
+  "data": "2026-12-05T01:02:32",
+  "total": 2284,
+  "evento": "linha de base",
+  "mudancas": []
+ },
+ {
+  "data": "2026-12-05T01:33:25",
+  "total": 2284,
+  "evento": "atualização",
+  "mudancas": [
+   {
+    "skill": "web-design-guidelines",
+    "evento": "alterada",
+    "de": "f0fac2445cc43534",
+    "para": "66f746ef669f32c1"
+   }
+  ]
+ },
+ {
+  "data": "2026-12-05T02:49:42",
+  "total": 2284,
+  "evento": "atualização",
+  "mudancas": [
+   {
+    "skill": "design-taste-frontend",
+    "evento": "alterada",
+    "de": "fdca5d62279fcb3f",
+    "para": "8144791bf8e525e4"
+   },
+   {
+    "skill": "hyperframes",
+    "evento": "alterada",
+    "de": "efbcedaaf53aa8d7",
+    "para": "85eb0be7120f3c9f"
+   }
+  ]
+ },
+ {
+  "data": "2026-12-05T14:16:14",
+  "total": 2284,
+  "evento": "atualização",
+  "mudancas": [
+   {
+    "skill": "create-statusline",
+    "evento": "alterada",
+    "de": "e3d70622bb2bd0c2",
+    "para": "65756354ec7e5d7e"
+   },
+   {
+    "skill": "visualize",
+    "evento": "alterada",
+    "de": "20599bcc6c6e058c",
+    "para": "46d1d2ba8f31bafd"
+   }
+  ]
+ }
+]

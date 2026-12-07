@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Claude Skills Hub</title>
+<style>
+:root{--bg:#f5f4f0;--panel:#fff;--ink:#1b1d1f;--mute:#656a70;--line:#e0ddd5;--acc:#1f5f8b;--ok:#2c7a4b;--warn:#9a6700;--bad:#a8322d;--chip:#eeece6}
+@media (prefers-color-scheme:dark){:root{--bg:#141517;--panel:#1d1f22;--ink:#e9e9e7;--mute:#9aa0a7;--line:#303338;--acc:#7ab8e6;--ok:#6ecf92;--warn:#e0b34d;--bad:#ef8b85;--chip:#2a2d31}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Segoe UI",system-ui,sans-serif}
+header{padding:20px 24px 0;max-width:1400px;margin:auto}
+h1{margin:0;font-size:22px}
+.sub{color:var(--mute);font-size:13px}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:16px;border-bottom:1px solid var(--line)}
+nav button{background:none;border:0;border-bottom:2px solid transparent;color:var(--mute);padding:8px 12px;cursor:pointer;font:inherit}
+nav button.on{color:var(--ink);border-color:var(--acc);font-weight:600}
+main{max-width:1400px;margin:auto;padding:18px 24px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.card b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
+button.card{text-align:left;color:inherit;font:inherit;cursor:pointer}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:14px}
+h2{font-size:15px;margin:22px 0 10px}
+.bar{display:grid;grid-template-columns:190px 1fr 40px;gap:8px;align-items:center;margin:4px 0;font-size:13px}
+.bar i{height:8px;background:var(--acc);border-radius:4px;display:block}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+input,select{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:inherit;max-width:100%}
+input[type=search]{flex:1 1 280px}
+.scroll{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;min-width:720px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--mute);font-weight:600}
+tr.row{cursor:pointer}tr.row:hover,tr.row:focus{background:var(--chip)}
+.chip{display:inline-block;background:var(--chip);border-radius:10px;padding:1px 8px;margin:1px 3px 1px 0;font-size:12px;white-space:nowrap}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+code,.path{font:12px Consolas,monospace;word-break:break-all}
+.desc{color:var(--mute);font-size:12.5px;max-width:520px}
+dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;width:min(900px,94vw);max-height:90vh;padding:0}
+dialog::backdrop{background:#0008}
+.dh{position:sticky;top:0;background:var(--panel);padding:14px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}
+.db{padding:6px 18px 20px}
+dl{display:grid;grid-template-columns:170px 1fr;gap:6px 12px;margin:10px 0}dt{color:var(--mute)}dd{margin:0}
+.btn{background:var(--chip);border:1px solid var(--line);color:inherit;border-radius:6px;padding:4px 10px;cursor:pointer;font:inherit}
+.note{border-left:3px solid var(--warn);background:var(--panel);padding:10px 14px;margin:12px 0}
+.chip.u{color:var(--acc)}.chip.t{color:#7a54b5}.chip.dash{background:none;border:1px dashed var(--line);color:var(--mute)}.chip.ok{border:1px solid var(--ok)}.chip.bad{border:1px solid var(--bad)}
+.ul{margin:0;padding-left:18px}.k{color:var(--mute)}summary{cursor:pointer}.md table{min-width:520px}.md h2{margin-top:6px}
+@media (max-width:600px){dl{grid-template-columns:1fr}.bar{grid-template-columns:120px 1fr 34px}main,header{padding-left:12px;padding-right:12px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Claude Skills Hub</h1>
+  <div class="sub" id="meta"></div>
+  <nav id="tabs"></nav>
+</header>
+<main id="app"></main>
+<dialog id="dlg"><div class="dh"><strong id="dt"></strong><button class="btn" id="close">Fechar</button></div><div class="db" id="db"></div></dialog>
+<!--CATALOGO-->
+<script>
+(function(){
+const C=window.CATALOG, app=document.getElementById('app');
+if(!C){app.innerHTML='<div class="note">Catálogo não encontrado. Gere com <code>python 00-Gestao/tools/build.py</code>.</div>';return}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chips=a=>(a||[]).map(x=>`<span class="chip">${esc(x)}</span>`).join('')||'—';
+const path=p=>`<div class="path">${esc(p)} <button class="btn" data-copy="${esc(p)}">copiar</button></div>`;
+const S=C.skills, R=C.recursos, sum=C.resumo;
+document.getElementById('meta').textContent=`Catálogo gerado em ${C.gerado_em.replace('T',' ')} · varredura ${C.varredura_em.replace('T',' ')} · somente leitura`;
+const V4=window.V4PANEL(C,esc);let gq='';
+const TABS=[['geral','Visão geral'],['busca','Buscar em tudo'],...V4.tabs.map(t=>[t[0],t[1]]),['skills','Competências'],['dup','Duplicidades e conflitos'],['rec','Outros recursos'],['repos','Quarentena'],['hist','Histórico'],['cob','Cobertura e limites'],['inst','Atualizar e instalar']];
+const F={pasta:'',q:'',proj:'',cat:'',esc:'',hom:'',inst:'',flag:''};
+let showCache=false;
+const base=()=>showCache?S:S.filter(s=>s.escopo!=='cache');
+let tab='geral', rq='', rt='';
+const count=(arr,f)=>{const m={};arr.forEach(x=>[].concat(f(x)).forEach(k=>m[k]=(m[k]||0)+1));return Object.entries(m).sort((a,b)=>b[1]-a[1])};
+const bars=(title,data,key)=>{const max=Math.max(1,...data.map(d=>d[1]));return `<div class="card"><h2 style="margin-top:0">${title}</h2>${data.slice(0,14).map(([k,v])=>`<div class="bar"><span>${key?`<a href="#" data-f="${key}" data-v="${esc(k)}" style="color:inherit">${esc(k)}</a>`:esc(k)}</span><span><i style="width:${v/max*100}%"></i></span><span>${v}</span></div>`).join('')}</div>`};
+const projs=s=>s.projetos.length?s.projetos:[s.projeto];
+function geral(){
+  const A=base();
+  const k=[['acervo','competências no acervo',''],['copias_skill_md','arquivos SKILL.md encontrados',''],['disponiveis_global_claude','disponíveis globalmente','global'],['somente_projeto','somente em projetos','projeto'],['desativadas','de plugins desligados','desativado'],['outros_agentes','só no Codex / outros agentes','fora'],['dispersas','dispersas (não instaladas)','disp'],['somente_cache','só em cache de ferramentas','cache'],['duplicadas','com cópias duplicadas','dup'],['divergentes','com versões divergentes','div'],['outros_recursos','outros recursos',''],['links_de_instalacao','links/junções',''],['zips_analisados','pacotes ZIP','']];
+  return `<div class="grid">${k.map(([key,l,go])=>`<button class="card" data-go="${go||(key==='outros_recursos'?'rec':key==='zips_analisados'||key==='links_de_instalacao'?'cob':'skills')}"><b>${sum[key]}</b>${l}</button>`).join('')}</div>
+  <div class="cols">${bars('Por categoria',count(A,s=>s.categoria),'cat')}${bars('Por escopo',count(A,s=>s.escopo),'esc')}${bars('Por homologação',count(A,s=>s.status_homologacao),'hom')}${bars('Por projeto / origem',count(A,projs),'proj')}${bars('Recursos que não são skills',count(R,r=>r.tipo))}${bars('Pasta da biblioteca',count(A,s=>s.pasta_biblioteca))}</div>`;
+}
+const opts=(vals,cur,label)=>`<option value="">${label}</option>`+vals.map(v=>`<option ${v===cur?'selected':''}>${esc(v)}</option>`).join('');
+function filtered(){const q=F.q.toLowerCase();return (F.esc==='cache'?S:base()).filter(s=>
+ (!q||(s.nome+' '+s.descricao+' '+s.finalidade).toLowerCase().includes(q))&&(!F.pasta||s.pasta_biblioteca===F.pasta)&&(!F.proj||projs(s).includes(F.proj))&&(!F.cat||s.categoria===F.cat)&&(!F.esc||s.escopo===F.esc)&&(!F.hom||s.status_homologacao===F.hom)&&(!F.inst||s.status_instalacao===F.inst)&&(!F.flag||(F.flag==='dup'?s.duplicada:F.flag==='div'?s.n_variantes>1:F.flag==='conf'?s.conflitos.length:F.flag==='disp'?['dispersa-nao-instalada','somente-em-pacote-ou-backup'].includes(s.status_instalacao):s.riscos.length)))}
+function rows(){const l=filtered();return `<div class="sub" style="margin-bottom:6px">${l.length} de ${S.length} · <label><input type="checkbox" id="cache" ${showCache?'checked':''}> incluir cache de ferramentas</label></div><div class="scroll"><table><thead><tr><th>Competência</th><th>Categoria</th><th>Escopo</th><th>Instalação</th><th>Homologação</th><th>Cópias</th><th>Alertas</th></tr></thead><tbody>${l.map(s=>`<tr class="row" tabindex="0" data-id="${s.id}"><td><strong>${esc(s.nome)}</strong><div class="desc">${esc(s.finalidade)}</div></td><td>${esc(s.categoria)}</td><td>${esc(s.escopo)}<div class="desc">${esc(projs(s).slice(0,2).join(', '))}</div></td><td>${esc(s.status_instalacao)}</td><td class="${s.status_homologacao.startsWith('homologada')?'ok':''}">${esc(s.status_homologacao)}</td><td>${s.n_copias}${s.n_variantes>1?` <span class="warn">(${s.n_variantes} versões)</span>`:''}</td><td>${s.conflitos.length?`<span class="chip warn">${s.conflitos.length} conflito(s)</span>`:''}${s.riscos.includes('comando-destrutivo')?'<span class="chip bad">destrutivo</span>':''}</td></tr>`).join('')}</tbody></table></div>`}
+function skills(){const u=f=>[...new Set(S.flatMap(f))].sort();
+ return `<div class="filters"><input type="search" id="q" placeholder="Pesquisar por nome ou finalidade" value="${esc(F.q)}">
+ <select data-s="pasta">${opts(u(s=>s.pasta_biblioteca),F.pasta,'Toda a biblioteca (mestre, projeto…)')}</select><select data-s="proj">${opts(u(projs),F.proj,'Todos os projetos')}</select><select data-s="cat">${opts(u(s=>s.categoria),F.cat,'Todas as categorias')}</select><select data-s="esc">${opts(u(s=>s.escopo),F.esc,'Todos os escopos')}</select><select data-s="hom">${opts(u(s=>s.status_homologacao),F.hom,'Toda homologação')}</select><select data-s="inst">${opts(u(s=>s.status_instalacao),F.inst,'Toda instalação')}</select>
+ <select data-s="flag"><option value="">Sem recorte extra</option>${[['dup','Duplicadas'],['div','Versões divergentes'],['conf','Com conflito'],['disp','Dispersas'],['risk','Com sinais de risco']].map(([v,l])=>`<option value="${v}" ${F.flag===v?'selected':''}>${l}</option>`).join('')}</select>
+ <button class="btn" id="clear">Limpar</button></div><div id="list">${rows()}</div>`}
+const row=s=>`<tr class="row" tabindex="0" data-id="${s.id}"><td><strong>${esc(s.nome)}</strong></td><td>${s.n_copias}</td><td>${s.n_variantes}</td><td class="desc">${s.conflitos.map(esc).join('<br>')||'cópias idênticas'}</td></tr>`;
+function dup(){const l=base().filter(s=>s.duplicada||s.conflitos.length).sort((a,b)=>b.n_variantes-a.n_variantes||b.n_copias-a.n_copias);
+ return `<h2>Conflitos comportamentais (curadoria)</h2><div class="cols">${C.conflitos_comportamentais.map(g=>`<div class="card"><strong>${esc(g.grupo)}</strong><div class="desc">${esc(g.nota)}</div><div>${chips(g.membros.filter(m=>S.some(s=>s.id==='skill-'+m)))}</div></div>`).join('')}</div>
+ <h2>Duplicidades e divergências (${l.length})</h2><div class="scroll"><table><thead><tr><th>Skill</th><th>Cópias</th><th>Versões</th><th>Conflitos</th></tr></thead><tbody>${l.map(row).join('')}</tbody></table></div>`}
+function recRows(){const q=rq.toLowerCase();const l=R.filter(r=>(!rt||r.tipo===rt)&&(!q||(r.nome+' '+r.descricao+' '+r.caminho+' '+r.projeto).toLowerCase().includes(q)));
+ return `<div class="sub" style="margin-bottom:6px">${l.length} de ${R.length}${l.length>600?' (mostrando 600; refine a busca)':''}</div><div class="scroll"><table><thead><tr><th>Recurso</th><th>Tipo</th><th>Projeto</th><th>Caminho</th></tr></thead><tbody>${l.slice(0,600).map(r=>`<tr><td><strong>${esc(r.nome)}</strong><div class="desc">${esc(r.descricao.slice(0,180))}</div></td><td>${esc(r.tipo)}</td><td>${esc(r.projeto)}</td><td>${path(r.caminho)}</td></tr>`).join('')}</tbody></table></div>`}
+function rec(){return `<div class="filters"><input type="search" id="rq" placeholder="Pesquisar recurso, projeto ou caminho" value="${esc(rq)}"><select id="rt">${opts([...new Set(R.map(r=>r.tipo))].sort(),rt,'Todos os tipos')}</select></div><div id="rlist">${recRows()}</div>`}
+const lst=a=>a&&a.length?`<ul style="margin:0;padding-left:18px">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'—';
+function repos(){const L=C.repositorios_candidatos;if(!L.length)return '<div class="note">Nenhuma auditoria registrada.</div>';
+ return `<div class="note">Nada aqui está instalado ou ativado. As cópias são ZIPs inertes em <code>09-Quarentena/_originais</code>.</div>${L.map(r=>`<div class="card" style="margin-bottom:12px"><h2 style="margin-top:0">${esc(r.repo)} <span class="chip ${r.nivel_risco==='baixo'?'ok':r.nivel_risco==='medio'?'warn':'bad'}">risco ${esc(r.nivel_risco)}</span><span class="chip">${esc(r.recomendacao)}</span></h2><div>${esc(r.resumo)}</div><dl>
+ <dt>Commit / tag</dt><dd><code>${esc(r.commit)}</code> ${esc(r.tag||'')}</dd><dt>Licença</dt><dd>${esc(r.licenca)}</dd><dt>Dependências</dt><dd>${chips(r.dependencias)}</dd><dt>Hooks</dt><dd>${lst(r.hooks)}</dd><dt>Acesso externo</dt><dd>${lst(r.rede)}</dd><dt>Telemetria</dt><dd>${esc(r.telemetria)}</dd><dt>Credenciais</dt><dd>${esc(r.credenciais)}</dd><dt>Riscos</dt><dd>${lst(r.riscos)}</dd><dt>Já existe aqui</dt><dd>${esc(r.comparacao||'')} ${chips(r.ja_existentes_com_mesmo_nome)}</dd><dt>Justificativa</dt><dd>${esc(r.justificativa)}</dd><dt>SHA-256 do ZIP</dt><dd><code>${esc(r.sha256)}</code></dd></dl></div>`).join('')}`}
+function hist(){return `<div class="note">O histórico começa na linha de base deste Hub. Versões anteriores só aparecem como variantes divergentes na ficha de cada skill.</div><div class="scroll"><table><thead><tr><th>Data</th><th>Evento</th><th>Skills</th><th>Mudanças</th></tr></thead><tbody>${C.historico.slice().reverse().map(h=>`<tr><td>${esc(h.data)}</td><td>${esc(h.evento)}</td><td>${h.total}</td><td>${h.mudancas.length?h.mudancas.slice(0,80).map(m=>`${esc(m.evento)}: ${esc(m.skill)}`).join('<br>'):'—'}</td></tr>`).join('')}</tbody></table></div>`}
+function cob(){return `<h2>Raízes varridas</h2><div class="scroll"><table><thead><tr><th>Raiz</th><th>Ambiente</th><th>Pastas</th><th>Achados</th><th>Negadas</th><th>Completa?</th></tr></thead><tbody>${C.cobertura.map(c=>`<tr><td class="path">${esc(c.raiz)}</td><td>${esc(c.ambiente)}</td><td>${c.diretorios}</td><td>${c.achados}</td><td>${c.n_negados}</td><td class="${c.truncado||c.n_erros?'warn':'ok'}">${c.truncado?'parcial (tempo esgotado)':c.n_erros?c.n_erros+' erro(s)':'sim'}</td></tr>`).join('')}</tbody></table></div>
+ <h2>MCPs configurados (somente nomes)</h2><div class="scroll"><table><thead><tr><th>Servidor</th><th>Transporte</th><th>Comando/host</th><th>Configurado em</th></tr></thead><tbody>${C.mcp_e_hooks.mcp.map(m=>`<tr><td>${esc(m.nome)}</td><td>${esc(m.transporte)}</td><td>${esc(m.comando||m.host)}</td><td class="path">${esc(m.origem)}</td></tr>`).join('')}</tbody></table></div>
+ <h2>Pacotes ZIP</h2><div class="scroll"><table><thead><tr><th>Pacote</th><th>SKILL.md</th><th>Observação</th></tr></thead><tbody>${C.pacotes_zip.map(z=>`<tr><td class="path">${esc(z.caminho)}</td><td>${z.skills}</td><td>${esc(z.erro)}</td></tr>`).join('')}</tbody></table></div>
+ <h2>Links e junções (${C.links.length})</h2><div class="scroll"><table><thead><tr><th>Link</th><th>Destino</th></tr></thead><tbody>${C.links.slice(0,500).map(l=>`<tr><td class="path">${esc(l.path)}</td><td class="path">${esc(l.target)}</td></tr>`).join('')}</tbody></table></div>`}
+function inst(){const cmd=c=>`<div class="path card">${esc(c)} <button class="btn" data-copy="${esc(c)}">copiar</button></div>`;
+ return `<div class="note">O painel não executa nada: não instala, não move e não apaga. Instalar ou ativar exige autorização explícita (ver DEPLOYMENT-PLAN.md).</div><h2>Atualizar o catálogo (na pasta do Hub)</h2>${cmd('python 00-Gestao/tools/scan.py')}${cmd('python 00-Gestao/tools/usage_mcp.py')}${cmd('python 00-Gestao/tools/baseline.py')}${cmd('python 00-Gestao/tools/registries.py')}${cmd('python 00-Gestao/tools/build.py')}${cmd('python 00-Gestao/tools/report.py')}<h2>Consultar de outro projeto</h2>${cmd('python "H:\\Meu Drive\\@NEWW\\@AGÊNCIA DO RENZO\\Claude Skills Hub\\00-Gestao\\tools\\hub.py" buscar video')}<h2>Documentos</h2>${chips(['README.md','DEPLOYMENT-PLAN.md','ROLLBACK-PLAN.md','SECURITY-POLICY.md','COMPATIBILITY.md','INVENTORY-REPORT.md','11-Distribuicao/PROTOCOLO.md'])}`}
+function open(id){const s=S.find(x=>x.id===id);if(!s)return;
+ document.getElementById('dt').textContent=s.nome;
+ const row=(k,v)=>`<dt>${k}</dt><dd>${v}</dd>`;
+ document.getElementById('db').innerHTML=`<p>${esc(s.descricao)}</p><dl>${row('ID',esc(s.id))}${row('Tipo',esc(s.tipo))}${row('Categoria',esc(s.categoria))}${row('Escopo',esc(s.escopo))}${row('Projeto',chips(projs(s)))}${row('Origem',esc(s.origem)+' · '+esc(s.classe_conteudo))}${row('Fonte canônica',path(s.caminho_original))}${row('Versão / commit',esc(s.versao)+' / '+esc(s.commit||'—'))}${row('Licença',esc(s.licenca))}${row('Dependências',chips(s.dependencias))}${row('Consumidores',chips(Object.entries(s.consumidores).map(([k,v])=>`${k} (${v})`)))}${row('Instalação',esc(s.status_instalacao))}${row('Homologação',esc(s.status_homologacao)+(s.evidencia_homologacao?' · '+esc(s.evidencia_homologacao):''))}${row('Ativação',esc(s.ativacao))}${row('Portabilidade',esc(s.portabilidade))}${row('Sinais de risco (heurística)',chips(s.riscos))}${row('Conflitos',lst(s.conflitos))}${row('Hash (conteúdo/pasta)',`<code>${s.md_hash} / ${s.tree_hash}</code>`)}</dl>
+ <h2>Cópias (${s.n_copias})</h2>${s.copias.length<s.n_copias?'<div class="sub">Mostrando '+s.copias.length+'. Lista completa em SKILLS-REGISTRY.json.</div>':''}${s.copias.map(c=>`<div class="card" style="margin-bottom:6px"><span class="chip">${esc(c.origem)}</span><span class="chip">versão ${esc(c.md_hash.slice(0,8))}</span><span class="chip">${esc(c.projeto)}</span>${path(c.caminho)}</div>`).join('')}`;
+ document.getElementById('dlg').showModal()}
+function gres(){if(gq.trim().length<2)return '<div class="note">Digite pelo menos 2 letras: tecnologia, skill, projeto, agente, finalidade ou status.</div>';
+ const q=gq.toLowerCase();const sk=S.filter(s=>s.escopo!=='cache'&&(s.nome+' '+s.descricao+' '+projs(s).join(' ')+' '+s.status_homologacao+' '+s.status_instalacao).toLowerCase().includes(q));
+ const bloco=(n,l,item)=>`<h2>${n} (${l.length})</h2>${l.length?`<div class="card">${l.slice(0,40).map(item).join('')}${l.length>40?'<div class="sub">mostrando 40</div>':''}</div>`:''}`;
+ return bloco('Skills',sk,s=>`<div><a href="#" data-id="${s.id}" style="color:var(--acc)">${esc(s.nome)}</a> <span class="chip">${esc(s.status_instalacao)}</span><span class="chip">${esc(s.status_homologacao)}</span></div>`)+V4.search(gq).map(([n,l])=>bloco(n,l,x=>`<div><strong>${esc(x.nome||x.item||x.id)}</strong> <span class="chip">${esc(x.estado||x.sistema||x.classe||x.prioridade||'')}</span></div>`)).join('')}
+function busca(){return `<div class="filters"><input type="search" id="gq" placeholder="Tecnologia, skill, projeto, agente, finalidade ou status" value="${esc(gq)}"></div><div id="gres">${gres()}</div>`}
+const V={geral,skills,dup,rec,repos,hist,cob,inst,busca,...Object.fromEntries(V4.tabs.map(t=>[t[0],t[2]]))};
+function draw(){document.getElementById('tabs').innerHTML=TABS.map(([k,l])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${l}</button>`).join('');app.innerHTML=V[tab]()}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-go],[data-f],[data-id],[data-copy],#close,#clear');if(!t)return;
+ if(t.dataset.copy!==undefined){navigator.clipboard&&navigator.clipboard.writeText(t.dataset.copy).then(()=>t.textContent='copiado');return}
+ if(t.id==='close')return document.getElementById('dlg').close();
+ if(t.id==='clear'){Object.keys(F).forEach(k=>F[k]='');return draw()}
+ if(t.dataset.tab){tab=t.dataset.tab;return draw()}
+ if(t.dataset.go){Object.keys(F).forEach(k=>F[k]='');const g=t.dataset.go;if(g==='global'){F.esc='global';F.inst='instalada';tab='skills'}else if(g==='projeto'){F.esc='projeto';tab='skills'}else if(['dup','div','disp'].includes(g)){F.flag=g;tab='skills'}else if(g==='fora'){F.esc='global-fora-do-claude';tab='skills'}else if(g==='desativado'){F.inst='plugin-desativado';tab='skills'}else if(g==='cache'){F.esc='cache';tab='skills'}else tab=g;return draw()}
+ if(t.dataset.f){e.preventDefault();Object.keys(F).forEach(k=>F[k]='');F[t.dataset.f]=t.dataset.v;tab='skills';return draw()}
+ if(t.dataset.id){e.preventDefault();open(t.dataset.id)}});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('tr[data-id]'))open(e.target.dataset.id)});
+document.addEventListener('input',e=>{if(e.target.id==='gq'){gq=e.target.value;document.getElementById('gres').innerHTML=gres()}if(e.target.id==='q'){F.q=e.target.value;document.getElementById('list').innerHTML=rows()}if(e.target.id==='rq'){rq=e.target.value;document.getElementById('rlist').innerHTML=recRows()}});
+document.addEventListener('change',e=>{if(e.target.id==='cache'){showCache=e.target.checked;return draw()}if(e.target.dataset.s){F[e.target.dataset.s]=e.target.value;document.getElementById('list').innerHTML=rows()}if(e.target.id==='rt'){rt=e.target.value;document.getElementById('rlist').innerHTML=recRows()}});
+draw();
+})();
+</script>
+</body>
+</html>

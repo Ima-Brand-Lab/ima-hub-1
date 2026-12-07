@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlow Harbour Rentals</title>
+<link href="https://fonts.googleapis.com/css?family=Inter:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+<script src="https://widgets.example.com/chat-loader.js"></script>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><a href="/">Marlow Harbour Rentals</a></header>
+<main>
+  <h1>Boats for a day on the water</h1>
+  <img src="photos/hero-original-6000x4000.jpg" alt="Sailing boat leaving the harbour" loading="lazy">
+
+  <label for="q">Search boats</label>
+  <input id="q" type="search" name="q" autocomplete="off">
+  <ul id="results"></ul>
+
+  <section>
+    <h2>Our fleet</h2>
+    <img src="photos/fleet-1.png" alt="White day cruiser">
+    <img src="photos/fleet-2.png" alt="Blue sailing yacht">
+    <img src="photos/fleet-3.png" alt="Small motor boat">
+    <img src="photos/map.webp" alt="Harbour map" width="800" height="500" loading="lazy" decoding="async">
+    <img src="loops/waves-12mb.gif" alt="Waves">
+  </section>
+
+  <section>
+    <h2>Booking history</h2>
+    <ul id="history"></ul>
+  </section>
+
+  <section>
+    <h2>Ask for a quote</h2>
+    <form id="quote">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <button type="submit">Send request</button>
+      <p id="msg" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<script>
+async function boot() {
+  const boats = await fetch("/api/boats").then((r) => r.json());
+  const prices = await fetch("/api/prices").then((r) => r.json());
+  const weather = await fetch("/api/weather").then((r) => r.json());
+  const count = await fetch("/api/boats").then((r) => r.json()).then((b) => b.length);
+
+  const history = await fetch("/api/bookings?all=true").then((r) => r.json());
+  const list = document.getElementById("history");
+  for (const row of history) {
+    list.innerHTML += `<li><img src="photos/thumb-${row.id}.png" alt=""> ${row.name}</li>`;
+  }
+
+  for (const li of list.children) {
+    li.style.width = list.offsetWidth - 20 + "px";
+  }
+
+  setTimeout(() => {
+    const banner = document.createElement("div");
+    banner.textContent = `${count} boats available, ${weather.summary}, from ${prices.min}`;
+    banner.style.height = "120px";
+    document.body.prepend(banner);
+  }, 2500);
+}
+boot();
+
+document.getElementById("q").addEventListener("input", async (e) => {
+  const found = await fetch("/api/search?q=" + e.target.value).then((r) => r.json());
+  document.getElementById("results").innerHTML = found.map((f) => `<li>${f.name}</li>`).join("");
+});
+
+document.getElementById("quote").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const msg = document.getElementById("msg");
+  msg.textContent = "Sending…";
+  try {
+    await fetch("https://api.partner.example.com/quote", {
+      method: "POST",
+      body: JSON.stringify({ id: crypto.randomUUID(), email: e.target.email.value }),
+    });
+    msg.textContent = "Sent.";
+  } catch {
+    msg.textContent = "Try again.";
+  }
+});
+</script>
+</body>
+</html>

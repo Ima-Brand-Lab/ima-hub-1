@@ -1,0 +1,41 @@
+{
+ "_leia": "Referencia web performance (05/12/2026). 1-31 = praticas; 100-101 = transversais. 'maiusculas' diferencia caixa.",
+ "termos": {
+  "1": "skeleton (screen|loader|loading|state|ui)|skeletons?\\b.{0,40}(loading|placeholder)|loading skeleton",
+  "2": "\\bavif\\b|\\bwebp\\b",
+  "3": "dedup\\w* (requests?|api|fetch|calls?)|request dedup|duplicate (api )?(requests?|calls?|fetch)",
+  "4": "debounc",
+  "5": "paginat",
+  "6": "\\bCDN\\b",
+  "7": "(job|task|message) queue|background (job|worker)|bullmq|\\bcelery\\b|\\bsidekiq\\b",
+  "8": "\\bN\\+1\\b",
+  "9": "brotli|gzip (compress|encoding)|content-encoding",
+  "10": "\\bredis\\b",
+  "11": "unused (dependenc|package|module)|depcheck|\\bknip\\b|dependency bloat",
+  "12": "timeout.{0,50}(external|third.party|api call|request)|(external|third.party|api).{0,50}timeout|AbortSignal\\.timeout",
+  "13": "stream\\w* (response|token|llm|completion|ai )|(llm|token) streaming|streamText|server-sent events",
+  "14": "optimistic (ui|update)|useOptimistic",
+  "15": "lazy.?load|loading=[\\\"']lazy",
+  "16": "Promise\\.all\\b|parallel(ize)? (requests?|fetch)|request waterfall|waterfalls?\\b",
+  "17": "(database|db) index|CREATE INDEX|missing index|query index",
+  "18": "opentelemetry|\\bOTel\\b",
+  "19": "(same|co-?locat\\w+) (region|database)|database (in|close to).{0,30}region|latency between (server|app) and (database|db)",
+  "20": "server.side render|\\bSSR\\b|static site generation|\\bSSG\\b|server components?",
+  "21": "(defer|lazy).{0,40}third.party|third.party scripts?|next/script|partytown",
+  "22": "code.?split|dynamic import|React\\.lazy|next/dynamic",
+  "23": "virtuali[sz](ed?|ation)\\b.{0,30}(list|scroll|row)|(list|scroll).{0,30}virtuali[sz]|react-window|tanstack.virtual|content-visibility",
+  "24": "SELECT \\*|select only (the )?(needed|required) (columns|fields)|over.?fetching",
+  "25": "connection pool|pgbouncer|pooler",
+  "26": "re-?renders?\\b.{0,40}(avoid|prevent|unnecessary|memo)|(avoid|prevent|unnecessary).{0,30}re-?render|useMemo|React\\.memo",
+  "27": "cache-control|immutable.{0,30}cache|browser cach|etag",
+  "28": "load balanc|horizontal(ly)? scal",
+  "29": "self.host\\w* fonts?|font-display|fontsource|next/font|subset\\w* fonts?",
+  "30": "real user monitoring|\\bRUM\\b|web-vitals (library|package)|onLCP|CrUX|field data",
+  "31": "slow (3G|4G|network)|network throttl|real (mobile )?device|mobile (performance )?test",
+  "100": "core web vitals|\\bLCP\\b|\\bCLS\\b|\\bINP\\b",
+  "101": "lighthouse|pagespeed"
+ },
+ "maiusculas": [
+  "6"
+ ]
+}

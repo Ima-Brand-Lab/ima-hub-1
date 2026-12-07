@@ -1,0 +1,132 @@
+{
+ "D4Vinci/Scrapling": {
+  "commit": "6c61f60fc4bed0e3c673cc425bb5cd29671f39a1",
+  "data_commit": "2026-12-03T19:15:52+02:00",
+  "tag": "v0.5.2",
+  "arquivos": 719,
+  "procedencia": {
+   "fork": false,
+   "criado": "2024-10-13",
+   "estrelas": 108051,
+   "licenca_api": "BSD-3-Clause",
+   "arquivado": false
+  }
+ },
+ "DietrichGebert/ponytail": {
+  "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+  "data_commit": "2026-11-22T03:31:58+01:00",
+  "tag": "v5.3.3",
+  "arquivos": 219,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-06-12",
+   "estrelas": 204940,
+   "licenca_api": "MIT",
+   "arquivado": false
+  }
+ },
+ "JuliusBrussee/caveman": {
+  "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+  "data_commit": "2026-11-29T22:19:03-08:00",
+  "tag": "v5.1.0",
+  "arquivos": 1948,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-04-04",
+   "estrelas": 124930,
+   "licenca_api": "Apache-2.0",
+   "arquivado": false
+  }
+ },
+ "blader/humanizer": {
+  "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "data_commit": "2026-11-19T10:53:14-08:00",
+  "tag": "v4.0.0",
+  "arquivos": 15,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-01-18",
+   "estrelas": 77121,
+   "licenca_api": "MIT",
+   "arquivado": false
+  }
+ },
+ "cathrynlavery/diagram-design": {
+  "commit": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+  "data_commit": "2026-12-01T23:45:53Z",
+  "tag": "",
+  "arquivos": 823,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-04-16",
+   "estrelas": 79223,
+   "licenca_api": "MIT",
+   "arquivado": false
+  }
+ },
+ "heydamir/unslop": {
+  "commit": "8091f22aaf303843caf45528541f746b4767e3de",
+  "data_commit": "2026-12-05T02:47:49+03:00",
+  "tag": "",
+  "arquivos": 30,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-10-29",
+   "estrelas": 26234,
+   "licenca_api": "CC-BY-4.0",
+   "arquivado": false
+  }
+ },
+ "mvanhorn/last30days-skill": {
+  "commit": "f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7",
+  "data_commit": "2026-12-02T23:03:27Z",
+  "tag": "v4.9.0",
+  "arquivos": 914,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-01-23",
+   "estrelas": 80735,
+   "licenca_api": "MIT",
+   "arquivado": false
+  }
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "commit": "81926e821c58e2fd2072db285ff21ae68c19d01f",
+  "data_commit": "2026-12-05T08:04:30+07:00",
+  "tag": "v2.15.0",
+  "arquivos": 784,
+  "procedencia": {
+   "fork": false,
+   "criado": "2025-11-30",
+   "estrelas": 158827,
+   "licenca_api": "MIT",
+   "arquivado": false
+  }
+ },
+ "obra/superpowers": {
+  "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "data_commit": "2026-11-03T14:17:07-08:00",
+  "tag": "v7.0.2",
+  "arquivos": 236,
+  "procedencia": {
+   "fork": false,
+   "criado": "2025-10-09",
+   "estrelas": 332886,
+   "licenca_api": "MIT",
+   "arquivado": false
+  }
+ },
+ "virgiliojr94/book-to-skill": {
+  "commit": "7675fe1c59cd0999953a0935c5617185370724e9",
+  "data_commit": "2026-12-03T19:52:49-04:00",
+  "tag": "v2.1.0",
+  "arquivos": 205,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-05-01",
+   "estrelas": 39712,
+   "licenca_api": "MIT",
+   "arquivado": false
+  }
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "pagina": "defeitos/index.html",
+ "larguras": [
+  {
+   "largura": 390,
+   "rolagem_horizontal": true,
+   "elementos_fora": [
+    "div"
+   ],
+   "imagens_sem_alt": 1,
+   "etiquetas_no_html": [
+    "https://www.googletagmanager.invalid/gtm.js?id=GTM-FICTICIO",
+    "https://www.googletagmanager.invalid/gtm.js?id=GTM-FICTICIO"
+   ],
+   "raster_cobrindo_a_pagina": [],
+   "caracteres_de_texto": 24,
+   "alvos_menores_que_24px": 0,
+   "seo": {
+    "lang": null,
+    "title": "Defeitos plantados (teste negativo da auditoria)",
+    "description": null,
+    "viewport": false,
+    "h1": 0,
+    "canonical": null,
+    "og_image": false,
+    "dados_estruturados": 0
+   },
+   "erros": [
+    "falha de carga: https://www.googletagmanager.invalid/gtm.js?id=GTM-FICTICIO",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+   ],
+   "axe": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "elementos": 1
+    },
+    {
+     "id": "html-has-lang",
+     "impacto": "serious",
+     "elementos": 1
+    },
+    {
+     "id": "image-alt",
+     "impacto": "critical",
+     "elementos": 1
+    },
+    {
+     "id": "landmark-one-main",
+     "impacto": "moderate",
+     "elementos": 1
+    },
+    {
+     "id": "page-has-heading-one",
+     "impacto": "moderate",
+     "elementos": 1
+    },
+    {
+     "id": "region",
+     "impacto": "moderate",
+     "elementos": 2
+    }
+   ]
+  },
+  {
+   "largura": 1440,
+   "rolagem_horizontal": false,
+   "elementos_fora": [],
+   "imagens_sem_alt": 1,
+   "etiquetas_no_html": [
+    "https://www.googletagmanager.invalid/gtm.js?id=GTM-FICTICIO",
+    "https://www.googletagmanager.invalid/gtm.js?id=GTM-FICTICIO"
+   ],
+   "raster_cobrindo_a_pagina": [
+    "img"
+   ],
+   "caracteres_de_texto": 24,
+   "alvos_menores_que_24px": 0,
+   "seo": {
+    "lang": null,
+    "title": "Defeitos plantados (teste negativo da auditoria)",
+    "description": null,
+    "viewport": false,
+    "h1": 0,
+    "canonical": null,
+    "og_image": false,
+    "dados_estruturados": 0
+   },
+   "erros": [
+    "falha de carga: https://www.googletagmanager.invalid/gtm.js?id=GTM-FICTICIO",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+   ],
+   "axe": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "elementos": 1
+    },
+    {
+     "id": "html-has-lang",
+     "impacto": "serious",
+     "elementos": 1
+    },
+    {
+     "id": "image-alt",
+     "impacto": "critical",
+     "elementos": 1
+    },
+    {
+     "id": "landmark-one-main",
+     "impacto": "moderate",
+     "elementos": 1
+    },
+    {
+     "id": "page-has-heading-one",
+     "impacto": "moderate",
+     "elementos": 1
+    },
+    {
+     "id": "region",
+     "impacto": "moderate",
+     "elementos": 2
+    }
+   ]
+  }
+ ],
+ "impeditivos": [
+  "etiqueta inserida mais de uma vez no HTML: https://www.googletagmanager.invalid/gtm.js?id=GTM-FICTICIO",
+  "390px: rolagem horizontal (div)",
+  "390px: 2 erro(s) de console ou carga",
+  "390px: 1 imagem(ns) sem alt",
+  "390px: acessibilidade color-contrast (serious, 1)",
+  "390px: acessibilidade html-has-lang (serious, 1)",
+  "390px: acessibilidade image-alt (critical, 1)",
+  "1440px: 2 erro(s) de console ou carga",
+  "1440px: 1 imagem(ns) sem alt",
+  "1440px: possivel layout rasterizado (img)",
+  "1440px: acessibilidade color-contrast (serious, 1)",
+  "1440px: acessibilidade html-has-lang (serious, 1)",
+  "1440px: acessibilidade image-alt (critical, 1)"
+ ],
+ "avisos": [
+  "SEO: lang ausente",
+  "SEO: description ausente",
+  "SEO: viewport ausente",
+  "SEO: h1 ausente",
+  "SEO: canonical ausente",
+  "SEO: og_image ausente",
+  "SEO: dados_estruturados ausente",
+  "Etiquetas carregam antes de qualquer interacao: conferir a regra de consentimento do projeto"
+ ],
+ "hosts_externos_sem_interacao": [
+  "www.googletagmanager.invalid"
+ ],
+ "etiquetas_carregadas_sem_interacao": [
+  "https://www.googletagmanager.invalid/gtm.js?id=GTM-FICTICIO"
+ ]
+}

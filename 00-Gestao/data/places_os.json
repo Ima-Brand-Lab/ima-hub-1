@@ -1,0 +1,517 @@
+{
+ "situacao": "05/12/2026: núcleo local, agentes Claude invocados em pilotos e ponte Adobe isolada existem; produção, agentes Adobe, acesso remoto e Mercúrio desligados; nenhuma competência criativa homologada profissionalmente. Análise somente leitura, sem executar testes.",
+ "capacidades": [
+  {
+   "nome": "Núcleo local persistente (fila, dependências, travas, orçamento, checkpoints)",
+   "classe": "existente",
+   "evidencia": "places_os/engine.py, store.py; testes relatados",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Execução isolada do Claude Code (assinatura, ambiente em lista branca, sem repetição automática)",
+   "classe": "existente",
+   "evidencia": "places_os/claude_code.py",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Gateway MCP tipado para o Atlas",
+   "classe": "existente",
+   "evidencia": "places_mcp.py, places_os/gateway.py; reports/COMPETENCIAS.json",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "MCP casa por ordem (conhecimento, skills, checkpoint, DESIGN.md, intervenções)",
+   "classe": "existente",
+   "evidencia": "casa_mcp.py; sem uso por modelo registrado",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Ponte Adobe com worker em usuário dedicado",
+   "classe": "existente",
+   "evidencia": "places_os/bridge.py, tools/adobe/worker.py; reports/FASE5_5.md, FASE6_1.md (relatado)",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Operações e pré-voo InDesign, extração PSD (material fictício)",
+   "classe": "existente",
+   "evidencia": "reports/FASE5_7B.md, FASE6_1.md",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Verificação objetiva de entregáveis e estado de produção incompleta",
+   "classe": "existente",
+   "evidencia": "places_os/verificacao.py",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Recuperação lexical SQLite FTS5/BM25 por escopo",
+   "classe": "existente",
+   "evidencia": "places_os/conhecimento.py; reports/evidence/fase6_recuperacao_e_contexto.json",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Ciclo de aprendizado com aprovação do operador e regressão",
+   "classe": "existente",
+   "evidencia": "places_os/aprendizado.py; reports/evidence/fase6_aprendizados.json",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Auditoria Hermes/Atena com contrato 2.0 e transporte manual",
+   "classe": "existente",
+   "evidencia": "places_os/hermes.py, atena.py; docs/ATENA.md (contrato 2.0 só com fixtures)",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Gerenciador de skills com estados de uso separados",
+   "classe": "existente",
+   "evidencia": "places_os/skillmgr.py, 02_SKILLS/CATALOGO.json",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Testes automatizados",
+   "classe": "existente",
+   "evidencia": "reports/FASE6_2_FECHAMENTO.md: 469 OK (não reexecutados nesta análise); 439 funções test_ contadas",
+   "confianca": "fortemente-indicada"
+  },
+  {
+   "nome": "Mecanismos de recuperação de falhas",
+   "classe": "existente",
+   "evidencia": "docs/EXECUCAO_E_RECUPERACAO.md; worker.recover_stale; atualizar_instalado.ps1",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Intake com cópias isoladas, hashes e descoberta controlada",
+   "classe": "existente",
+   "evidencia": "places_os/intake.py, discovery.py",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Agentes Apolo e Íris acionando Adobe",
+   "classe": "disponivel-nao-usada",
+   "evidencia": "CONFIG.local.json adobe_isolation.agents_enabled=false",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Base de conhecimento por cliente/demanda e DESIGN.md",
+   "classe": "disponivel-nao-usada",
+   "evidencia": "FASE6_1.md: nenhum DESIGN.md encaminhado; conteúdo de cliente indexado não inspecionado",
+   "confianca": "fortemente-indicada"
+  },
+  {
+   "nome": "Infraestrutura de avaliação cega e Skill Creator/Evals",
+   "classe": "disponivel-nao-usada",
+   "evidencia": "places_os/avaliacao.py; FASE6_2_FECHAMENTO.md: sem execução com modelo",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Prompts v2 e retomada nativa de sessão",
+   "classe": "disponivel-nao-usada",
+   "evidencia": "docs/INTELIGENCIA_PROFISSIONAL.md: v1 padrão, retomada desligada",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Skills externas fixadas por commit e hash",
+   "classe": "disponivel-nao-usada",
+   "evidencia": "externos/COMPONENTES.json; competência pendente",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Mercúrio real, OpenBot e acesso remoto",
+   "classe": "disponivel-nao-usada",
+   "evidencia": "CONFIG.local.json: desligados; docs/MERCURIO.md, OPENBOT_ATLAS.md",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Vídeo (FFmpeg, Premiere, After Effects)",
+   "classe": "disponivel-nao-usada",
+   "evidencia": "reports/COMPETENCIAS.json: instalados e não expostos",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Qualidade criativa homologada profissionalmente",
+   "classe": "lacuna",
+   "evidencia": "FASE6_ONDAS_3_E_4.md, FASE6_FECHAMENTO.md; FASE5_7A.md",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Rubrica fixa e prova comparativa executada",
+   "classe": "lacuna",
+   "evidencia": "FASE5_7A.md seção 7",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Busca semântica e recuperação de referências visuais",
+   "classe": "lacuna",
+   "evidencia": "conhecimento.py: sem embeddings",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Conferência automática de texto, ortografia e dados comerciais",
+   "classe": "lacuna",
+   "evidencia": "verificacao.py",
+   "confianca": "fortemente-indicada"
+  },
+  {
+   "nome": "Verificação de cor, resolução, perfil e sangria completa no PDF; Illustrator por agente",
+   "classe": "lacuna",
+   "evidencia": "FASE5_7B.md limitações; backlog",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Canal de intervenção ao vivo verificado",
+   "classe": "lacuna",
+   "evidencia": "docs/INTELIGENCIA_PROFISSIONAL.md; menção divergente a SendMessage em relatório privado",
+   "confianca": "fortemente-indicada"
+  },
+  {
+   "nome": "Controle de versão e backup automático com restauração ensaiada",
+   "classe": "lacuna",
+   "evidencia": "sem .git; cópia manual do runtime",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Documentos de estado atualizados",
+   "classe": "lacuna",
+   "evidencia": "README.md e ESTADO_DO_PROJETO.md da raiz; COMPETENCIAS.json versão 5.4",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Portabilidade em outro computador",
+   "classe": "lacuna",
+   "evidencia": "FASE6_ONDAS_3_E_4.md: não testada",
+   "confianca": "comprovada"
+  },
+  {
+   "nome": "Controlar a rede da sessão dedicada antes de ligar os agentes",
+   "classe": "proposta",
+   "evidencia": "`provision_isolation.ps1` não cria regra de rede; `isolation_check.py` testa arquivos e processos, não saída de rede; `run_script` no worker não passa pelo filtro que bloqueia `Socket` e comandos (esse filtro existe só em `tools/pilot/pilot_tools.py`).",
+   "confianca": "hipotetica"
+  },
+  {
+   "nome": "Acesso por demanda com retirada ao encerrar",
+   "classe": "proposta",
+   "evidencia": "`places_os/intake.py::acl_commands` só concede; não encontrei comando que retire o acesso de demanda encerrada.",
+   "confianca": "hipotetica"
+  },
+  {
+   "nome": "Ampliar o verificador de isolamento e proteger os resultados",
+   "classe": "proposta",
+   "evidencia": "sondagem externa padrão só em `H:\\`; outras pastas de `D:` e o servidor de rede citado na fase 5.6A não aparecem; o usuário dedicado tem Modify em `caixa`, onde ficam relatório, resultados e pré-voo usados pelo portão técnico (a 5.7B reconhece que daria para forjar).",
+   "confianca": "hipotetica"
+  },
+  {
+   "nome": "Controle de versão e backup com restauração ensaiada",
+   "classe": "proposta",
+   "evidencia": "não há `.git`; `docs/EXECUCAO_E_RECUPERACAO.md` pede cópia manual do runtime; banco, aprendizados e conhecimento são locais.",
+   "confianca": "hipotetica"
+  },
+  {
+   "nome": "Rubrica criativa fixa e prova comparativa",
+   "classe": "proposta",
+   "evidencia": "fase 5.7A, seção 7; `places_os/avaliacao.py` pronto e sem execução real.",
+   "confianca": "hipotetica"
+  },
+  {
+   "nome": "Calibrar a Atena antes de confiar nela",
+   "classe": "proposta",
+   "evidencia": "roteiros em `homologacao/atena/ROTEIRO.md` e `reports/homologacao_pro` (não executados).",
+   "confianca": "hipotetica"
+  },
+  {
+   "nome": "Transferência de identidade verificável",
+   "classe": "proposta",
+   "evidencia": "causas C8 e C10 da fase 5.7A; DESIGN.md validado só com dados fictícios; nenhum encaminhado.",
+   "confianca": "hipotetica"
+  },
+  {
+   "nome": "Conferência determinística de texto e dados comerciais",
+   "classe": "proposta",
+   "evidencia": "`verificacao.py` não compara redação com o texto do arquivo; divergências comerciais e de acentuação aparecem nos registros da 5.6B e na curadoria.",
+   "confianca": "hipotetica"
+  },
+  {
+   "nome": "Entregar conhecimento do Hub como pacote avaliável e medir a recuperação",
+   "classe": "proposta",
+   "evidencia": "base com quatro itens; avaliação com três consultas.",
+   "confianca": "hipotetica"
+  },
+  {
+   "nome": "Atualizar a fonte única de estado",
+   "classe": "proposta",
+   "evidencia": "item 3.3.",
+   "confianca": "hipotetica"
+  }
+ ],
+ "agentes": [
+  {
+   "nome": "Atlas",
+   "funcao": "Coordenação e pré-produção",
+   "competencias_recomendadas": [
+    "completude de briefing",
+    "entregáveis verificáveis e critérios mensuráveis",
+    "conferência de dados comerciais",
+    "retomada"
+   ],
+   "evidencia": "places_os/atlas.py, gateway.py; reports/COMPETENCIAS.json"
+  },
+  {
+   "nome": "Apolo",
+   "funcao": "Direção de arte",
+   "competencias_recomendadas": [
+    "inventário de identidade",
+    "curadoria de referências",
+    "direção criativa justificada",
+    "crítica visual",
+    "DESIGN.md"
+   ],
+   "evidencia": "places_os/apolo.py; pareceres 8,2 e 8,4 corrigir"
+  },
+  {
+   "nome": "Íris",
+   "funcao": "Design e produção gráfica",
+   "competencias_recomendadas": [
+    "operações Adobe",
+    "tipografia e composição",
+    "tratamento fotográfico fiel",
+    "fechamento e pré-voo",
+    "autocrítica sobre prova renderizada"
+   ],
+   "evidencia": "places_os/derivacao.py, pilot.py; FASE3_2.md; FASE5_7A.md"
+  },
+  {
+   "nome": "Hermes",
+   "funcao": "Gateway de auditoria (código, sem IA)",
+   "competencias_recomendadas": [
+    "empacotamento e hash",
+    "pré-voo",
+    "comparação de texto",
+    "pacote cego"
+   ],
+   "evidencia": "places_os/hermes.py"
+  },
+  {
+   "nome": "Atena",
+   "funcao": "Auditoria independente externa (ChatGPT, manual)",
+   "competencias_recomendadas": [
+    "rubrica calibrada",
+    "auditoria integrada",
+    "legibilidade e contraste",
+    "separar erro, sugestão e pendência"
+   ],
+   "evidencia": "docs/ATENA.md; homologação não executada"
+  },
+  {
+   "nome": "Orfeu",
+   "funcao": "Audiovisual (não ativado)",
+   "competencias_recomendadas": [
+    "montagem e motion",
+    "áudio",
+    "QA do render"
+   ],
+   "evidencia": "01_AGENTS; roteamento.py"
+  },
+  {
+   "nome": "Dédalo",
+   "funcao": "Web e automação (não ativado)",
+   "competencias_recomendadas": [
+    "segurança e testes",
+    "acessibilidade e privacidade",
+    "frontend",
+    "endurecimento da ponte"
+   ],
+   "evidencia": "01_AGENTS; docs/PLANEJAMENTO_ESPECIALISTAS.md"
+  },
+  {
+   "nome": "Clio",
+   "funcao": "Redação sob demanda (standby)",
+   "competencias_recomendadas": [
+    "redação e voz de marca",
+    "revisão em português quando pedida"
+   ],
+   "evidencia": "01_AGENTS; POLITICA_MODELOS.json"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "PR-01",
+   "titulo": "Controlar a rede da sessão dedicada antes de ligar os agentes",
+   "evidencia": "`provision_isolation.ps1` não cria regra de rede; `isolation_check.py` testa arquivos e processos, não saída de rede; `run_script` no worker não passa pelo filtro que bloqueia `Socket` e comandos (esse filtro existe só em `tools/pilot/pilot_tools.py`).",
+   "beneficio": "reduz saída indevida de material de cliente.",
+   "riscos": "quebrar login ou licença Adobe; falsa segurança se for só filtro de texto.",
+   "dependencias": "decisão do operador, administrador do Windows.",
+   "testes": "na sessão dedicada, em janela própria e fora da homologação em curso, tentar conexão a destino de teste controlado (deve falhar) e repetir o teste nativo dos três aplicativos.",
+   "rollback": "remover a regra de firewall; retirar o filtro.",
+   "prioridade": "P1"
+  },
+  {
+   "id": "PR-02",
+   "titulo": "Acesso por demanda com retirada ao encerrar",
+   "evidencia": "`places_os/intake.py::acl_commands` só concede; não encontrei comando que retire o acesso de demanda encerrada.",
+   "beneficio": "uma demanda não enxerga outra.",
+   "riscos": "retirar acesso de demanda ainda em uso.",
+   "dependencias": "definição de \"demanda encerrada\"; permissão do operador sobre as pastas.",
+   "testes": "duas demandas sentinela; script da segunda não lê nem escreve na primeira.",
+   "rollback": "reaplicar os comandos de concessão daquela demanda.",
+   "prioridade": "P1"
+  },
+  {
+   "id": "PR-03",
+   "titulo": "Ampliar o verificador de isolamento e proteger os resultados",
+   "evidencia": "sondagem externa padrão só em `H:\\`; outras pastas de `D:` e o servidor de rede citado na fase 5.6A não aparecem; o usuário dedicado tem Modify em `caixa`, onde ficam relatório, resultados e pré-voo usados pelo portão técnico (a 5.7B reconhece que daria para forjar).",
+   "beneficio": "isolamento provado onde importa; portão técnico mais confiável.",
+   "riscos": "mudar permissões pode parar o worker.",
+   "dependencias": "PR-02; lista de caminhos que devem ser negados.",
+   "testes": "sondas adicionais negadas; resultado forjado recusado; regressão de `tests/test_phase54` e `55`.",
+   "rollback": "`worker\\_anterior` e permissões anteriores registradas.",
+   "prioridade": "P2"
+  },
+  {
+   "id": "PR-04",
+   "titulo": "Controle de versão e backup com restauração ensaiada",
+   "evidencia": "não há `.git`; `docs/EXECUCAO_E_RECUPERACAO.md` pede cópia manual do runtime; banco, aprendizados e conhecimento são locais.",
+   "beneficio": "voltar atrás com segurança; não perder aprendizados.",
+   "riscos": "versionar material de cliente ou segredo por engano; git dentro do Drive pode corromper.",
+   "dependencias": "repositório local fora do Drive; revisão do `.gitignore` (incluir `entrada/`).",
+   "testes": "restaurar em pasta temporária e rodar `verify_package` e a suíte.",
+   "rollback": "apagar apenas o repositório e a rotina novos.",
+   "prioridade": "P2"
+  },
+  {
+   "id": "PR-05",
+   "titulo": "Rubrica criativa fixa e prova comparativa",
+   "evidencia": "fase 5.7A, seção 7; `places_os/avaliacao.py` pronto e sem execução real.",
+   "beneficio": "saber se o Places entrega melhor que o método direto.",
+   "riscos": "consumo da assinatura; amostra pequena; viés do avaliador.",
+   "dependencias": "autorização, três demandas, rubrica definida antes.",
+   "testes": "mesmas cópias nos dois braços, avaliação cega, métricas já propostas.",
+   "rollback": "não altera o sistema; resultados ficam arquivados sem promover nada.",
+   "prioridade": "P2"
+  },
+  {
+   "id": "PR-06",
+   "titulo": "Calibrar a Atena antes de confiar nela",
+   "evidencia": "roteiros em `homologacao/atena/ROTEIRO.md` e `reports/homologacao_pro` (não executados).",
+   "beneficio": "auditoria que acha erro sem inventar correção.",
+   "riscos": "envio de material de cliente (hoje não autorizado); contaminação por memória da conta.",
+   "dependencias": "autorização por conjunto, controle de dados da conta, gabaritos validados.",
+   "testes": "critérios do próprio roteiro, com e sem a skill, três casos por braço.",
+   "rollback": "manter a skill experimental; revogar autorização (não recolhe o já enviado).",
+   "prioridade": "P2"
+  },
+  {
+   "id": "PR-07",
+   "titulo": "Transferência de identidade verificável",
+   "evidencia": "causas C8 e C10 da fase 5.7A; DESIGN.md validado só com dados fictícios; nenhum encaminhado.",
+   "beneficio": "impede derivação superficial.",
+   "riscos": "engessar a criação; inventário errado virar regra.",
+   "dependencias": "peça-matriz aprovada por humano; inspeção nativa.",
+   "testes": "a entrega que troca só um elemento deve reprovar; comparação com e sem o inventário.",
+   "rollback": "revogar o documento na base (`estado revogado`).",
+   "prioridade": "P2"
+  },
+  {
+   "id": "PR-08",
+   "titulo": "Conferência determinística de texto e dados comerciais",
+   "evidencia": "`verificacao.py` não compara redação com o texto do arquivo; divergências comerciais e de acentuação aparecem nos registros da 5.6B e na curadoria.",
+   "beneficio": "menos erro caro chegando ao operador.",
+   "riscos": "falso alarme com quebras e variações legítimas.",
+   "dependencias": "redação aprovada estruturada; texto extraído por inspeção nativa.",
+   "testes": "defeitos plantados em material fictício, todos detectados.",
+   "rollback": "desligar a checagem ou rebaixá-la a aviso.",
+   "prioridade": "P3"
+  },
+  {
+   "id": "PR-09",
+   "titulo": "Entregar conhecimento do Hub como pacote avaliável e medir a recuperação",
+   "evidencia": "base com quatro itens; avaliação com três consultas.",
+   "beneficio": "reaproveitar métodos dos casos sem carregar tudo em todos.",
+   "riscos": "vazar identidade ou dado de cliente para o escopo universal; instrução indevida dentro de trecho.",
+   "dependencias": "relatórios dos casos; aprovação do operador; filtro de nomes (que é só textual).",
+   "testes": "conjunto maior de consultas com resposta esperada; testes negativos entre clientes. Só avaliar busca semântica se a lexical falhar nesse conjunto.",
+   "rollback": "revogar os documentos indexados.",
+   "prioridade": "P3"
+  },
+  {
+   "id": "PR-10",
+   "titulo": "Atualizar a fonte única de estado",
+   "evidencia": "item 3.3.",
+   "beneficio": "retomada sem erro.",
+   "riscos": "baixos; exige regenerar manifesto.",
+   "dependencias": "quem implementa o Places.",
+   "testes": "`verify_package`; leitura de retomada por alguém sem contexto.",
+   "rollback": "versão anterior dos documentos.",
+   "prioridade": "P3"
+  }
+ ],
+ "riscos": [
+  {
+   "id": "RS-01",
+   "titulo": "Saída de rede por script livre",
+   "severidade": "Média-alta, latente (fortemente-indicada; não testada)",
+   "condicoes": "`agents_enabled=true` ou job de script livre; erro do modelo ou instrução escondida em arquivo do cliente; rede liberada no usuário dedicado",
+   "impacto": "Envio externo de cópias de demandas; no InDesign, um script pode chamar outras linguagens com os direitos do usuário",
+   "contencao_reversivel": "Manter `agents_enabled=false` até PR-01",
+   "aplicada": false
+  },
+  {
+   "id": "RS-02",
+   "titulo": "Acesso acumulado entre demandas e clientes",
+   "severidade": "Média (código comprovado; permissões atuais não inspecionadas)",
+   "condicoes": "Duas demandas com acesso concedido e script livre",
+   "impacto": "Uma demanda lê ou altera arquivos de trabalho de outra",
+   "contencao_reversivel": "Conferir permissões com o operador; retirar as de demandas encerradas",
+   "aplicada": false
+  },
+  {
+   "id": "RS-03",
+   "titulo": "Alcance não testado: outras pastas de `D:` e rede interna",
+   "severidade": "Média (hipotetica)",
+   "condicoes": "Permissões padrão amplas ou compartilhamento aberto",
+   "impacto": "Leitura de material fora do escopo",
+   "contencao_reversivel": "Rodar sondas adicionais antes de liberar",
+   "aplicada": false
+  },
+  {
+   "id": "RS-04",
+   "titulo": "Caixa gravável pelo usuário dedicado",
+   "severidade": "Média, latente (comprovada no código)",
+   "condicoes": "Script adversário na sessão dedicada",
+   "impacto": "Resultado ou pré-voo forjado passa no portão técnico",
+   "contencao_reversivel": "Conferência humana dos entregáveis; tratar pré-voo como indício",
+   "aplicada": false
+  },
+  {
+   "id": "RS-05",
+   "titulo": "Sem versão e backup automático",
+   "severidade": "Média, operacional (comprovada)",
+   "condicoes": "Falha de disco, sincronização ou erro humano",
+   "impacto": "Perda de histórico, fila e aprendizados",
+   "contencao_reversivel": "Cópia manual datada do runtime e do projeto",
+   "aplicada": false
+  },
+  {
+   "id": "RS-06",
+   "titulo": "Material de cliente e relatórios privados dentro da pasta no Drive",
+   "severidade": "A confirmar (compartilhamento não verificado)",
+   "condicoes": "Pasta compartilhada além do necessário",
+   "impacto": "Exposição de dado comercial; gabaritos também viajam na distribuição",
+   "contencao_reversivel": "Operador revisar quem tem acesso",
+   "aplicada": false
+  }
+ ],
+ "lacunas": [
+  "Qualidade criativa homologada profissionalmente",
+  "Rubrica fixa e prova comparativa executada",
+  "Busca semântica e recuperação de referências visuais",
+  "Conferência automática de texto, ortografia e dados comerciais",
+  "Verificação de cor, resolução, perfil e sangria completa no PDF; Illustrator por agente",
+  "Canal de intervenção ao vivo verificado",
+  "Controle de versão e backup automático com restauração ensaiada",
+  "Documentos de estado atualizados",
+  "Portabilidade em outro computador"
+ ],
+ "subagentes": {
+  "situacao": "não encontrados; cada agente é uma sessão claude -p única (escolha de desenho, não classificada como lacuna)",
+  "confianca": "fortemente-indicada"
+ }
+}

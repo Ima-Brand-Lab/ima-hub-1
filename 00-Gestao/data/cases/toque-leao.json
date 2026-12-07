@@ -1,0 +1,230 @@
+{
+ "id": "toque-leao",
+ "nome": "Toca do Leão: Branding Lab 'A Fresta' (pedido como 'Toque Leão')",
+ "prioridade": 3,
+ "situacao_da_investigacao": "Concluída com fontes locais. Identidade entre 'Toque Leão' e 'Toca do Leão': fortemente indicada, não comprovada; confirmar com o usuário.",
+ "identificacao_nome": {
+  "conclusao": "Provavelmente o mesmo projeto",
+  "confianca": "fortemente-indicada",
+  "evidencia": [
+   "Nenhuma pasta, memória ou sessão local usa a grafia 'Toque Leão' como projeto (busca em H:\\Meu Drive até 6 níveis, projetos Claude e sessões Codex)",
+   "Há um único projeto de nome próximo: Toca do Leão, ligado à Ímã pela sessão e pela metodologia"
+  ],
+  "ressalva": "Planejamento editorial de conteúdo e estratégia comercial não fazem parte da Toca (o briefing exclui ofertas e conversão). Se o 'Toque Leão' teve esses itens, é outro trabalho ou está em fonte não examinada."
+ },
+ "objetivo": "Expandir e sistematizar a identidade de uma marca real de Goiânia (headshop e tabacaria), sem redesenho, no campo institucional e cultural.",
+ "entregaveis": [
+  "Brandbook 50 p. (InDesign, PDF com texto vivo e em curvas)",
+  "Case 21 p.",
+  "15 aplicações em mockup sobre fotos reais",
+  "6 estudos de motion e 1 brand film de 40 s",
+  "14 versões da marca e 15 grafismos (SVG, PDF, PNG)",
+  "3 arquivos AI e 3 PSD",
+  "Documentação, código-fonte e ZIP de 197 arquivos: H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO"
+ ],
+ "configuracao_disponivel": [
+  "Sessão d5c11a15: continuação (fork) da sessão de branding da Ímã, herdando contexto, skills carregadas e scripts",
+  "Adobe 2026, Python, Node, Chrome, FFmpeg já presentes; nenhuma instalação global"
+ ],
+ "competencias": [
+  {
+   "nome": "motion-design",
+   "tipo": "skill (herdada do contexto)",
+   "confianca": "comprovada",
+   "evidencia": "Carregada antes da bifurcação; o relatório final declara uso do método na Toca"
+  },
+  {
+   "nome": "design-taste-frontend",
+   "tipo": "skill (herdada do contexto)",
+   "confianca": "hipotetica",
+   "evidencia": "Invocada antes da bifurcação; sem evidência de aplicação na fase Toca"
+  },
+  {
+   "nome": "Impeccable",
+   "tipo": "skill",
+   "confianca": "nao-identificada",
+   "evidencia": "Pedida no briefing; nenhuma invocação ou leitura na fase Toca"
+  },
+  {
+   "nome": "Pesquisa visual por subagente",
+   "tipo": "agente",
+   "confianca": "comprovada",
+   "evidencia": "1 acionamento: Pesquisa cultural e de referências"
+  },
+  {
+   "nome": "Planejamento editorial de conteúdo / estratégia comercial",
+   "tipo": "estratégia",
+   "confianca": "nao-identificada",
+   "evidencia": "Fora do escopo por decisão do briefing"
+  }
+ ],
+ "ferramentas": [
+  {
+   "nome": "Adobe Illustrator, Photoshop, InDesign 2026",
+   "versao": "ver case ima",
+   "confianca": "comprovada",
+   "evidencia": "09_DOCUMENTACAO, source/adobe_ai.py, adobe_ps.py, book_indd.py e arquivos nativos"
+  },
+  {
+   "nome": "Python (fontTools, PyMuPDF, numpy, OpenCV, Pillow)",
+   "versao": "3.13",
+   "confianca": "comprovada",
+   "evidencia": "source e 04_documentacao_tecnica.md"
+  },
+  {
+   "nome": "Node + Chrome headless (DevTools)",
+   "versao": "não registrada na Toca",
+   "confianca": "comprovada",
+   "evidencia": "source/render.mjs"
+  },
+  {
+   "nome": "FFmpeg",
+   "versao": "não registrada na Toca",
+   "confianca": "comprovada",
+   "evidencia": "7 vídeos MP4; comandos na sessão"
+  },
+  {
+   "nome": "MCP navegador e busca no Drive",
+   "versao": "não registrada",
+   "confianca": "comprovada",
+   "evidencia": "Consulta pública ao Instagram sem login e 1 busca no Drive"
+  },
+  {
+   "nome": "Geração de imagem por IA, After Effects, bancos de mockup",
+   "versao": "-",
+   "confianca": "nao-identificada",
+   "evidencia": "Documentação declara que não houve"
+  }
+ ],
+ "agentes": {
+  "descricao": "Um subagente (Sonnet 5.5) para pesquisa cultural e de referências; produção na sessão principal.",
+  "confianca": "comprovada",
+  "evidencia": "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\d5c11a15-e714-4f71-acfe-8bae27a9b2e0.jsonl"
+ },
+ "modelos": [
+  "claude-sonnet-5-5"
+ ],
+ "metodologia": "Ler materiais oficiais -> copiar vetores ponto a ponto -> curar fotos -> conceito único derivado da geometria -> sistema e aplicações -> prévias criticadas pelo usuário -> motion em código -> brandbook, case, nativos -> auditoria -> ZIP.",
+ "sequencia": [
+  "04/12 14h13 pedido com ZIP de materiais",
+  "14h19 link de fotos com exigência de curadoria",
+  "pesquisa por subagente",
+  "14h36 e 14h41 críticas às prévias",
+  "render dos motions e correções",
+  "15h22 entrega com auditoria"
+ ],
+ "interacoes_humanas": [
+  "Curar as fotos, não usar todas",
+  "Não duplicar a fumaça no símbolo",
+  "Não recortar o símbolo em caixa quadrada",
+  "Não usar foto em zoom exagerado como peça principal",
+  "Não usar o espelho em nenhuma peça nem no motion"
+ ],
+ "revisoes": [
+  {
+   "id": "prévias -> entrega",
+   "data": "04/12/2026",
+   "mudanca": "Correções pedidas nas prévias; revisão interna de negativa do logo, acentos, ordem de palavras no motion e sobreposições",
+   "retorno": "Aprovação final não registrada"
+  }
+ ],
+ "temas": {
+  "posicionamento": "Marca real preservada; território de rua, som, impresso, casa e vestir; tom institucional e cultural, calmo e sem incentivo ao consumo; selo de maioridade.",
+  "planejamento_editorial": "Não há calendário de conteúdo. Há linguagem de publicação (zine, página dupla, capas) e temas de pauta ligados à cena local.",
+  "estrategia_comercial": "Não desenvolvida: ofertas, preço, campanhas e conversão excluídos pelo briefing.",
+  "direcao_fotografica": "Luz do lugar, quadro aberto, close só como textura, tratamentos natural e em duas tintas; 74 arquivos vistos e 15 separados; sem produtos de terceiros; autorização pendente.",
+  "ambientacao": "Estudos de sinalização, placa, lambes sobre a parede, credenciais e sinais da casa; simulações, nada instalado.",
+  "comunicacao_visual": "Conceito 'A Fresta': juba, toca e fresta do símbolo geram fita, listras, eco e sinais; Mouzambik e Archivo; paleta ancorada no vermelho oficial.",
+  "conteudo": "Regras de voz (frases curtas, sem oferta nem urgência); nenhum conteúdo publicado."
+ },
+ "reaproveitado_adaptado_novo": {
+  "reaproveitado": [
+   "Pipeline vetor em Python/SVG -> Chrome headless -> FFmpeg",
+   "Automação Adobe com trava de documentos abertos",
+   "Motion como função do tempo e princípio de objeto condutor/construção",
+   "Disciplina de QA e de registro"
+  ],
+  "adaptado": [
+   "render.mjs com porta própria",
+   "JSX do Illustrator lido do script da Sayfold e renomeado",
+   "Método de InDesign com arte vinculada e texto vivo (cópia adaptada)"
+  ],
+  "novo": [
+   "Conceito e grafismos próprios",
+   "Mockups compostos sobre fotos reais (nas marcas conceituais eram vetoriais)",
+   "Trilha original sintetizada (os vídeos conceituais aprovados não tinham áudio)",
+   "Curadoria fotográfica e pesquisa cultural",
+   "Brandbook mais extenso, 50 p."
+  ],
+  "nao_reaproveitado": [
+   "Estética, ativos, portfólio e site da Ímã"
+  ]
+ },
+ "fatores_sucesso": [
+  {
+   "fator": "Contexto e scripts herdados da sessão de branding aceleraram a produção",
+   "confianca": "fortemente-indicada",
+   "evidencia": "Entrega em cerca de 1h10; scripts declaram cópia adaptada"
+  },
+  {
+   "fator": "Fidelidade aos vetores oficiais",
+   "confianca": "comprovada",
+   "evidencia": "Auditoria relatada: diferença de 1 a 2 px"
+  },
+  {
+   "fator": "Críticas humanas cedo evitaram propagar erros ao motion",
+   "confianca": "fortemente-indicada",
+   "evidencia": "Mensagens antes da derivação"
+  },
+  {
+   "fator": "Qualidade equivalente às marcas conceituais",
+   "confianca": "hipotetica",
+   "evidencia": "Apenas autoavaliação; sem aprovação do usuário"
+  }
+ ],
+ "problemas": [
+  "Prévias com fumaça duplicada, recorte quadrado, zoom exagerado e espelho",
+  "Leão invertido em tinta clara em algumas peças",
+  "Colisão de acento e leitura trocada de palavras no motion",
+  "Cópia do ZIP dentro da pasta de pilotos da Ímã (isolamento a conferir)",
+  "Relatório avisa que a visita ao Instagram escreveu na área de transferência"
+ ],
+ "correcoes": [
+  "Peças ajustadas e espelho removido",
+  "Uso da negativa oficial",
+  "Correções de tipografia e re-render do estudo 3 e do filme"
+ ],
+ "resultados": "Entrega completa e autoauditada; aguarda avaliação. Nada publicado ou produzido fisicamente.",
+ "aprendizados": [
+  "Reaproveitar método sem reaproveitar estética",
+  "Escrever vetos do usuário em memória do projeto",
+  "Marca existente exige cópia ponto a ponto e uso das versões oficiais"
+ ],
+ "reutilizaveis": [
+  "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\source",
+  "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\09_DOCUMENTACAO",
+  "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\memory\\toca-do-leao-branding-lab.md"
+ ],
+ "limitacoes_reproducao": [
+  "Licença da Mouzambik não comprovada; fontes não vão no pacote",
+  "Fotos e grafite sem autorização confirmada",
+  "CMYK e tamanhos mínimos sem prova física",
+  "Depende de Adobe e caminhos locais; renders não podem rodar em paralelo"
+ ],
+ "evidencias": [
+  "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\d5c11a15-e714-4f71-acfe-8bae27a9b2e0.jsonl",
+  "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\LEIA-ME.md",
+  "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\09_DOCUMENTACAO",
+  "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\06_BRANDBOOK",
+  "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\memory\\toca-do-leao-branding-lab.md"
+ ],
+ "lacunas": [
+  "Confirmação do usuário sobre o nome 'Toque Leão'",
+  "Conversa do ChatGPT que preparou os materiais",
+  "Aprovação do usuário ou do cliente",
+  "O BRANDING_LAB.zip tem data posterior à entrega (05/12 01h44) e não foi comparado",
+  "Case PDF é em imagem: conteúdo textual não conferido; vídeos não assistidos",
+  "claude.ai e outros computadores não examinados"
+ ],
+ "confidencial": true
+}

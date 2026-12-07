@@ -1,0 +1,245 @@
+{
+  "id": "flex-on",
+  "nome": "Flex ON - Growth Pitch Lab",
+  "prioridade": "CASE 04",
+  "situacao_da_investigacao": "retrato de 05/12/2026 ~02h20 local; projeto ativo (R03 em andamento); somente leitura",
+  "objetivo": "Demonstracao comercial para prospect B2B de saude corporativa: marca expandida, fotografia, motion, web, campanha, pitch e minuta",
+  "entregaveis": [
+    "R01: pitch em video, deck, site demonstrativo, mini brand book, motion, social, minuta sem precos (em revisao, depois reprovada como padrao criativo)",
+    "R02 parcial: site de varias paginas, 20 PNG de digitais, 5 clipes Flow, styleframes (pausada e direcao reprovada)",
+    "R03: curadoria e primeiros estudos"
+  ],
+  "configuracao_disponivel": [
+    "CLAUDE.md por rodada",
+    "9 agentes e 4 skills locais na R01",
+    "CONTROLE/ com status, decisoes, contrato, evidencias e manifesto",
+    "pacotes de brief R02 e R03"
+  ],
+  "competencias": [
+    {
+      "nome": "estrategia, oferta e funil",
+      "tipo": "negocio",
+      "confianca": "comprovada",
+      "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES/06_GROWTH e 07_COMMERCIAL; H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/02_NEGOCIO/01_ESCOPO.md"
+    },
+    {
+      "nome": "pesquisa com evidencia e claims",
+      "tipo": "qualidade",
+      "confianca": "comprovada",
+      "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES/01_RESEARCH/CLAIMS_LIBERADOS.md"
+    },
+    {
+      "nome": "branding com preservacao de marca",
+      "tipo": "metodo",
+      "confianca": "comprovada",
+      "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE/CONTRATO_MARCA.md"
+    },
+    {
+      "nome": "direcao de arte contemporanea e fotografia",
+      "tipo": "metodo",
+      "confianca": "comprovada",
+      "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE/DECISOES.md; H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/WORK_R03/00_curadoria; qualidade ainda nao aceita"
+    },
+    {
+      "nome": "aplicacoes digitais e QA funcional",
+      "tipo": "producao",
+      "confianca": "comprovada",
+      "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES/05_WEB; H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/WORK_R02/02_web/qa/QA_FUNCIONAL.md"
+    },
+    {
+      "nome": "frontend-design",
+      "tipo": "skill",
+      "confianca": "comprovada",
+      "evidencia": "invocada na R01 e na R02; efeito causal nao identificado"
+    },
+    {
+      "nome": "motion-design",
+      "tipo": "skill",
+      "confianca": "comprovada",
+      "evidencia": "invocada na R01"
+    },
+    {
+      "nome": "hyperframes",
+      "tipo": "skill",
+      "confianca": "comprovada",
+      "evidencia": "invocada na R02; nenhum filme renderizado encontrado no retrato"
+    },
+    {
+      "nome": "skills locais do pacote R01",
+      "tipo": "skill",
+      "confianca": "nao-identificada",
+      "evidencia": "sem invocacao nem leitura nas transcricoes"
+    }
+  ],
+  "ferramentas": [
+    {
+      "nome": "Node",
+      "versao": "26 (declarado no preflight R01)",
+      "confianca": "comprovada",
+      "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE/PREFLIGHT_FERRAMENTAS.md"
+    },
+    {
+      "nome": "Chrome headless",
+      "versao": "158 (declarado)",
+      "confianca": "comprovada",
+      "evidencia": "preflight R01"
+    },
+    {
+      "nome": "FFmpeg",
+      "versao": "9.0.2 (declarado)",
+      "confianca": "comprovada",
+      "evidencia": "preflight R01"
+    },
+    {
+      "nome": "Python (PyMuPDF, Pillow, numpy, fontTools)",
+      "versao": "3.13",
+      "confianca": "comprovada",
+      "evidencia": "preflight R01"
+    },
+    {
+      "nome": "Google Flow, Nano Banana",
+      "versao": "2.1",
+      "confianca": "comprovada",
+      "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/SHARED/foto/LEIA-ME.md"
+    },
+    {
+      "nome": "navegador embutido do app Claude",
+      "versao": "nao-identificada",
+      "confianca": "comprovada",
+      "evidencia": "agregados"
+    },
+    {
+      "nome": "biblioteca de anuncios via conector Meta Ads",
+      "versao": "nao-identificada",
+      "confianca": "comprovada",
+      "evidencia": "2 buscas no agente de pesquisa; diverge do preflight"
+    },
+    {
+      "nome": "Adobe (instalado)",
+      "versao": "2026",
+      "confianca": "nao-identificada",
+      "evidencia": "declarado nao testado na R01"
+    },
+    {
+      "nome": "Claude Code",
+      "versao": "2.1.335 (R01)",
+      "confianca": "comprovada",
+      "evidencia": "transcricao"
+    }
+  ],
+  "agentes": {
+    "descricao": "R01: coordenador e 8 subagentes por frente (research, growth, commercial, web, motion, creative, brand, pitch), com mensagens de seguimento; qa-playbook definido e nao disparado. R02: producao pela sessao principal do ambiente Ima, um agente de verificacao web no trecho.",
+    "confianca": "comprovada",
+    "evidencia": "transcricoes e metadados de subagentes"
+  },
+  "modelos": [
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5 (leitura web na R02)",
+    "Nano Banana 2.1 (Flow)",
+    "modelo de video do Flow nao identificado"
+  ],
+  "metodologia": "Preflight, frentes paralelas com dono unico por arquivo, contrato de marca e claims como gate, versoes preservadas; R02/R03: auditoria negativa, styleframes e piloto antes de escalar, validacao humana unica na R03",
+  "sequencia": [
+    "preflight",
+    "pesquisa e inventario de marca",
+    "contrato V1",
+    "producao paralela",
+    "fotografia ampliada (V2/V3)",
+    "integracao V2.1",
+    "reprovacao criativa",
+    "R02 nova direcao",
+    "pausa e reprovacao",
+    "R03 curadoria"
+  ],
+  "interacoes_humanas": [
+    "login no Flow e download manual inicial",
+    "pedido de autonomia para salvar downloads",
+    "pedido de muito mais exploracao fotografica",
+    "adendo ampliando o universo fotografico",
+    "anulacao da premissa de tres logos",
+    "reprovacao de R01 e R02 como direcao"
+  ],
+  "revisoes": [
+    "R01 V1 a V2.1/V3 do banco",
+    "R02 nova direcao derivada da logo",
+    "R03 retomada criativa"
+  ],
+  "fatores_sucesso": [
+    {
+      "fator": "paralelismo por frentes para volume e prazo",
+      "confianca": "comprovada",
+      "evidencia": "STATUS e manifesto R01; nao implicou aceite criativo"
+    },
+    {
+      "fator": "claims com ID e separacao interno/externo",
+      "confianca": "fortemente-indicada",
+      "evidencia": "CLAIMS_LIBERADOS e verificacao da pasta do prospect"
+    },
+    {
+      "fator": "auditoria negativa da rodada anterior",
+      "confianca": "hipotetica",
+      "evidencia": "R02 e R03; efeito ainda desconhecido"
+    },
+    {
+      "fator": "skills invocadas melhoraram o resultado",
+      "confianca": "nao-identificada",
+      "evidencia": "sem comparacao controlada"
+    }
+  ],
+  "problemas": [
+    "direcao criativa reprovada duas vezes",
+    "video com cara de slides na R01",
+    "repeticao mecanica de mascaras na R02",
+    "fotos de baixa resolucao ampliadas",
+    "sem QA independente na R01",
+    "audio sem escuta humana",
+    "preflight diverge do uso do conector Meta Ads",
+    "gate de styleframes da R02 nao evitou reprovacao"
+  ],
+  "correcoes": [
+    "banco fotografico ampliado",
+    "R02 e R03 reiniciam a linguagem preservando estrategia e logo",
+    "R03 exige piloto e validacao humana antes de escalar"
+  ],
+  "resultados": "Sem aceite final; R01 em revisao e reprovada como linguagem; R02 pausada; R03 em andamento; sem resposta do prospect registrada",
+  "aprendizados": [
+    "QA tecnico aprovado nao mede direcao de arte",
+    "validar direcao com pessoa antes de multiplicar",
+    "variar fundo nao e variar familia de composicao",
+    "fotografia IA precisa de rotulo e revisao de seguranca do trabalho"
+  ],
+  "reutilizaveis": [
+    "motor de render local",
+    "contrato de marca e claims",
+    "manifesto de entregas",
+    "teste funcional de site local",
+    "ficha de antirreferencias",
+    "matriz de prova de qualidade por frente"
+  ],
+  "limitacoes_reproducao": [
+    "depende de Flow autenticado",
+    "depende do ambiente de skills do usuario",
+    "regras regulatorias especificas do tema",
+    "gosto e decisao humana",
+    "projeto inacabado"
+  ],
+  "evidencias": [
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CLAUDE.md",
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE",
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES",
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/00_AUDITORIA/LEIA.md",
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/WORK_R03/00_curadoria",
+    "C:/Users/USUARIO/Downloads/FLEX_ON_Prompt_Retomada_R03.md",
+    "C:/Users/USUARIO/.claude/projects/H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab",
+    "C:/Users/USUARIO/.claude/projects/H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01 (trecho R02/R03)"
+  ],
+  "lacunas": [
+    "videos, PDFs, imagens e site nao inspecionados",
+    "PDF de estrategia e minuta nao lidos",
+    "autoria dos pacotes de brief",
+    "licenca de trilha e termos do Flow",
+    "parte Ima da sessao nao analisada",
+    "estado posterior ao retrato"
+  ],
+  "confidencial": true
+}

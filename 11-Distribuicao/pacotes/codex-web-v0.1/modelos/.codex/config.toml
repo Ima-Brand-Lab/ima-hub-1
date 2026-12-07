@@ -1,0 +1,16 @@
+# Configuracao de projeto do Codex. So vale se a pasta for marcada como confiavel.
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+
+[sandbox_workspace_write]
+network_access = false
+
+# OPCIONAL, desligado. O navegador do proprio Codex vem primeiro.
+# Ligar exige autorizacao (baixa o pacote do npm). Versao fixada; telemetria, CrUX desligados.
+# [mcp_servers.chrome-devtools]
+# command = "cmd"
+# args = ["/c", "npx", "-y", "chrome-devtools-mcp@1.15.0", "--isolated", "--no-usage-statistics", "--no-performance-crux"]
+# env = { CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS = "1" }
+# startup_timeout_sec = 60
+# default_tools_approval_mode = "prompt"
+# enabled = false

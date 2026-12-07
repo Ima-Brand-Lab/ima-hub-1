@@ -1,0 +1,253 @@
+{
+  "id": "urban-garden",
+  "nome": "Urban Garden - campanha imobiliaria e referencia de direcao de arte",
+  "prioridade": "CASE 02",
+  "situacao_da_investigacao": "concluida por amostragem documental e agregados de transcricao; sem inspecao visual independente",
+  "objetivo": "Campanha de sustentacao de empreendimento pronto, com frentes de familias, compacto, investidores, vendas e relacionamento",
+  "entregaveis": [
+    "209 arquivos vigentes na Entrega 19",
+    "PDF de apresentacao ao cliente (72 paginas)",
+    "nativos Illustrator com scripts",
+    "stories, feed, carrosseis, displays, impressos, midia exterior, deck, sinalizacao, kit de objecoes"
+  ],
+  "configuracao_disponivel": [
+    "CLAUDE.md do laboratorio",
+    "handoff 00-09",
+    "registro de decisoes",
+    "memoria do projeto (2 notas)",
+    "bibliotecas JSX",
+    "pasta de extracao com propostas de skills e agentes (propostas, nao instaladas)"
+  ],
+  "competencias": [
+    {
+      "nome": "direcao de arte imobiliaria",
+      "tipo": "metodo",
+      "confianca": "comprovada",
+      "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/00_HANDOFF_CONTINUIDADE/02_DIRECAO_DE_ARTE.md"
+    },
+    {
+      "nome": "automacao de Illustrator por script",
+      "tipo": "producao",
+      "confianca": "comprovada",
+      "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/02_METODOS_DE_PRODUCAO.md; agregados da sessao"
+    },
+    {
+      "nome": "tratamento fotografico e difusao",
+      "tipo": "producao",
+      "confianca": "comprovada",
+      "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/03_FERRAMENTAS_SCRIPTS_E_DEPENDENCIAS.md"
+    },
+    {
+      "nome": "revisao semantica de redacao",
+      "tipo": "qualidade",
+      "confianca": "comprovada",
+      "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/17_ENTREGA_17_FINAL_2026-12-02/04_CONTROLE_QA/02_RELATORIO_REVISAO_SEMANTICA.md"
+    },
+    {
+      "nome": "consolidacao, inventario e regressao",
+      "tipo": "persistencia",
+      "confianca": "comprovada",
+      "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/18_ENTREGA_18_FINAL_POS-AUDITORIA_2026-12-03/05_CONTROLE_QA/04_AUDITORIA_REGRESSAO.md"
+    },
+    {
+      "nome": "skill canvas-design (sessao auxiliar inicial)",
+      "tipo": "skill",
+      "confianca": "comprovada",
+      "evidencia": "uma invocacao em C:/Users/USUARIO/.claude/projects/I--...-11-E1-Mote-e-vista-Varia--o-Claude; contribuicao nao identificada"
+    }
+  ],
+  "ferramentas": [
+    {
+      "nome": "Adobe Illustrator via COM",
+      "versao": "2026",
+      "confianca": "comprovada",
+      "evidencia": "sessao principal e extracao"
+    },
+    {
+      "nome": "Adobe Photoshop (COM)",
+      "versao": "2026 (27.10)",
+      "confianca": "comprovada",
+      "evidencia": "estados da variacao E1, com falha de disco"
+    },
+    {
+      "nome": "Adobe InDesign",
+      "versao": "2026",
+      "confianca": "comprovada",
+      "evidencia": "sessoes auxiliares e V06"
+    },
+    {
+      "nome": "Python com Pillow, numpy, PyMuPDF, openpyxl",
+      "versao": "3.13",
+      "confianca": "comprovada",
+      "evidencia": "extracao 03"
+    },
+    {
+      "nome": "Node (checagem de sintaxe)",
+      "versao": "nao-identificada",
+      "confianca": "comprovada",
+      "evidencia": "extracao 03"
+    },
+    {
+      "nome": "ChatGPT desktop e GPT Image",
+      "versao": "nao-identificada",
+      "confianca": "comprovada",
+      "evidencia": "pareceres brutos salvos"
+    },
+    {
+      "nome": "Google Flow, Nano Banana",
+      "versao": "2.1",
+      "confianca": "comprovada",
+      "evidencia": "extracao 02 e 03"
+    },
+    {
+      "nome": "controle de computador e navegador embutido do app Claude",
+      "versao": "nao-identificada",
+      "confianca": "comprovada",
+      "evidencia": "agregados da sessao"
+    },
+    {
+      "nome": "Claude Code",
+      "versao": "2.1.328 a 2.1.334",
+      "confianca": "comprovada",
+      "evidencia": "transcricoes"
+    },
+    {
+      "nome": "Codex e FreeBuff (outros agentes)",
+      "versao": "nao-identificada",
+      "confianca": "fortemente-indicada",
+      "evidencia": "documentos da pasta; sessoes nao analisadas"
+    }
+  ],
+  "agentes": {
+    "descricao": "Uma sessao principal longa e 2 subagentes genericos (condicoes comerciais; adaptacoes de formato). Auditoria QA independente registrada na R8. Outras ferramentas de agente atuaram na mesma pasta.",
+    "confianca": "comprovada",
+    "evidencia": "agregados de transcricao; QA_AUDITORIA_R8.md; _AVISO_CLAUDE_conflito_R10.md"
+  },
+  "modelos": [
+    "claude-opus-5-5",
+    "ChatGPT desktop (modelo nao identificado)",
+    "GPT Image",
+    "Nano Banana 2.1 (Flow)"
+  ],
+  "metodologia": "Laboratorio em etapas com aprovacao humana; peca matriz; familias de composicao; producao nativa por script; conferencia visual; segunda direcao de arte por outro modelo; feedback humano peca a peca; preservacao por rodada com sha256",
+  "sequencia": [
+    "mapeamento e curadoria",
+    "aprovacao de geometria, tipografia, fotografia e grafismos",
+    "piloto e matriz",
+    "pilotos e extras",
+    "diversidade por familias",
+    "producao integral em lotes",
+    "consolidacao e PDF",
+    "correcao e revisao semantica",
+    "auditoria de escopo",
+    "plano pos-auditoria",
+    "apresentacao ao cliente"
+  ],
+  "interacoes_humanas": [
+    "autorizacao de autonomia e de validacao com ChatGPT",
+    "irritacao com espera ociosa",
+    "gradiente cobrindo imagem criticado",
+    "correcao de fato sobre area comum do predio",
+    "selo promocional recortado reprovado",
+    "correcao do nome da submarca",
+    "PDF em baixa e imagem de piscina reprovados",
+    "itens nao executados cobrados na ultima rodada"
+  ],
+  "revisoes": [
+    "matriz E1: R01 preferida e combinada em R03",
+    "R6: diversidade e menos recorte",
+    "E16: correcao de regressoes",
+    "E17: revisao semantica",
+    "E18: pos-auditoria",
+    "E19: ajustes pontuais; sem validacao por ChatGPT"
+  ],
+  "fatores_sucesso": [
+    {
+      "fator": "matriz aprovada antes do volume",
+      "confianca": "fortemente-indicada",
+      "evidencia": "registro de decisoes D-08"
+    },
+    {
+      "fator": "feedback humano com preservar/mudar",
+      "confianca": "fortemente-indicada",
+      "evidencia": "03_FEEDBACK_E_HISTORICO_DE_APROVACOES.md"
+    },
+    {
+      "fator": "nativos por script com correcao localizada",
+      "confianca": "fortemente-indicada",
+      "evidencia": "E16 regressoes; E18 auditoria"
+    },
+    {
+      "fator": "inventario sha256 contra regressao",
+      "confianca": "fortemente-indicada",
+      "evidencia": "relatorios E17 a E19"
+    },
+    {
+      "fator": "segunda direcao de arte por outro modelo",
+      "confianca": "hipotetica",
+      "evidencia": "notas salvas; nao detectou erro anatomico grave"
+    },
+    {
+      "fator": "skills instaladas",
+      "confianca": "nao-identificada",
+      "evidencia": "nenhuma invocacao na sessao principal"
+    }
+  ],
+  "problemas": [
+    "validacao por IA deixou passar anatomia errada",
+    "correcao declarada e nao feita (auditoria R8)",
+    "sobrescrita de arquivo de outro agente",
+    "falhas de COM, codificacao e canvas",
+    "renders pendentes com script ja corrigido",
+    "identificacao de IA retirada dos displays por decisao do usuario: risco juridico"
+  ],
+  "correcoes": [
+    "correcao do asset na origem com rastreio de usos",
+    "processo separado por script e UTF-8 com BOM",
+    "patch de texto em nativo aprovado",
+    "troca de interiores gerados por fotos reais",
+    "pasta nova por rodada"
+  ],
+  "resultados": "Entrega 19 montada e inventariada; ultima nota registrada do ChatGPT 9,3 na E18; sem aprovacao do cliente ou do diretor de criacao; nada liberado para veiculacao; sem metrica de mercado",
+  "aprendizados": [
+    "nota nao e aprovacao",
+    "inspecionar anatomia ampliada no asset",
+    "display nao e redimensionamento",
+    "um dono por pasta quando ha varios agentes",
+    "distinguir script corrigido de peca renderizada"
+  ],
+  "reutilizaveis": [
+    "matriz antes de escalar",
+    "familias de composicao como metodo",
+    "impeditivos antes da nota",
+    "correcao na origem",
+    "manifesto com sha256",
+    "difusao parametrizavel",
+    "runner de Illustrator por processo"
+  ],
+  "limitacoes_reproducao": [
+    "identidade e regras sao exclusivas do cliente",
+    "Illustrator, fontes Adobe e caminhos absolutos",
+    "dependencia de interface do ChatGPT e do Flow",
+    "feedback humano especializado",
+    "nao generalizar criterios imobiliarios para branding da Ima"
+  ],
+  "evidencias": [
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/CLAUDE.md",
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/00_DOCUMENTACAO/03_REGISTRO_DECISOES.md",
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/00_HANDOFF_CONTINUIDADE",
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN",
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/20_ENTREGA_19_APRESENTACAO_CLIENTE_2026-12-03/00_RELATORIO_ENTREGA19.md",
+    "C:/Users/USUARIO/.claude/projects/I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-URBAN-GARDEN-LAB-CRIATIVO"
+  ],
+  "lacunas": [
+    "conversas da maquina antiga",
+    "conversas completas do ChatGPT e do Flow",
+    "sessoes do Codex e do FreeBuff",
+    "nativos, PDFs e imagens nao abertos",
+    "rodadas R8 a R14 por amostragem",
+    "outras frentes da pasta do cliente nao investigadas",
+    "aprovacao do cliente inexistente nos registros"
+  ],
+  "confidencial": true
+}

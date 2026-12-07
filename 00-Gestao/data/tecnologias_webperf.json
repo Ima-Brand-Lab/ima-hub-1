@@ -1,0 +1,144 @@
+[
+ {
+  "id": "web-performance-engineering",
+  "nome": "Web Performance Engineering (playbook 11 + portão G9)",
+  "categoria": "2-competencias",
+  "definicao": "Método do Hub que ativa práticas de performance conforme o tipo de projeto",
+  "finalidade": "Planejar, medir, corrigir e entregar performance sem prejudicar o design",
+  "origem_descoberta": "Referência de 31 práticas trazida pelo usuário em 05/12/2026",
+  "projeto_origem": "Claude Skills Hub",
+  "referencias": [
+   "08-Homologacao/web-performance/RELATORIO.md",
+   "07-Base-de-Conhecimento/Playbooks/PLAYBOOKS-CANDIDATOS.md"
+  ],
+  "versao": "0.1 candidata",
+  "dependencias": [],
+  "estado": "testada",
+  "evidencias": [
+   "08-Homologacao/web-performance/RELATORIO.md",
+   "08-Homologacao/web-performance/PILOTO.md"
+  ],
+  "aplicacoes": [
+   "Piloto em cópia do site da Ímã (05/12)"
+  ],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Testada só em cópia e em laboratório"
+  ],
+  "restricoes": [
+   "Instalação, alteração de site e publicação exigem autorização"
+  ],
+  "custos": "sem custo externo",
+  "proximas_acoes": [
+   "Aceite humano; H4 no site original; segundo projeto"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "texto portátil",
+  "escopo": "Hub",
+  "procedencia": "método próprio apoiado em skills e fontes oficiais",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "lighthouse",
+  "nome": "Lighthouse (CLI)",
+  "categoria": "6-qualidade",
+  "definicao": "Auditoria de laboratório",
+  "finalidade": "Auditoria de laboratório",
+  "origem_descoberta": "Referência de 31 práticas trazida pelo usuário em 05/12/2026",
+  "projeto_origem": "Claude Skills Hub",
+  "referencias": [
+   "https://github.com/GoogleChrome/lighthouse"
+  ],
+  "versao": "13.7.0",
+  "dependencias": [],
+  "estado": "testada",
+  "evidencias": [
+   "08-Homologacao/web-performance/PILOTO.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Sem instalação global"
+  ],
+  "custos": "Apache-2.0; instalado só em D:\\HUB_PILOTO_WEBPERF\ferramentas; Lighthouse CI não instalado",
+  "proximas_acoes": [
+   "Repetir contra site publicado"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "texto portátil",
+  "escopo": "pasta do piloto",
+  "procedencia": "repositório oficial lido em 05/12/2026",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "web-vitals-rum",
+  "nome": "web-vitals (medição em usuários reais)",
+  "categoria": "6-qualidade",
+  "definicao": "Coleta de LCP, INP e CLS no navegador",
+  "finalidade": "Coleta de LCP, INP e CLS no navegador",
+  "origem_descoberta": "Referência de 31 práticas trazida pelo usuário em 05/12/2026",
+  "projeto_origem": "Claude Skills Hub",
+  "referencias": [
+   "https://github.com/GoogleChrome/web-vitals"
+  ],
+  "versao": "não instalado",
+  "dependencias": [],
+  "estado": "descoberta",
+  "evidencias": [
+   "08-Homologacao/web-performance/RELATORIO.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Instalar só com autorização"
+  ],
+  "custos": "Apache-2.0; exige endpoint e privacidade; não instalado",
+  "proximas_acoes": [
+   "Etapa H2 do plano"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "texto portátil",
+  "escopo": "nenhum",
+  "procedencia": "repositório oficial lido em 05/12/2026",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "axe-core",
+  "nome": "axe-core",
+  "categoria": "6-qualidade",
+  "definicao": "Verificação automática de acessibilidade",
+  "finalidade": "Verificação automática de acessibilidade",
+  "origem_descoberta": "Referência de 31 práticas trazida pelo usuário em 05/12/2026",
+  "projeto_origem": "Claude Skills Hub",
+  "referencias": [
+   "https://github.com/dequelabs/axe-core"
+  ],
+  "versao": "não instalado",
+  "dependencias": [],
+  "estado": "descoberta",
+  "evidencias": [
+   "08-Homologacao/web-performance/RELATORIO.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Instalar só com autorização"
+  ],
+  "custos": "MPL-2.0; não instalado",
+  "proximas_acoes": [
+   "Etapa H2 do plano"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "texto portátil",
+  "escopo": "nenhum",
+  "procedencia": "repositório oficial lido em 05/12/2026",
+  "avaliacao_seguranca": "nao-avaliada"
+ }
+]

@@ -1,0 +1,2228 @@
+{
+ "101": [
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 21,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\SKILL.md:26: | Performance / Lighthouse / SEO scores | [web-performance.md](web-performance.md) — `scripts/lh-audit.sh` + the ordered remediation playbook |"
+  },
+  {
+   "skill": "accessibility-audit",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 7,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\accessibility-audit\\SKILL.md:57: - **Lighthouse** (Chrome DevTools → Accessibility) — Quick score with issue list"
+  },
+  {
+   "skill": "design-ops",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-ops\\SKILL.md:193: | **Performance** | Images optimized. No layout shift. Animations don't drop frames | Lighthouse, Core Web Vitals |"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\optimize.md:221: - Chrome DevTools (Lighthouse, Performance panel)"
+  },
+  {
+   "skill": "creativeclaw",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw\\references\\voices\\fish.md:202: \"text\": \"[measured storyteller] The lighthouse went dark just before sunrise.\""
+  },
+  {
+   "skill": "creativeclaw-clone-voice",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-clone-voice\\references\\voices\\fish.md:202: \"text\": \"[measured storyteller] The lighthouse went dark just before sunrise.\""
+  },
+  {
+   "skill": "creativeclaw-create-avatar",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-create-avatar\\references\\voices\\fish.md:202: \"text\": \"[measured storyteller] The lighthouse went dark just before sunrise.\""
+  },
+  {
+   "skill": "creativeclaw-generate-voiceover",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-generate-voiceover\\references\\voices\\fish.md:202: \"text\": \"[measured storyteller] The lighthouse went dark just before sunrise.\""
+  },
+  {
+   "skill": "icon-creator",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\198395c8-5fd2-4feb-921a-ba087e806210\\skills\\icon-creator\\SKILL.md:399: line each (for example \"a hot-air balloon\", \"a lighthouse\", \"a paper plane\"), so"
+  },
+  {
+   "skill": "kami-deck",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\kami-deck\\SKILL.md:184: - [ ] Lighthouse: contrast AA, font-display swap, no layout shift."
+  },
+  {
+   "skill": "open-design-landing",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\open-design-landing\\SKILL.md:254: - [ ] Lighthouse: contrast AA, font-display swap, no layout shift on the"
+  },
+  {
+   "skill": "open-design-landing-deck",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\open-design-landing-deck\\SKILL.md:207: - [ ] Lighthouse: contrast AA, font-display swap, no layout shift."
+  },
+  {
+   "skill": "ux-writing",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\ux-writing\\references\\accessibility-guidelines.md:322: - **Lighthouse**: Built into Chrome DevTools"
+  }
+ ],
+ "2": [
+  {
+   "skill": "design-taste-frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "risco-identificado-contencao-proposta",
+   "n": 8,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\references\\effects-objects.md:145: `specs/stills/<poster>-<variant>-<colour>.webp` (`-half.webp` in its `srcset`, `-dark` on a dark"
+  },
+  {
+   "skill": "icon-creator",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 7,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\198395c8-5fd2-4feb-921a-ba087e806210\\skills\\icon-creator\\SKILL.md:3: description: Turn a plain-language app description, or the user's own image file (PNG, JPEG, WebP, GIF, BMP, SVG), into a finished, cross-platform icon set - design or pr"
+  },
+  {
+   "skill": "remotion-best-practices",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "testada-aguardando-decisao",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-best-practices\\remotion-markup\\gifs.md:3: description: Displaying GIFs, APNG, AVIF and WebP in Remotion"
+  },
+  {
+   "skill": "remotion-markup",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-markup\\SKILL.md:111: Add animated GIFs, APNG, WebP or AVIF images using `<AnimatedImage>`, use `@remotion/gif` if not using Chrome."
+  },
+  {
+   "skill": "creativeclaw",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\optimize.md:29: - Use modern formats (WebP, AVIF)"
+  },
+  {
+   "skill": "adobe-expand-image",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\99e053e3-cca2-4a53-aacf-77440a3d23c6\\skills\\adobe-expand-image\\SKILL.md:68: Accept JPG, PNG and WEBP photos. For any other file (PDF, DOCX, video), say that only images can be expanded, and stop."
+  },
+  {
+   "skill": "adobe-match-style",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\99e053e3-cca2-4a53-aacf-77440a3d23c6\\skills\\adobe-match-style\\SKILL.md:97: Accept JPG, PNG and WEBP. Over 50 photos: ask the user to send them in batches of 50."
+  },
+  {
+   "skill": "creativeclaw-build-film",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-build-film\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "creativeclaw-create-avatar",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-create-avatar\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "creativeclaw-create-character",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-create-character\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "creativeclaw-create-ugc-ad",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-create-ugc-ad\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "creativeclaw-generate-image",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-generate-image\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "creativeclaw-generate-video",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-generate-video\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "creativeclaw-plan-video",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-plan-video\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "creativeclaw-product-photoshoot",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-product-photoshoot\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "creativeclaw-setup",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-setup\\references\\images\\gpt-image-2.md:35: | `extras.background` | `auto`, `transparent`, or `opaque`. Use PNG or WebP for transparency. |"
+  },
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\public-site-checklist.md:58: - **Modern formats.** AVIF or WebP for photos, SVG for logos and icons, PNG only where lossless"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\SKILL.md:24: | 3 | Performance | HIGH | `ux` | WebP/AVIF, Lazy loading, Reserve space (CLS &lt; 0.1) | Layout thrashing, Cumulative Layout Shift |"
+  },
+  {
+   "skill": "adobe-before-and-after-image-edit",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\99e053e3-cca2-4a53-aacf-77440a3d23c6\\skills\\adobe-before-and-after-image-edit\\SKILL.md:76: - **Unsupported format** — comparisons work with JPEG, PNG, WebP, and TIFF. For HEIC, camera RAW,"
+  },
+  {
+   "skill": "animation-studio",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\82436e8d-b5bb-4da5-b372-0309f771299f\\skills\\animation-studio\\references\\custom-characters.md:83: `G.photo` cover-fits the image into a paper print with a torn border, tape and an optional handwritten caption, so a real photo sits naturally in the hand-drawn world. Lo"
+  },
+  {
+   "skill": "figma-implement-motion",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-implement-motion\\references\\unsupported-and-fallbacks.md:86: - **WebP animation or APNG** — for short loops with limited color range, lower bandwidth than video."
+  },
+  {
+   "skill": "figma-use",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-use\\references\\plugin-api-standalone.index.md:339: | `ExportSettingsImage`       | L2930 | PNG/JPG/WEBP/BMP                              |"
+  },
+  {
+   "skill": "Presentations",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 13,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-primary-runtime\\presentations\\26.1130.10127\\skills\\presentations\\artifact_tool_docs\\API_QUICK_START.md:255: format: \"webp\","
+  },
+  {
+   "skill": "imagegen",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.codex\\skills\\.system\\imagegen\\references\\cli.md:234: - True transparent CLI outputs require `output_format` to be `png` or `webp` and are not supported by `gpt-image-2`."
+  },
+  {
+   "skill": "create-pet",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\work-pets\\0.1.6\\skills\\create-pet\\SKILL.md:97: 2. Run `validate_atlas.py --require-v2 --chroma-key <selected key>` against the exact PNG or WebP that will be uploaded; its JSON report must contain `ok: true`."
+  },
+  {
+   "skill": "write-page",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\pages\\0.1.42\\skills\\write-page\\references\\artifact-runtime.md:28: When adding or replacing an image in the `code` callback passed to `execute_artifact_code` for a presentation or spreadsheet Page, reuse an existing authorized `library-f"
+  },
+  {
+   "skill": "openbot-site-hosting",
+   "escopo": "projeto",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\OpenBot\\Agents\\agent-758c1fd3-4fd4-4a7d-ae5e-86c340fb0088\\.agents\\skills\\openbot-site-hosting\\SKILL.md:14: Every site must contain `index.html`. Allowed files are HTML, CSS, JavaScript, JSON, SVG, WebP, PNG, JPEG, ICO, WOFF2, TXT, and web manifests. Do not publish symlinks, ar"
+  },
+  {
+   "skill": "plugin",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.gemini\\antigravity\\builtin\\skills\\plugin\\SKILL.md:242: :                    :          : `.webp`. URLs and absolute paths are         :"
+  },
+  {
+   "skill": "swarm_narrator",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.gemini\\antigravity\\builtin\\skills\\swarm_narrator\\SKILL.md:161: words\"}]}`. Only `.png`, `.jpg`, `.jpeg` and `.webp` files are shown."
+  }
+ ],
+ "8": [
+  {
+   "skill": "adobe-create-pdfs-from-data",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\99e053e3-cca2-4a53-aacf-77440a3d23c6\\skills\\adobe-create-pdfs-from-data\\SKILL.md:102: \"layout-B\": [N+1, ...],        // pages with a distinct layout B"
+  },
+  {
+   "skill": "creativeclaw",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw\\references\\video\\gemini-omni.md:38: 4. For the next clip, return to the same anchors and look line. The last frame of clip N is only an extra composition cue for clip N+1, never a replacement for the anchor"
+  },
+  {
+   "skill": "creativeclaw-build-film",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-build-film\\references\\video\\gemini-omni.md:38: 4. For the next clip, return to the same anchors and look line. The last frame of clip N is only an extra composition cue for clip N+1, never a replacement for the anchor"
+  },
+  {
+   "skill": "creativeclaw-create-ugc-ad",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-create-ugc-ad\\references\\video\\gemini-omni.md:38: 4. For the next clip, return to the same anchors and look line. The last frame of clip N is only an extra composition cue for clip N+1, never a replacement for the anchor"
+  },
+  {
+   "skill": "creativeclaw-generate-video",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-generate-video\\references\\video\\gemini-omni.md:38: 4. For the next clip, return to the same anchors and look line. The last frame of clip N is only an extra composition cue for clip N+1, never a replacement for the anchor"
+  },
+  {
+   "skill": "creativeclaw-plan-video",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-plan-video\\references\\video\\gemini-omni.md:38: 4. For the next clip, return to the same anchors and look line. The last frame of clip N is only an extra composition cue for clip N+1, never a replacement for the anchor"
+  },
+  {
+   "skill": "creativeclaw-setup",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-setup\\references\\video\\gemini-omni.md:38: 4. For the next clip, return to the same anchors and look line. The last frame of clip N is only an extra composition cue for clip N+1, never a replacement for the anchor"
+  },
+  {
+   "skill": "database-optimization",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\database-optimization\\SKILL.md:36: - **Keep it set-based:** no N+1; batch; push filtering into SQL, not app code."
+  },
+  {
+   "skill": "design-ops",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-ops\\references\\documentation-standards.md:34: │   ├── Sprint [N+1] handoff"
+  },
+  {
+   "skill": "figma-use",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-use\\references\\validation-and-recovery.md:38: - Between multi-step workflows — to confirm step N succeeded before starting step N+1"
+  },
+  {
+   "skill": "orchestration",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\orchestration\\SKILL.md:248: concurrently with the agent building N+1."
+  },
+  {
+   "skill": "service-architecture",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\service-architecture\\general-principles.md:77: - **External-API data on list rows → hybrid, never N+1.** When a list needs per-row data from a"
+  },
+  {
+   "skill": "skill-creator",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\skill-creator\\SKILL.md:334: 2. Rerun all test cases into a new `iteration-<N+1>/` directory, including baseline runs. If you're creating a new skill, the baseline is always `without_skill` (no skill"
+  },
+  {
+   "skill": "ux-research",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\ux-research\\references\\usability-testing-guide.md:395: | Version N vs. Version N+1 | Are iterative changes moving the needle? |"
+  }
+ ],
+ "5": [
+  {
+   "skill": "design-critique",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 5,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-critique\\references\\design-patterns-catalog.md:21: ### Pagination vs. Continuous Scrolling"
+  },
+  {
+   "skill": "shadcn",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 5,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\shadcn\\SKILL.md:139: | Navigation                 | `Sidebar`, `NavigationMenu`, `Breadcrumb`, `Tabs`, `Pagination`                                     |"
+  },
+  {
+   "skill": "design-systems",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-systems\\examples\\system-audit-walkthrough.md:149: 12. Pagination"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\harden.md:210: - Pagination load"
+  },
+  {
+   "skill": "adobe-fonts",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\99e053e3-cca2-4a53-aacf-77440a3d23c6\\skills\\adobe-fonts\\SKILL.md:45: | Look up specific fonts | `font_search` | Direct lookup by name and/or facets (foundry, designer, style, writing system); sorted, paginated |"
+  },
+  {
+   "skill": "bauhaus-digital",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\36185f3d-b1bf-43fe-81cd-5c751e3fe428\\skills\\bauhaus-digital\\references\\grid-and-type.md:114: - **Persistent elements.** Page numbers, and by extension pagination, metadata and footers, sit on a text line, at the same distance as the column gap (p.42–44)."
+  },
+  {
+   "skill": "design-elevation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-elevation\\references\\polaris-design-system.md:901: ### Pagination"
+  },
+  {
+   "skill": "figma-generate-library",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-generate-library\\SKILL.md:170: An empty `get_libraries` result does NOT excuse skipping the search — it only means you have no library keys to scope with. `get_libraries` paginates (community UI kits a"
+  },
+  {
+   "skill": "i18n",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\i18n\\SKILL.md:264: - Sorting and search: locale-aware collation where users see sorted text. For paginated"
+  },
+  {
+   "skill": "kami-landing",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\kami-landing\\SKILL.md:108: metric columns and pagination digits sit cleanly aligned."
+  },
+  {
+   "skill": "open-design-landing-deck",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\open-design-landing-deck\\SKILL.md:86: italic-serif emphasis, coral dots), but paginated as a **horizontal"
+  },
+  {
+   "skill": "adobe-resize-photos-and-videos",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\99e053e3-cca2-4a53-aacf-77440a3d23c6\\skills\\adobe-resize-photos-and-videos\\SKILL.md:319: **Pagination across turns (batches >20):**"
+  },
+  {
+   "skill": "creativeclaw",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw\\references\\workflows\\asset-library.md:16: - `limit` and `offset`: pagination."
+  },
+  {
+   "skill": "database-optimization",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\database-optimization\\SKILL.md:72: 2. **Ordering a paginated query by a JOINED column via `getMany`/`getRawAndEntities`"
+  },
+  {
+   "skill": "design-ops",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-ops\\references\\handoff-process.md:36: - Scroll behavior (sticky headers, infinite scroll, pagination)"
+  },
+  {
+   "skill": "figma-generate-design",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-generate-design\\SKILL.md:159: Org libraries in `libraries_available_to_add` are paginated (20 per page). When `libraries_available_to_add_next_offset` is non-null, more org libraries are available — c"
+  },
+  {
+   "skill": "kami-deck",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\kami-deck\\SKILL.md:65: description: Self-contained kami deck with horizontal swipe pagination."
+  },
+  {
+   "skill": "map-design",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\d9cd42a0-66ef-46d4-8a8a-db154f6e2212\\skills\\map-design\\SKILL.md:258: - **Pattern**: Multi-component compositions — search bar with filters, data table with pagination, form wizard"
+  },
+  {
+   "skill": "tabler-ui",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\tabler-ui\\components-js.md:28: Do NOT use Tabler/Bootstrap's vanilla dropdown (`data-bs-toggle=\"dropdown\"`) for a menu rendered inside `.table-responsive` (or any `overflow: auto/hidden` ancestor). The"
+  },
+  {
+   "skill": "web-design-guidelines",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "homologada-funcional-preliminar",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\web-design-guidelines\\references\\command.md:97: - URL reflects state—filters, tabs, pagination, expanded panels in query params"
+  },
+  {
+   "skill": "documents",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 5,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1130.10127\\skills\\documents\\template-create.md:70: geometry, altered recurring chrome, or unexpected pagination is a failure."
+  },
+  {
+   "skill": "write-page",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\pages\\0.1.42\\skills\\write-page\\authoring.md:13: When the user requires exact printed pagination or a fixed print layout, choose a workflow where you can verify the rendered result."
+  },
+  {
+   "skill": "codex-security-cloud",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\defense-factory\\0.1.15\\skills\\codex-security-cloud\\SKILL.md:40: Use `defense_factory_workflow_list` and `defense_factory_workflow_repositories` to find runs, and `defense_factory_workflow_get` for the exact run's status and output IDs"
+  },
+  {
+   "skill": "create-pet",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\work-pets\\0.1.6\\skills\\create-pet\\SKILL.md:168: 5. Page through `list_pets` until the new stable ID appears, then confirm the requested metadata and active state. If the ID never appears after complete pagination, repo"
+  },
+  {
+   "skill": "maintain-space",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\pages\\0.1.42\\skills\\maintain-space\\SKILL.md:27: - Use the user's requested sources and existing upkeep rules. Search and paginate enough to cover that scope; avoid an unbounded search across every connected service. As"
+  },
+  {
+   "skill": "organize-space",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\pages\\0.1.42\\skills\\organize-space\\SKILL.md:19: - List the relevant Page tree, following pagination and child listings as needed. A search result or first listing is not the full tree. Read Pages whose purpose or conte"
+  },
+  {
+   "skill": "pets",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\work-pets\\0.1.6\\skills\\pets\\SKILL.md:28: - Use `list_pets` for collection inventory and active-state questions. Continue pagination when the user asks for the complete collection or the target has not appeared y"
+  },
+  {
+   "skill": "Presentations",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-primary-runtime\\presentations\\26.1130.10127\\skills\\presentations\\artifact_tool_docs\\api\\references\\inspect.md:104: or `.ndjson` explicitly for the complete values. No pagination or record"
+  },
+  {
+   "skill": "sites",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\sites\\1.1.7\\skills\\sites\\references\\app-integrations.md:7: Call native `list_plugin_eligibility` (`sites_list_plugin_eligibility`) before selecting apps or previewing their data. Supply `project_id` once registered; follow pagina"
+  }
+ ],
+ "30": [
+  {
+   "skill": "adversarial-review",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 5,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\adversarial-review\\SKILL.md:62: timeline that breaks one. State the remaining cruxes (C1…) with the real numbers. Each seat"
+  },
+  {
+   "skill": "shadcn",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\shadcn\\SKILL.md:106: <Field data-invalid>"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\foundations.md:40: - **error-tracking**: an error-tracking SDK (Sentry, Bugsnag, Rollbar, Honeybadger, Highlight, LogRocket, Datadog RUM) is a dependency and initialised at the app's entry."
+  },
+  {
+   "skill": "design-taste-frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "risco-identificado-contencao-proposta",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\references\\perf.md:9: - **FCP and LCP are CPU-rendered.** Compare pages with each other, never with field data."
+  }
+ ],
+ "6": [
+  {
+   "skill": "media-use",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "risco-identificado-contencao-proposta",
+   "n": 9,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\media-use\\luts\\README.md:14: An entry needs at least one of `url` or `params`; prefer both (CDN url with a params"
+  },
+  {
+   "skill": "remotion-best-practices",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "testada-aguardando-decisao",
+   "n": 6,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-best-practices\\remotion-markup\\remotion-maps\\techniques\\cesium\\references\\3d-flyover-architecture.md:35: Load Cesium from the CDN after setting `window.CESIUM_BASE_URL`; the tested version is `1.143`."
+  },
+  {
+   "skill": "html-ppt",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 5,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\html-ppt\\SKILL.md:56: One command, no build. Pure static HTML/CSS/JS with only CDN webfonts."
+  },
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\public-site-checklist.md:59: matters; keep a fallback through `<picture>` or the CDN."
+  },
+  {
+   "skill": "ai-search-optimization",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\eda94773-d1e0-45d9-a7c9-874c3180538e\\skills\\ai-search-optimization\\SKILL.md:48: crawlers can reach the site** — robots.txt and CDN/bot-protection defaults (e.g. Cloudflare) often"
+  },
+  {
+   "skill": "design-taste-frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "risco-identificado-contencao-proposta",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\references\\cards.md:104: `<img data-icon=\"<id>\" src=\"assets/icons/<id>.svg\" alt=\"\">`, and `icons.mjs scan --colour` fetches it; no page calls a CDN for an icon. One treatment per set: never colou"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\optimize.md:34: - Use CDN for faster delivery"
+  },
+  {
+   "skill": "magazine-web-ppt",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\guizang-ppt\\references\\checklist.md:27: **What to do**: use the Lucide icon library, referenced via CDN:"
+  },
+  {
+   "skill": "remotion-maps",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-maps\\techniques\\cesium\\references\\3d-flyover-architecture.md:35: Load Cesium from the CDN after setting `window.CESIUM_BASE_URL`; the tested version is `1.143`."
+  },
+  {
+   "skill": "remotion-markup",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-markup\\remotion-maps\\techniques\\cesium\\references\\3d-flyover-architecture.md:35: Load Cesium from the CDN after setting `window.CESIUM_BASE_URL`; the tested version is `1.143`."
+  },
+  {
+   "skill": "i18n",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\i18n\\SKILL.md:38: | F13 | One user's language served to another | SSR or CDN cache not keyed on locale; a module-level i18n singleton on the server | Locale in every cache key; per-request"
+  },
+  {
+   "skill": "color-expert",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\color-expert\\references\\techniques\\francis-coloring-with-code-lch.md:214: - **Skypack CDN (used for imports):** https://www.skypack.dev/"
+  },
+  {
+   "skill": "creativeclaw-render-html",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-render-html\\SKILL.md:39: 3. Write a complete fixed-size layout. Set `html, body` margins to zero, hide overflow, and declare fonts. Tailwind utilities work without a CDN; ordinary `<style>` block"
+  },
+  {
+   "skill": "data-report",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\data-report\\SKILL.md:39: - 主图表区: 至少 2 个图表 (柱状 / 折线 / 饼 / 散点), 使用 Chart.js 或 ECharts (jsdelivr CDN 引入), 数据从用户输入解析得到。"
+  },
+  {
+   "skill": "figma-generate-diagram",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-generate-diagram\\references\\architecture.md:111: | `gateway` | CDN, load balancer, API gateway, reverse proxy |"
+  },
+  {
+   "skill": "frame-data-chart-nyt",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\frame-data-chart-nyt\\SKILL.md:53: - **绝不**: 使用 chart.js / d3 库 (除非 jsdelivr CDN 引入); 推荐手写 SVG, 不超过 80 行 inline。"
+  },
+  {
+   "skill": "frame-liquid-bg-hero",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\frame-liquid-bg-hero\\SKILL.md:51: - 用 jsdelivr CDN 引 `regl` 或 inline plain WebGL。"
+  },
+  {
+   "skill": "hyperframes-registry",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes-registry\\references\\contributing.md:87: - Use `three@0.147.0` from CDN (global script)"
+  },
+  {
+   "skill": "licitacao-design-grafico",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\licitacao-design-grafico\\SKILL.md:73: - Carregar bibliotecas de CDN na página pode ser bloqueado pelo ambiente: não depender disso."
+  },
+  {
+   "skill": "morning",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\morning\\SKILL.md:141: Type — Fraunces for the headline only, ~40px (30px below 640px). Fraunces covers Latin script only: for a headline in another script, use a high-quality system serif inst"
+  },
+  {
+   "skill": "motion-reel",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\d92346f7-5140-4ddb-b284-a3b42995e5b0\\skills\\motion-reel\\references\\3d.md:12: `node_modules`; nothing loads from a CDN at render time. Then `npm i three opentype.js`."
+  },
+  {
+   "skill": "remotion-to-hyperframes",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-to-hyperframes\\references\\api-map.md:98: | `@remotion/lottie` runtime      | `lottie-web` from CDN — drop the React wrapper                                                                    |"
+  },
+  {
+   "skill": "superdesign",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\5398138d-0525-4774-a5f9-063565694c3d\\skills\\superdesign\\references\\COMPONENTS.md:58: - Use Lucide icon CDN or inline SVGs for icons"
+  },
+  {
+   "skill": "swiss-deck",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\swiss-deck\\SKILL.md:18: - CSS puro (sem Tailwind CDN). Única dependência externa permitida: Google Fonts."
+  },
+  {
+   "skill": "web-design-guidelines",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "homologada-funcional-preliminar",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\web-design-guidelines\\references\\command.md:90: - Add `<link rel=\"preconnect\">` for CDN/asset domains"
+  },
+  {
+   "skill": "visualize",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-bundled\\visualize\\1.0.128\\skills\\visualize\\SKILL.md:37: - Keep CSS and JavaScript in the fragment only when base classes are insufficient. Load static resources only from the CDN allowlist. Never use `fetch`, XHR, WebSocket, o"
+  },
+  {
+   "skill": "openbot-site-hosting",
+   "escopo": "projeto",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\OpenBot\\Agents\\agent-758c1fd3-4fd4-4a7d-ae5e-86c340fb0088\\.agents\\skills\\openbot-site-hosting\\SKILL.md:8: Use vanilla HTML, CSS, and JavaScript by default. Prefer semantic HTML, CSS variables, native Web APIs, and Web Components. Do not add React, Vue, Svelte, jQuery, or anot"
+  }
+ ],
+ "15": [
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 10,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\adapt.md:158: - Lazy loading for off-screen content"
+  },
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\public-site-checklist.md:63: fold is `loading=\"lazy\"`. The full contract and its test are in"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\SKILL.md:24: | 3 | Performance | HIGH | `ux` | WebP/AVIF, Lazy loading, Reserve space (CLS &lt; 0.1) | Layout thrashing, Cumulative Layout Shift |"
+  },
+  {
+   "skill": "design-taste-frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "risco-identificado-contencao-proposta",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\references\\photos.md:218: Every other picture is `loading=\"lazy\"` and `decoding=\"async\"`, `width` and `height` set, `sizes` set to the shown"
+  },
+  {
+   "skill": "i18n",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\i18n\\SKILL.md:244: every registry locale. For lazy-loaded locale chunks, assert each one exists in `dist/`."
+  },
+  {
+   "skill": "animatedwebs-hero",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\0a8fcfe9-d227-4401-8c7d-13dd127b45a4\\skills\\animatedwebs-hero\\SKILL.md:15: 5. **Verify in a browser.** No console errors, fast first paint (lazy-load anything below the fold), no horizontal scroll at 390px, and a calm fallback for `prefers-reduc"
+  },
+  {
+   "skill": "design-assets",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\design-assets\\demo-video.md:90: | Landing page | short, muted, loopable MP4 (H.264) plus WebM, a poster image, lazy-loaded; check page weight against [web-performance.md](../frontend/web-performance.md)"
+  },
+  {
+   "skill": "web-design-guidelines",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "homologada-funcional-preliminar",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\web-design-guidelines\\references\\command.md:81: - Below-fold images: `loading=\"lazy\"`"
+  }
+ ],
+ "1": [
+  {
+   "skill": "design-elevation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 6,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-elevation\\references\\design-exemplars.md:120: - Skeleton loading states and progressive disclosure"
+  },
+  {
+   "skill": "design-critique",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 5,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-critique\\SKILL.md:222: | **1s – 10s** | Slow | Progress bar or skeleton screen |"
+  },
+  {
+   "skill": "shadcn",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\shadcn\\SKILL.md:71: - **Use `Skeleton`** for loading placeholders. No custom `animate-pulse` divs."
+  },
+  {
+   "skill": "design-systems",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-systems\\examples\\component-spec-walkthrough.md:95: | **Loading** | Skeleton placeholder matching layout exactly. Pulse animation | `aria-busy=\"true\"` on the container. Skeleton height matches content height |"
+  },
+  {
+   "skill": "generate-project-plan",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\workflow-skills\\generate-project-plan\\SKILL.md:98: | Placeholder during build | `placeholder = true` in skeleton pass; `placeholder = false` at the end of the section's fill. |"
+  },
+  {
+   "skill": "interaction-design",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\interaction-design\\references\\error-prevention.md:131: | **Skeleton screen** | 100ms-3s | Content areas. Preserves layout. Reduces perceived wait time |"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\harden.md:297: - Skeleton screens"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\references\\quick-reference.md:70: - `progressive-loading` - Use skeleton screens / shimmer instead of long blocking spinners for >1s operations (Apple HIG)"
+  },
+  {
+   "skill": "animation-studio",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\82436e8d-b5bb-4da5-b372-0309f771299f\\skills\\animation-studio\\references\\engine-api.md:59: - Surfaces: `UI.card(ctx, x, y, w, h, r, {fill, stroke, shadow})` · `UI.pill(ctx, x, y, text, {bg, fg, size, h, weight})` → width · `UI.skeleton(ctx, x, y, w, h, t)` load"
+  },
+  {
+   "skill": "animation-vocabulary",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\animation-vocabulary\\SKILL.md:157: - **Skeleton / Shimmer** — A placeholder with a moving sheen shown while content loads."
+  },
+  {
+   "skill": "figma-use",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-use\\SKILL.md:263: 2. **Build the skeleton.** Create the top-level structure with placeholder sections. Set `placeholder = true` on each section so the user sees progress."
+  },
+  {
+   "skill": "icon-creator",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\198395c8-5fd2-4feb-921a-ba087e806210\\skills\\icon-creator\\SKILL.md:301: A safe skeleton to start from (replace the placeholder rect with a motif"
+  },
+  {
+   "skill": "ui-animation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-animation\\references\\vocabulary.md:137: - **Skeleton / Shimmer**: A placeholder with a moving sheen shown while content loads."
+  }
+ ],
+ "13": [
+  {
+   "skill": "shadcn",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\shadcn\\rules\\chat.md:460: user scrolls up. Streaming token updates that grow the last message are"
+  },
+  {
+   "skill": "antigravity-guide",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\references\\sdk.md:34: simple chat execution, and streaming response tokens in real time:"
+  }
+ ],
+ "4": [
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 5,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\harden.md:307: **Throttling & Debouncing**:"
+  },
+  {
+   "skill": "interaction-design",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\interaction-design\\examples\\interaction-audit-walkthrough.md:112: | 2 | Duplicate tasks on double-click | Multiple times/day | High — data corruption | Disable button during creation. Debounce |"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\SKILL.md:239: | Performance / jank | `references/quick-reference.md` §3: `virtualize-lists` + `main-thread-budget` + `debounce-throttle` |"
+  },
+  {
+   "skill": "apple-design",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\apple-design\\SKILL.md:33: - **Be vigilant about every latency.** Audit debounces, artificial timers, transition waits, and the ~300ms tap delay. Anything on the input path that isn't essential is "
+  },
+  {
+   "skill": "article-magazine",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\article-magazine\\SKILL.md:30: reload: debounce-100"
+  },
+  {
+   "skill": "data-report",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\data-report\\SKILL.md:28: reload: debounce-100"
+  },
+  {
+   "skill": "deck-swiss-international",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\deck-swiss-international\\SKILL.md:31: reload: debounce-100"
+  },
+  {
+   "skill": "design-brief",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\design-brief\\SKILL.md:22: reload: debounce-100"
+  },
+  {
+   "skill": "design-ops",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-ops\\examples\\handoff-walkthrough.md:211: | \"What happens if the user double-clicks while a save is in progress?\" | Debounce. If still saving, ignore the new double-click. Show the saving pulse animation |"
+  },
+  {
+   "skill": "frame-data-chart-nyt",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\frame-data-chart-nyt\\SKILL.md:29: reload: debounce-100"
+  },
+  {
+   "skill": "frame-flowchart-sticky",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\frame-flowchart-sticky\\SKILL.md:30: reload: debounce-100"
+  },
+  {
+   "skill": "frame-glitch-title",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\frame-glitch-title\\SKILL.md:32: reload: debounce-100"
+  },
+  {
+   "skill": "frame-light-leak-cinema",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\frame-light-leak-cinema\\SKILL.md:29: reload: debounce-100"
+  },
+  {
+   "skill": "frame-liquid-bg-hero",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\frame-liquid-bg-hero\\SKILL.md:29: reload: debounce-100"
+  },
+  {
+   "skill": "kami-landing",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\kami-landing\\SKILL.md:32: reload: debounce-100"
+  },
+  {
+   "skill": "mockup-device-3d",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\mockup-device-3d\\SKILL.md:30: reload: debounce-100"
+  },
+  {
+   "skill": "poster-hero",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\poster-hero\\SKILL.md:28: reload: debounce-100"
+  },
+  {
+   "skill": "systematic-debugging",
+   "escopo": "desativado",
+   "inst": "plugin-desativado",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\6ba53849-2ee0-4cf0-957e-31c122ea1dd1\\skills\\systematic-debugging\\condition-based-waiting.md:31: - Testing actual timing behavior (debounce, throttle intervals)"
+  }
+ ],
+ "16": [
+  {
+   "skill": "figma-use",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 23,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-use\\references\\common-patterns.md:227: // Batch independent imports with Promise.all — these are independent IPC"
+  },
+  {
+   "skill": "figma-generate-library",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 16,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-generate-library\\references\\code-connect-setup.md:167: // Promise.all so the lookups run in parallel across collections too — same"
+  },
+  {
+   "skill": "figma-use-figjam",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 13,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-use-figjam\\references\\batch-modify.md:82: await Promise.all(segments.map((s) => figma.loadFontAsync(s.fontName)))"
+  },
+  {
+   "skill": "figma-use-slides",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 7,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-use-slides\\SKILL.md:65: 4. **Code preamble.** Write out the reusable preamble you'll paste at the top of every build script: a `const C = { ... }` color palette object, a `Promise.all([...])` fo"
+  },
+  {
+   "skill": "figma-generate-design",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-generate-design\\SKILL.md:132: const vars = await Promise.all([...variableIds].map(id => figma.variables.getVariableByIdAsync(id)));"
+  },
+  {
+   "skill": "ux-research",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\ux-research\\examples\\interview-to-insights.md:22: > \"I signed up because my boss told me to. I landed on this screen with like five options and I didn't know which one to pick. I think I clicked 'Create a project' but th"
+  },
+  {
+   "skill": "design-taste-frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "risco-identificado-contencao-proposta",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\references\\photos.md:144: curtain or plant shadows, a sky, fog, an aurora, a waterfall, a viewpoint), are dealt. A frame the curators or this"
+  },
+  {
+   "skill": "google-workspace",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\google-workspace\\references\\charts.md:16: | Follow a starting point, the changes, and the result | Waterfall: breaks a complicated calculation into pieces |"
+  },
+  {
+   "skill": "remotion-best-practices",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "testada-aguardando-decisao",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-best-practices\\remotion-markup\\calculate-metadata.md:76: const allMetadata = await Promise.all(metadataPromises);"
+  },
+  {
+   "skill": "remotion-markup",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-markup\\calculate-metadata.md:76: const allMetadata = await Promise.all(metadataPromises);"
+  },
+  {
+   "skill": "color-expert",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\color-expert\\references\\techniques\\color-cycling-indexed-palette-animation.md:18: **Color cycling** rotates a *range* of palette entries in sequence (entry 5 → 6 → 7 → … → 5). Because the pixels are laid out so that consecutive indices form a spatial s"
+  },
+  {
+   "skill": "design-elevation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-elevation\\references\\technique-catalog.md:7: ### The Typographic Waterfall"
+  },
+  {
+   "skill": "figma-generative-plugins",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-generative-plugins\\references\\authoring.md:180: - Handle every promise. Avoid `forEach(async ...)`; use `for...of` or bounded `Promise.all`."
+  },
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\web-performance.md:29: - *Slow after navigation* → API waterfalls (serialised requests that should be parallel)."
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\optimize.md:12: - **Network**: Request count, payload sizes, waterfall"
+  },
+  {
+   "skill": "visualize",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 12,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-bundled\\visualize\\1.0.128\\skills\\visualize\\SKILL.md:51: - Use wide mode for request waterfalls, error stack traces, flame charts, and week or month calendars, even when shown alone. Keep a day calendar at regular width. Also u"
+  },
+  {
+   "skill": "Presentations",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 6,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-primary-runtime\\presentations\\26.1130.10127\\skills\\presentations\\SKILL.md:163: Use the body for the evidence, explanation, story or instructions the audience needs. For a distribution, plot each source category in order, label its percentage and giv"
+  },
+  {
+   "skill": "brainstorming",
+   "escopo": "desativado",
+   "inst": "plugin-desativado",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\6ba53849-2ee0-4cf0-957e-31c122ea1dd1\\skills\\brainstorming\\SKILL.md:182: **Spike to feel things out.** Agentic work is waterfall, but very, very"
+  },
+  {
+   "skill": "google-docs",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\google-drive\\0.1.28\\skills\\google-docs\\references\\reference-trusted-read-wrapper.md:35: const chunks = await Promise.all(ranges.map(([start, end]) =>"
+  },
+  {
+   "skill": "Spreadsheets",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1130.10127\\skills\\spreadsheets\\artifact_tool_docs\\API_QUICK_START.md:358: - `\"treemap\"`, `\"sunburst\"`, `\"histogram\"`, `\"boxWhisker\"`, `\"waterfall\"`, `\"funnel\"`, and `\"map\"` are accepted by the API but omitted from XLSX exports in this runtime. "
+  }
+ ],
+ "11": [
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\audit.md:31: - **Bundle size**: Unnecessary imports, unused dependencies"
+  },
+  {
+   "skill": "code-quality",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\code-quality\\dead-code.md:110: `noUnusedLocals`/`tsc`, ESLint/oxlint `no-unused-vars`, `ts-prune`/`knip` for"
+  }
+ ],
+ "19": [
+  {
+   "skill": "color-expert",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\color-expert\\references\\contemporary\\vision-encoder-color-thresholds-ehab.md:42: - **Blues score lowest** for nearly every encoder, the same region where human discrimination is most non-uniform."
+  }
+ ],
+ "20": [
+  {
+   "skill": "i18n",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 11,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\i18n\\SKILL.md:19: (Vue / Vite SSR, NestJS, Go, Postgres, plain JSON packs). Project specifics, when your"
+  },
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 10,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\SKILL.md:4: description: \"Frontend structure and behavior: components, state, a typed service layer, lists, tables and filters, forms, modals, loading/empty/error states, routing, SS"
+  },
+  {
+   "skill": "remotion-best-practices",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "testada-aguardando-decisao",
+   "n": 9,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-best-practices\\remotion-markup\\audio.md:196: Pitch shifting only works during server-side rendering, not in the Remotion Studio preview or in the `<Player />`."
+  },
+  {
+   "skill": "remotion-saas",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 7,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-saas\\SKILL.md:21: There are client-side and server-side rendering options available. See [Rendering](rendering.md) for advice on how to choose, and about the Lambda, Vercel, Node.js and Cl"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\live-setup.md:31: | TanStack Start (SSR) | `[\"src/routes/__root.tsx\"]` | `<Scripts` | `jsx` |"
+  },
+  {
+   "skill": "remotion-markup",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-markup\\audio.md:196: Pitch shifting only works during server-side rendering, not in the Remotion Studio preview or in the `<Player />`."
+  },
+  {
+   "skill": "shadcn",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\shadcn\\cli.md:207: | `isRSC`              | `boolean` | Whether React Server Components are enabled                        |"
+  },
+  {
+   "skill": "tabler-ui",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\tabler-ui\\components-js.md:32: Do NOT rely on Tabler/Bootstrap's `data-bs-ride=\"carousel\"` data-api to auto-cycle in an SSR-hydrated SPA — the data-api only inits carousels on the `window.load` event a"
+  },
+  {
+   "skill": "creativeclaw-render-html",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\skills\\creativeclaw-render-html\\references\\project-packaging.md:37: - npm registry dependencies only. No git/file/workspace dependencies, custom install commands, SSR or dev server. Native dependencies requiring install scripts may fail."
+  },
+  {
+   "skill": "sites",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\sites\\1.1.7\\skills\\sites\\references\\identity-and-secrets.md:16: - `requireChatGPTUser(returnTo)` redirects anonymous visitors from protected server-rendered pages. Mark identity-dependent pages `export const dynamic = \"force-dynamic\"`"
+  },
+  {
+   "skill": "openbot-site-hosting",
+   "escopo": "projeto",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\OpenBot\\Agents\\agent-758c1fd3-4fd4-4a7d-ae5e-86c340fb0088\\.agents\\skills\\openbot-site-hosting\\SKILL.md:10: Use Astro only for a site with multiple pages, shared layouts, or repeated components. Astro must use `output: \"static\"`. Do not add a server adapter, SSR, API routes, se"
+  }
+ ],
+ "24": [
+  {
+   "skill": "instagram-reels-publishing",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\eda94773-d1e0-45d9-a7c9-874c3180538e\\skills\\instagram-reels-publishing\\SKILL.md:59: - **WoopSocial does NOT:** select **trending audio** (IG's licensed library — not via API; native), toggle"
+  },
+  {
+   "skill": "database-optimization",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\database-optimization\\SKILL.md:164: correlated subselects for COUNT but computes them for `SELECT * … LIMIT` — a fast"
+  },
+  {
+   "skill": "design-elevation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-elevation\\references\\lightning-design-system.md:648: /* Select */"
+  },
+  {
+   "skill": "figma-use-figjam",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-use-figjam\\references\\create-code-block.md:75: cb.code = 'SELECT * FROM users WHERE active = true'"
+  },
+  {
+   "skill": "ux-strategy",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\ux-strategy\\references\\outcomes-and-opportunities.md:85: For the prioritized leaf-node opportunity, generate 15-20 ideas individually (Torres), then share as a trio. Select **3 diverse solutions** for further exploration — not "
+  },
+  {
+   "skill": "ux-writing",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\ux-writing\\docs\\figma-integration.md:134: 3. Right-click and select **\"Copy link\"**"
+  }
+ ],
+ "17": [
+  {
+   "skill": "deprecation-and-migration",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\deprecation-and-migration\\SKILL.md:121: - **Build large indexes without blocking writes** (e.g. Postgres `CREATE INDEX CONCURRENTLY`)."
+  }
+ ],
+ "14": [
+  {
+   "skill": "interaction-design",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 6,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\interaction-design\\examples\\interaction-audit-walkthrough.md:113: | 3 | No sync error handling on checkbox | Every session | High — silent data loss | Optimistic UI + revert on failure + error toast |"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\harden.md:224: - Optimistic updates with rollback"
+  },
+  {
+   "skill": "design-critique",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-critique\\examples\\pattern-selection-walkthrough.md:155: | Loading | Yes | Brief spinner on save; optimistic UI shows task immediately |"
+  }
+ ],
+ "25": [
+  {
+   "skill": "design-critique",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-critique\\references\\interaction-design-principles.md:17: | **Daemonic** | No attention (background) | Continuous | Backup services, sync engines, print spoolers |"
+  },
+  {
+   "skill": "interaction-design",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\interaction-design\\references\\product-behavior.md:40: **Examples:** Print spoolers, backup services, sync agents, virus scanners, notification services."
+  }
+ ],
+ "7": [
+  {
+   "skill": "design-elevation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 5,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-elevation\\references\\spectrum-design-system.md:176: ### Celery (Alt Green) Scale"
+  },
+  {
+   "skill": "figma-generate-diagram",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-generate-diagram\\references\\architecture.md:3: Use this reference when the user asks for a **software architecture diagram** — a view showing services, datastores, message queues, external integrations, and how they c"
+  },
+  {
+   "skill": "integrations",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\integrations\\dropbox.md:23: design says \"Claude reads Dropbox via the connector\" and also \"a background job on the Mac picks it"
+  },
+  {
+   "skill": "security-and-hardening",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\security-and-hardening\\SKILL.md:26: input, third-party APIs, message queues, and **LLM output**. If you can't name"
+  },
+  {
+   "skill": "ui-animation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-animation\\SKILL.md:84: - **Confirm in place, not in a corner.** An action's result belongs on the control that caused it: the button becomes \"Copied\", holds, and reverts. A toast in the far cor"
+  }
+ ],
+ "29": [
+  {
+   "skill": "shadcn",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 5,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\shadcn\\design-system.md:211: Brand fonts are usually licensed. Use the substitutes the DESIGN.md names, installed from Fontsource with the project's package manager, and import every face you referen"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\optimize.md:64: - Use `font-display: swap` or `optional`"
+  },
+  {
+   "skill": "design-taste-frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "risco-identificado-contencao-proposta",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\references\\perf.md:42: - **Fonts.** At most four font files (`layout-v4.md` section 5; perf.mjs warns above four): preload the regular and the display weight, `font-display: swap`, request only"
+  },
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\web-performance.md:151: `font-display: swap`."
+  },
+  {
+   "skill": "jp-design",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\b101ed17-f70c-4688-92b0-059298676ac3\\skills\\jp-design\\references\\typography.md:466: ### font-display Strategy"
+  },
+  {
+   "skill": "design-elevation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-elevation\\references\\typography-scales.md:180: font-display: swap;"
+  },
+  {
+   "skill": "html-ppt",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\html-ppt\\references\\themes.md:11: `--font-sans`, `--font-display`."
+  },
+  {
+   "skill": "hyperframes",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "risco-identificado-contencao-proposta",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\hyperframes\\references\\look.md:64: {\"id\":\"font-display\",\"type\":\"string\",\"label\":\"Display font\",\"default\":\"<display face from the plan>\"}"
+  },
+  {
+   "skill": "kami-deck",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\kami-deck\\SKILL.md:184: - [ ] Lighthouse: contrast AA, font-display swap, no layout shift."
+  },
+  {
+   "skill": "morning",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\morning\\SKILL.md:114: npm pack @fontsource/fraunces"
+  },
+  {
+   "skill": "open-design-landing",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\open-design-landing\\SKILL.md:254: - [ ] Lighthouse: contrast AA, font-display swap, no layout shift on the"
+  },
+  {
+   "skill": "open-design-landing-deck",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\open-design-landing-deck\\SKILL.md:207: - [ ] Lighthouse: contrast AA, font-display swap, no layout shift."
+  },
+  {
+   "skill": "remotion-best-practices",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "testada-aguardando-decisao",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-best-practices\\remotion-markup\\local-fonts.md:93: display: \"block\", // Optional: font-display behavior"
+  },
+  {
+   "skill": "remotion-markup",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-markup\\local-fonts.md:93: display: \"block\", // Optional: font-display behavior"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\references\\quick-reference.md:59: - `font-loading` - Use font-display: swap/optional to avoid invisible text (FOIT); reserve space to reduce layout shift (MD)"
+  },
+  {
+   "skill": "web-design-guidelines",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "homologada-funcional-preliminar",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\web-design-guidelines\\references\\command.md:91: - Critical fonts: `<link rel=\"preload\" as=\"font\">` with `font-display: swap`"
+  }
+ ],
+ "31": [
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\adapt.md:22: - **Connection**: Fast wifi, slow 3G, offline?"
+  },
+  {
+   "skill": "design-ops",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-ops\\SKILL.md:188: | **Responsive** | Layout works at all breakpoints. Nothing overflows, truncates wrong, or disappears | Resize browser, test on real devices |"
+  },
+  {
+   "skill": "emil-design-eng",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\emil-design-eng\\SKILL.md:664: ### Test on real devices"
+  },
+  {
+   "skill": "figma-swiftui",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-swiftui\\references\\code-to-design.md:29: - **Device frame conventions.** Apple's Figma libraries ship **Product Bezels** components — the physical hardware shell around the screen, sized to match real device dim"
+  },
+  {
+   "skill": "review-animations",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\review-animations\\STANDARDS.md:183: - **Real devices** for gestures (drawers, swipe) — connect a phone, hit the dev server by IP, use Safari remote devtools."
+  },
+  {
+   "skill": "ui-animation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-animation\\SKILL.md:210: - Test touch interactions on real devices; simulators under-report gesture and hover-on-tap issues."
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\references\\quick-reference.md:75: - `network-fallback` - Offer degraded modes for slow networks (lower-res images, fewer animations)"
+  }
+ ],
+ "100": [
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 12,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\public-site-checklist.md:62: - **Loading strategy.** The LCP image is eager with `fetchpriority=\"high\"`; everything below the"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 7,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\optimize.md:8: - **Core Web Vitals**: LCP, INP, CLS scores"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\SKILL.md:24: | 3 | Performance | HIGH | `ux` | WebP/AVIF, Lazy loading, Reserve space (CLS &lt; 0.1) | Layout thrashing, Cumulative Layout Shift |"
+  },
+  {
+   "skill": "design-taste-frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "risco-identificado-contencao-proposta",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\design-taste-frontend\\references\\perf.md:9: - **FCP and LCP are CPU-rendered.** Compare pages with each other, never with field data."
+  },
+  {
+   "skill": "design-ops",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\64191f50-3277-408e-9eca-3ef47f62a254\\skills\\design-ops\\SKILL.md:193: | **Performance** | Images optimized. No layout shift. Animations don't drop frames | Lighthouse, Core Web Vitals |"
+  },
+  {
+   "skill": "open-design-landing",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\open-design-landing\\SKILL.md:255: hero (CLS < 0.05)."
+  },
+  {
+   "skill": "planning",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\planning\\SKILL.md:158: before you plan to it (\"make it faster\" → \"LCP < 2.5s on 4G — right target?\")."
+  },
+  {
+   "skill": "web-design-guidelines",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "homologada-funcional-preliminar",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\web-design-guidelines\\references\\command.md:80: - `<img>` needs explicit `width` and `height` (prevents CLS)"
+  }
+ ],
+ "28": [
+  {
+   "skill": "figma-generate-diagram",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-generate-diagram\\references\\architecture.md:111: | `gateway` | CDN, load balancer, API gateway, reverse proxy |"
+  },
+  {
+   "skill": "generate-project-plan",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\workflow-skills\\generate-project-plan\\SKILL.md:68: Architecture-diagram subgraph colors are auto-applied by `generate_diagram` and **must not be overridden**. Their canonical values: `client #AFF4C6` rounded-rect, `gatewa"
+  }
+ ],
+ "10": [
+  {
+   "skill": "figma-generate-diagram",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\skills\\figma-generate-diagram\\references\\architecture.md:113: | `datastore` | Databases, caches, object storage (PostgreSQL, Redis, S3, Elasticsearch) |"
+  },
+  {
+   "skill": "visualize",
+   "escopo": "global-fora-do-claude",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-bundled\\visualize\\1.0.128\\skills\\visualize\\widgets\\waterfall.md:20: { id: \"cache\", parentId: \"http\", name: \"GET customer:7\", service: \"redis\", startMs: 20, durationMs: 15 },"
+  }
+ ],
+ "22": [
+  {
+   "skill": "remotion-to-hyperframes",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-to-hyperframes\\references\\limitations.md:77: ### Code-split components (`React.lazy`)"
+  },
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\web-performance.md:113: | Unused JS: the forms, main index, stores and Vue runtime chunks | ~1.0 MB unused | the form-builder/admin chunks shipped to a landing page — code-split them off public "
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\optimize.md:46: - Code splitting (route-based, component-based)"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\references\\quick-reference.md:62: - `lazy-loading` - Lazy load non-hero components via dynamic import / route-level splitting"
+  }
+ ],
+ "9": [
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\web-performance.md:169: `compression()` gzip/brotli on the SSR HTML + assets, long-lived immutable cache headers on"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\optimize.md:179: - Response compression (gzip, brotli)"
+  }
+ ],
+ "27": [
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\live.md:132: Success output: `{ file, insertLine, commentSyntax, styleMode, styleTag, cssSelectorPrefixExamples, cssAuthoring }` (plus the `sourceWritten: false` fields above on sourc"
+  },
+  {
+   "skill": "frontend",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\frontend\\web-performance.md:169: `compression()` gzip/brotli on the SSR HTML + assets, long-lived immutable cache headers on"
+  },
+  {
+   "skill": "integrations",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\integrations\\google-analytics.md:14: pipeline needs a build-arg path); (2) pre-consent: zero googletagmanager requests and"
+  }
+ ],
+ "21": [
+  {
+   "skill": "html-ppt",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\html-ppt\\SKILL.md:255: S                                       open presenter window (magnetic cards: current/next/script/timer)"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\optimize.md:174: - Remove unused third-party scripts"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\references\\quick-reference.md:64: - `third-party-scripts` - Load third-party scripts async/defer; audit and remove unnecessary ones (MD)"
+  }
+ ],
+ "26": [
+  {
+   "skill": "remotion-to-hyperframes",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 4,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-to-hyperframes\\SKILL.md:24: 1. For Remotion, run `python3 <SKILL_DIR>/scripts/lint_source.py <source dir>` first. Blockers (`useState`, `useReducer`, `useEffect` with dependencies, async `calculateM"
+  },
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 3,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\audit.md:32: - **Render performance**: Unnecessary re-renders, missing memoization"
+  },
+  {
+   "skill": "remotion-best-practices",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "testada-aguardando-decisao",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-best-practices\\remotion-interactivity\\REFERENCE.md:140: const baseStyle = useMemo(() => {"
+  },
+  {
+   "skill": "remotion-interactivity",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-interactivity\\SKILL.md:140: const baseStyle = useMemo(() => {"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\SKILL.md:180: | React/Next.js performance | `react` | `\"rerender memo list\" --domain react` |"
+  }
+ ],
+ "23": [
+  {
+   "skill": "impeccable",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 6,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\impeccable\\reference\\audit.native.md:25: - **Unvirtualized lists**: long content without FlatList / LazyColumn / List recycling"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 2,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\SKILL.md:239: | Performance / jank | `references/quick-reference.md` §3: `virtualize-lists` + `main-thread-budget` + `debounce-throttle` |"
+  },
+  {
+   "skill": "web-design-guidelines",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "homologada-funcional-preliminar",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\web-design-guidelines\\references\\command.md:86: - Large lists (>50 items): virtualize (`virtua`, `content-visibility: auto`)"
+  }
+ ],
+ "18": [
+  {
+   "skill": "monitoring",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\11922719-c2b0-4b58-9751-2dd37b3f91f9\\skills\\monitoring\\SKILL.md:87: - **Tracing (if ever added):** use OpenTelemetry and propagate context across every async"
+  }
+ ],
+ "12": [
+  {
+   "skill": "motion-reel",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\d92346f7-5140-4ddb-b284-a3b42995e5b0\\skills\\motion-reel\\SKILL.md:148: transitions, no setTimeout, no requestAnimationFrame in render mode, no state carried between frames,"
+  },
+  {
+   "skill": "ui-animation",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-animation\\references\\performance-deep-dive.md:77: `scheduler.yield()` resumes ahead of other pending tasks rather than behind them, but it is Chromium-only today, hence the `setTimeout` fallback. Use `await new Promise(r"
+  },
+  {
+   "skill": "ui-ux-pro-max",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\ui-ux-pro-max\\references\\quick-reference.md:195: - `timeout-feedback` - Request timeout must show clear feedback with retry option (MD)"
+  }
+ ],
+ "3": [
+  {
+   "skill": "remotion-best-practices",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "testada-aguardando-decisao",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-best-practices\\remotion-markup\\measuring-text.md:33: Results are cached - duplicate calls return the cached result."
+  },
+  {
+   "skill": "remotion-markup",
+   "escopo": "global",
+   "inst": "instalada",
+   "hom": "nao-avaliada",
+   "n": 1,
+   "ex": "C:\\Users\\USUARIO\\.claude\\skills\\remotion-markup\\measuring-text.md:33: Results are cached - duplicate calls return the cached result."
+  }
+ ]
+}

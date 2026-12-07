@@ -1,0 +1,42 @@
+{
+ "referencia": [
+  1440,
+  2000
+ ],
+ "captura": [
+  1440,
+  2000
+ ],
+ "diferenca_de_altura_px": 0,
+ "pixels_diferentes": 10817,
+ "percentual_diferente": 0.376,
+ "limite_percentual": 5,
+ "dentro_do_limite": true,
+ "piores_faixas": [
+  {
+   "y_inicio": 1200,
+   "y_fim": 1300,
+   "percentual": 4.24
+  },
+  {
+   "y_inicio": 1300,
+   "y_fim": 1400,
+   "percentual": 1.22
+  },
+  {
+   "y_inicio": 600,
+   "y_fim": 700,
+   "percentual": 0.63
+  },
+  {
+   "y_inicio": 1800,
+   "y_fim": 1900,
+   "percentual": 0.47
+  },
+  {
+   "y_inicio": 1000,
+   "y_fim": 1100,
+   "percentual": 0.26
+  }
+ ]
+}

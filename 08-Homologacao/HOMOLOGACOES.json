@@ -1,0 +1,131 @@
+{
+ "schema": "homologacoes/1",
+ "data": "2026-12-05",
+ "autorizacao": "Direcionamento V4 do usuário (CLAUDE-SKILLS-HUB-V4.md, seção 09)",
+ "limitacao_geral": "Homologação funcional preliminar: não é certificação de segurança; auditoria estática, em skills grandes por busca e amostragem.",
+ "nao_autoriza": "instalação global automática, atualização, substituição, transferência entre projetos",
+ "homologadas": [
+  {
+   "nome": "web-design-guidelines",
+   "estado": "homologada-funcional-preliminar",
+   "escopo": "global",
+   "comportamento_avaliado": "revisão de interface com o snapshot local de regras",
+   "condicao": "Atualizar regras só a pedido.",
+   "versao": "1.1.0",
+   "tree_hash": "66f746ef669f32c1",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\web-design-guidelines\\SKILL.md",
+   "evidencia": "08-Homologacao/web-design-guidelines/HOMOLOGACAO.md",
+   "seguranca": "leitura estática; não certificada"
+  },
+  {
+   "nome": "frontend-design",
+   "estado": "homologada-funcional-preliminar",
+   "escopo": "global",
+   "comportamento_avaliado": "direção visual e HTML estático; animação, teclado e 375 px não verificados",
+   "condicao": "Uma direção de arte principal por trabalho.",
+   "versao": "não informada",
+   "tree_hash": "5ee87b796ad5803d",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\frontend-design\\SKILL.md",
+   "evidencia": "08-Homologacao/frontend-design/HOMOLOGACAO.md",
+   "seguranca": "leitura estática; não certificada"
+  },
+  {
+   "nome": "editor-video-claude",
+   "estado": "homologada-funcional-preliminar",
+   "escopo": "global",
+   "comportamento_avaliado": "montagem de imagens e clipes com FFmpeg local",
+   "condicao": "Não preserva áudio dos clipes; não transcreve.",
+   "versao": "não informada",
+   "tree_hash": "0cfed2ef97f5467a",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\editor-video-claude\\SKILL.md",
+   "evidencia": "08-Homologacao/editor-video-claude/HOMOLOGACAO.md",
+   "seguranca": "leitura estática; não certificada"
+  },
+  {
+   "nome": "image-generation",
+   "estado": "homologada-funcional-preliminar",
+   "escopo": "especializada",
+   "comportamento_avaliado": "redação de prompts de imagem; geração não testada",
+   "condicao": "Geração paga exige pedido explícito.",
+   "versao": "não informada",
+   "tree_hash": "de788fa40d30f1fc",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\e0d0aa6c-b9a4-4b6d-b858-e86805c838d4\\skills\\image-generation\\SKILL.md",
+   "evidencia": "08-Homologacao/image-generation/HOMOLOGACAO.md",
+   "seguranca": "leitura estática; não certificada"
+  },
+  {
+   "nome": "places-entregaveis-projeto",
+   "estado": "homologada-funcional-preliminar",
+   "escopo": "especializada (Places)",
+   "comportamento_avaliado": "organização e versionamento de entregáveis; ClickUp e apresentação de arquivos não testados",
+   "condicao": "Usar só em projetos da Places.",
+   "versao": "não informada",
+   "tree_hash": "991cbb5bfb653f62",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\places-entregaveis-projeto\\SKILL.md",
+   "evidencia": "08-Homologacao/places-entregaveis-projeto/HOMOLOGACAO.md",
+   "seguranca": "leitura estática; não certificada"
+  },
+  {
+   "nome": "canvas-design",
+   "estado": "homologada-funcional-preliminar",
+   "escopo": "especializada",
+   "comportamento_avaliado": "peça estática com fontes incluídas",
+   "condicao": "Download de fontes exige autorização.",
+   "versao": "não informada",
+   "tree_hash": "50f8b0afcbd9fd2e",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\canvas-design\\SKILL.md",
+   "evidencia": "08-Homologacao/canvas-design/HOMOLOGACAO.md",
+   "seguranca": "leitura estática; não certificada"
+  },
+  {
+   "nome": "motion-design",
+   "estado": "homologada-funcional-preliminar",
+   "escopo": "especializada",
+   "comportamento_avaliado": "somente planejamento (beat map)",
+   "condicao": "Sem redistribuição até esclarecer a licença; produção de HTML/MP4 não homologada.",
+   "versao": "não informada",
+   "tree_hash": "c998fff7e16385e4",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\motion-design\\SKILL.md",
+   "evidencia": "08-Homologacao/motion-design/HOMOLOGACAO.md",
+   "seguranca": "leitura estática; não certificada"
+  }
+ ],
+ "registradas_dependentes_de_plataforma": [
+  {
+   "nome": "pptx",
+   "o_que": "versão da conta Claude é a oficial; a cópia pessoal fica como legado",
+   "depende_de": "conta Claude; Python e bibliotecas de documento no ambiente que executar",
+   "portabilidade": "recriar via conta; a cópia pessoal pode divergir",
+   "versao": "não informada",
+   "tree_hash": "f3daa77d4a45aa2d",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\pptx\\SKILL.md"
+  },
+  {
+   "nome": "built-in-browser",
+   "o_que": "instruções do navegador interno",
+   "depende_de": "aplicativo Claude para desktop (aba Code)",
+   "portabilidade": "não existe fora do aplicativo; não copiar",
+   "versao": "não informada",
+   "tree_hash": "79718cd1938c8bee",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\built-in-browser\\SKILL.md"
+  },
+  {
+   "nome": "chrome-browser",
+   "o_que": "instruções do Claude in Chrome",
+   "depende_de": "extensão Claude in Chrome, navegador e sessão do usuário",
+   "portabilidade": "exige instalar a extensão e entrar de novo",
+   "versao": "não informada",
+   "tree_hash": "1cc7e192c9ef78ab",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\chrome-browser\\SKILL.md"
+  },
+  {
+   "nome": "computer-use",
+   "o_que": "instruções de controle do computador",
+   "depende_de": "aplicativo desktop, permissões do sistema e aprovação por aplicativo",
+   "portabilidade": "aprovações não são transportáveis",
+   "versao": "não informada",
+   "tree_hash": "dbe2945371bee641",
+   "caminho": "C:\\Users\\USUARIO\\.claude\\skills\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\computer-use\\SKILL.md"
+  }
+ ]
+}

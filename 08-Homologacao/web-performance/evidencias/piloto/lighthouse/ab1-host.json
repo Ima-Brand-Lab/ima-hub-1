@@ -1,0 +1,38 @@
+{
+ "rotulo": "ab1-host",
+ "host_otimizado": true,
+ "quando": "2026-12-05T03:29:47",
+ "condicoes": "Lighthouse 13.7.0, perfil celular padrao (rede e CPU simuladas), servidor local, mediana",
+ "paginas": [
+  {
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 69.0,
+   "fcp_s": 0.906,
+   "lcp_s": 0.906,
+   "cls": 0.0,
+   "tbt_ms": 22,
+   "kb": 741.34,
+   "pagina": "/br/",
+   "execucoes": 3,
+   "lcp_min": 0.9,
+   "lcp_max": 0.91
+  },
+  {
+   "perf": 97.0,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 69.0,
+   "fcp_s": 0.998,
+   "lcp_s": 2.48,
+   "cls": 0.0,
+   "tbt_ms": 21.5,
+   "kb": 1146.311,
+   "pagina": "/us/web-design/",
+   "execucoes": 3,
+   "lcp_min": 2.41,
+   "lcp_max": 2.48
+  }
+ ]
+}

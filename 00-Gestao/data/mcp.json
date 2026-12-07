@@ -1,0 +1,663 @@
+{
+ "mcp": [
+  {
+   "nome": "node_repl",
+   "origem": "C:\\Users\\USUARIO\\.codex\\config.toml",
+   "transporte": "stdio",
+   "comando": "node_repl.exe",
+   "host": ""
+  },
+  {
+   "nome": "computer_use",
+   "origem": "C:\\Users\\USUARIO\\.codex\\config.toml",
+   "transporte": "stdio",
+   "comando": "openbot-mcp",
+   "host": ""
+  },
+  {
+   "nome": "openbot_clickup",
+   "origem": "C:\\Users\\USUARIO\\.codex\\config.toml",
+   "transporte": "http",
+   "comando": "",
+   "host": "127.0.0.1"
+  },
+  {
+   "nome": "runway-dev",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01V8tRY6dxkPM2YqwJgPZoYR\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "dev.runwayml.com"
+  },
+  {
+   "nome": "ai-video-editor",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01Ku4QNWNtWowH6cm4aNzS1W\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "manymotions.com"
+  },
+  {
+   "nome": "figma",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01FJdrzSCN4gqee2nazRYW8u\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.figma.com"
+  },
+  {
+   "nome": "figma",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01FJdrzSCN4gqee2nazRYW8u\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.figma.com"
+  },
+  {
+   "nome": "figma",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01FJdrzSCN4gqee2nazRYW8u\\figma-power\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.figma.com"
+  },
+  {
+   "nome": "animatedwebs",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01DjxtUtp94zgX9TpNFzbohA\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.animatedwebs.com"
+  },
+  {
+   "nome": "slack",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.slack.com"
+  },
+  {
+   "nome": "figma",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.figma.com"
+  },
+  {
+   "nome": "linear",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.linear.app"
+  },
+  {
+   "nome": "asana",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.asana.com"
+  },
+  {
+   "nome": "atlassian",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.atlassian.com"
+  },
+  {
+   "nome": "notion",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.notion.com"
+  },
+  {
+   "nome": "intercom",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.intercom.com"
+  },
+  {
+   "nome": "google calendar",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+   "transporte": "?",
+   "comando": "",
+   "host": ""
+  },
+  {
+   "nome": "gmail",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+   "transporte": "?",
+   "comando": "",
+   "host": ""
+  },
+  {
+   "nome": "creative-claw",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_013XFbhRopbP8StBiDvUnHPu\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "app.creativeclaw.co"
+  },
+  {
+   "nome": "creative-claw",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_013XFbhRopbP8StBiDvUnHPu\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "app.creativeclaw.co"
+  },
+  {
+   "nome": "creative-claw",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_013XFbhRopbP8StBiDvUnHPu\\.codex-plugin\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "app.creativeclaw.co"
+  },
+  {
+   "nome": "uxkin",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_012BoEmmYjDo5Vzfi92Tapuk\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "uxkin.com"
+  },
+  {
+   "nome": "Adobe",
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01293zvwbPSkzLtyCCXMzoR3\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "adobe-creativity.adobe.io"
+  },
+  {
+   "nome": "open-design",
+   "origem": "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\nexu-io__open-design\\plugins\\open-design\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "od",
+   "host": ""
+  },
+  {
+   "nome": "playwright",
+   "origem": "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\nextlevelbuilder__ui-ux-pro-max-skill\\stack\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "npx",
+   "host": ""
+  },
+  {
+   "nome": "chrome-devtools",
+   "origem": "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\nextlevelbuilder__ui-ux-pro-max-skill\\stack\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "npx",
+   "host": ""
+  },
+  {
+   "nome": "shadcn",
+   "origem": "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\nextlevelbuilder__ui-ux-pro-max-skill\\stack\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "npx",
+   "host": ""
+  },
+  {
+   "nome": "tactiq",
+   "origem": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\tactiq\\1.0.0\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.tactiq.io"
+  },
+  {
+   "nome": "heygen",
+   "origem": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\heygen\\4.10.0\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.heygen.com"
+  },
+  {
+   "nome": "daybreak-local",
+   "origem": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\defense-factory\\0.1.15\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "launch_codex_security_mcp",
+   "host": ""
+  },
+  {
+   "nome": "runway",
+   "origem": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\app-6a05e3b201788191be12b590b43e6ce3\\1.6.0\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.runwayml.com"
+  },
+  {
+   "nome": "cua_repl",
+   "origem": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-bundled\\unified-computer-use\\26.1123.101703\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "node_repl.exe",
+   "host": ""
+  },
+  {
+   "nome": "codex_app",
+   "origem": "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-bundled\\codex-app-tools\\26.1123.101703\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "cmd.exe",
+   "host": ""
+  },
+  {
+   "nome": "zoom",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\zoom\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.zoom.us"
+  },
+  {
+   "nome": "vercel",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\vercel\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.vercel.com"
+  },
+  {
+   "nome": "supabase",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\supabase\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.supabase.com"
+  },
+  {
+   "nome": "stripe",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\stripe\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.stripe.com"
+  },
+  {
+   "nome": "slack",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\slack\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.slack.com"
+  },
+  {
+   "nome": "shopify",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\shopify\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "setup.shopify.com"
+  },
+  {
+   "nome": "sentry",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\sentry\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.sentry.dev"
+  },
+  {
+   "nome": "posthog",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\posthog\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.posthog.com"
+  },
+  {
+   "nome": "openai-api-key-local-confirmation",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\openai-developers\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "node",
+   "host": ""
+  },
+  {
+   "nome": "notion",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\notion\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.notion.com"
+  },
+  {
+   "nome": "monday-com",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\monday-com\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.monday.com"
+  },
+  {
+   "nome": "linear",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\linear\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.linear.app"
+  },
+  {
+   "nome": "higgsfield",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\higgsfield\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.higgsfield.ai"
+  },
+  {
+   "nome": "granola",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\granola\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.granola.ai"
+  },
+  {
+   "nome": "google-drive",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\google-drive\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "drivemcp.googleapis.com"
+  },
+  {
+   "nome": "google-calendar",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\google-calendar\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "calendarmcp.googleapis.com"
+  },
+  {
+   "nome": "gmail",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\gmail\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "gmailmcp.googleapis.com"
+  },
+  {
+   "nome": "github",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\github\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "api.githubcopilot.com"
+  },
+  {
+   "nome": "figma",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\figma\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.figma.com"
+  },
+  {
+   "nome": "dropbox",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\dropbox\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.dropbox.com"
+  },
+  {
+   "nome": "datadog",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\datadog\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.datadoghq.com"
+  },
+  {
+   "nome": "dataAnalyticsWidgets",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\data-analytics\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "node",
+   "host": ""
+  },
+  {
+   "nome": "creative_production_mcp",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\creative-production\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "node",
+   "host": ""
+  },
+  {
+   "nome": "consensus",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\consensus\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.consensus.app"
+  },
+  {
+   "nome": "codex-security",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\codex-security\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "launch_codex_security_mcp",
+   "host": ""
+  },
+  {
+   "nome": "cloudflare-api",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.cloudflare.com"
+  },
+  {
+   "nome": "clickup",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\clickup\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.clickup.com"
+  },
+  {
+   "nome": "canva",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\canva\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.canva.com"
+  },
+  {
+   "nome": "xcodebuildmcp",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\build-ios-apps\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "npx",
+   "host": ""
+  },
+  {
+   "nome": "atlassian-rovo",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\atlassian-rovo\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.atlassian.com"
+  },
+  {
+   "nome": "airtable",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\airtable\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.airtable.com"
+  },
+  {
+   "nome": "cua_repl",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\bundled-marketplaces\\openai-bundled\\plugins\\unified-computer-use\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "node",
+   "host": ""
+  },
+  {
+   "nome": "codex_app",
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\bundled-marketplaces\\openai-bundled\\plugins\\codex-app-tools\\.mcp.json",
+   "transporte": "stdio",
+   "comando": "cmd.exe",
+   "host": ""
+  },
+  {
+   "nome": "runway-dev",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\f69f72a3-29aa-443e-b14a-d192df6933ac\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "dev.runwayml.com"
+  },
+  {
+   "nome": "slack",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.slack.com"
+  },
+  {
+   "nome": "figma",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.figma.com"
+  },
+  {
+   "nome": "linear",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.linear.app"
+  },
+  {
+   "nome": "asana",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.asana.com"
+  },
+  {
+   "nome": "atlassian",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.atlassian.com"
+  },
+  {
+   "nome": "notion",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.notion.com"
+  },
+  {
+   "nome": "intercom",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.intercom.com"
+  },
+  {
+   "nome": "google calendar",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+   "transporte": "?",
+   "comando": "",
+   "host": ""
+  },
+  {
+   "nome": "gmail",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+   "transporte": "?",
+   "comando": "",
+   "host": ""
+  },
+  {
+   "nome": "figma",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.figma.com"
+  },
+  {
+   "nome": "figma",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.figma.com"
+  },
+  {
+   "nome": "figma",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\figma-power\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.figma.com"
+  },
+  {
+   "nome": "Adobe",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\99e053e3-cca2-4a53-aacf-77440a3d23c6\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "adobe-creativity.adobe.io"
+  },
+  {
+   "nome": "creative-claw",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "app.creativeclaw.co"
+  },
+  {
+   "nome": "creative-claw",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "app.creativeclaw.co"
+  },
+  {
+   "nome": "creative-claw",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\.codex-plugin\\mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "app.creativeclaw.co"
+  },
+  {
+   "nome": "ai-video-editor",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\2098d177-3b66-40cc-832b-9e45416f7f07\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "manymotions.com"
+  },
+  {
+   "nome": "uxkin",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\1c733bea-1060-4a27-8c95-946337650cc0\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "uxkin.com"
+  },
+  {
+   "nome": "animatedwebs",
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\0a8fcfe9-d227-4401-8c7d-13dd127b45a4\\.mcp.json",
+   "transporte": "http",
+   "comando": "",
+   "host": "mcp.animatedwebs.com"
+  }
+ ],
+ "hooks": [
+  {
+   "origem": "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01JETPTMWTgidsotmEhVkQTG\\hooks\\hooks.json",
+   "eventos": [
+    "SessionStart"
+   ]
+  },
+  {
+   "origem": "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\pbakaus__impeccable\\plugin\\hooks\\hooks.json",
+   "eventos": [
+    "PostToolUse",
+    "SessionStart",
+    "Stop"
+   ]
+  },
+  {
+   "origem": "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\pbakaus__impeccable\\cursor-plugin\\hooks\\hooks.json",
+   "eventos": [
+    "postToolUse"
+   ]
+  },
+  {
+   "origem": "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\pbakaus__impeccable\\.cursor\\hooks.json",
+   "eventos": [
+    "postToolUse"
+   ]
+  },
+  {
+   "origem": "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\pbakaus__impeccable\\.codex\\hooks.json",
+   "eventos": [
+    "PostToolUse",
+    "Stop"
+   ]
+  },
+  {
+   "origem": "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\heygen-com__hyperframes\\.codex\\hooks.json",
+   "eventos": [
+    "PreToolUse"
+   ]
+  },
+  {
+   "origem": "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\figma\\hooks.json",
+   "eventos": [
+    "PostToolUse"
+   ]
+  },
+  {
+   "origem": "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\6ba53849-2ee0-4cf0-957e-31c122ea1dd1\\hooks\\hooks.json",
+   "eventos": [
+    "SessionStart"
+   ]
+  }
+ ],
+ "notas": [
+  "C:\\Users\\USUARIO\\.claude\\settings.json: chaves=['skillOverrides']",
+  "skillOverrides: {\"slack-gif-creator\": \"user-invocable-only\", \"frame-data-chart-nyt\": \"user-invocable-only\", \"figma\": \"user-invocable-only\", \"slideshow\": \"user-invocable-only\", \"remotion-to-hyperframes\": \"user-invocable-only\", \"frame-light-leak-cinema\": \"user-invocable-only\", \"frame-liquid-bg-hero\": \"user-invocable-only\", \"threejs\": \"user-invocable-only\", \"html-ppt-taste-editorial\": \"user-invocable-only\", \"deck-swiss-international\": \"user-invocable-only\", \"open-design-landing-deck\": \"user-invocable-only\", \"html-ppt-product-launch\": \"user-invocable-only\", \"article-magazine\": \"user-invocable-only\", \"kami-landing\": \"user-invocable-only\", \"high-end-visual-design\": \"user-invocable-only\", \"minimalist-ui\": \"user-invocable-only\", \"industrial-brutalist-ui\": \"user-invocable-only\", \"web-prototype-taste-brutalist\": \"user-invocable-only\", \"apple-design\": \"user-invocable-only\", \"impeccable\": \"user-invocable-only\", \"html-ppt\": \"user-invocable-only\", \"magazine-web-ppt\": \"user-invocable-only\", \"kami-deck\": \"user-invocable-only\", \"open-design-landing\": \"user-invocable-only\"}"
+ ]
+}

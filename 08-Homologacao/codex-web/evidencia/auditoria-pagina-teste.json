@@ -1,0 +1,123 @@
+{
+ "pagina": "pagina/index.html",
+ "larguras": [
+  {
+   "largura": 360,
+   "rolagem_horizontal": false,
+   "elementos_fora": [],
+   "imagens_sem_alt": 0,
+   "etiquetas_no_html": [],
+   "raster_cobrindo_a_pagina": [],
+   "caracteres_de_texto": 379,
+   "alvos_menores_que_24px": 0,
+   "seo": {
+    "lang": "pt-BR",
+    "title": "Casa Exemplo · página fictícia de teste",
+    "description": "Página fictícia usada para homologar o fluxo de PSD para web.",
+    "viewport": true,
+    "h1": 1,
+    "canonical": null,
+    "og_image": false,
+    "dados_estruturados": 0
+   },
+   "erros": [],
+   "axe": []
+  },
+  {
+   "largura": 390,
+   "rolagem_horizontal": false,
+   "elementos_fora": [],
+   "imagens_sem_alt": 0,
+   "etiquetas_no_html": [],
+   "raster_cobrindo_a_pagina": [],
+   "caracteres_de_texto": 379,
+   "alvos_menores_que_24px": 0,
+   "seo": {
+    "lang": "pt-BR",
+    "title": "Casa Exemplo · página fictícia de teste",
+    "description": "Página fictícia usada para homologar o fluxo de PSD para web.",
+    "viewport": true,
+    "h1": 1,
+    "canonical": null,
+    "og_image": false,
+    "dados_estruturados": 0
+   },
+   "erros": [],
+   "axe": []
+  },
+  {
+   "largura": 768,
+   "rolagem_horizontal": false,
+   "elementos_fora": [],
+   "imagens_sem_alt": 0,
+   "etiquetas_no_html": [],
+   "raster_cobrindo_a_pagina": [],
+   "caracteres_de_texto": 379,
+   "alvos_menores_que_24px": 0,
+   "seo": {
+    "lang": "pt-BR",
+    "title": "Casa Exemplo · página fictícia de teste",
+    "description": "Página fictícia usada para homologar o fluxo de PSD para web.",
+    "viewport": true,
+    "h1": 1,
+    "canonical": null,
+    "og_image": false,
+    "dados_estruturados": 0
+   },
+   "erros": [],
+   "axe": []
+  },
+  {
+   "largura": 1024,
+   "rolagem_horizontal": false,
+   "elementos_fora": [],
+   "imagens_sem_alt": 0,
+   "etiquetas_no_html": [],
+   "raster_cobrindo_a_pagina": [],
+   "caracteres_de_texto": 379,
+   "alvos_menores_que_24px": 0,
+   "seo": {
+    "lang": "pt-BR",
+    "title": "Casa Exemplo · página fictícia de teste",
+    "description": "Página fictícia usada para homologar o fluxo de PSD para web.",
+    "viewport": true,
+    "h1": 1,
+    "canonical": null,
+    "og_image": false,
+    "dados_estruturados": 0
+   },
+   "erros": [],
+   "axe": []
+  },
+  {
+   "largura": 1440,
+   "rolagem_horizontal": false,
+   "elementos_fora": [],
+   "imagens_sem_alt": 0,
+   "etiquetas_no_html": [],
+   "raster_cobrindo_a_pagina": [],
+   "caracteres_de_texto": 379,
+   "alvos_menores_que_24px": 0,
+   "seo": {
+    "lang": "pt-BR",
+    "title": "Casa Exemplo · página fictícia de teste",
+    "description": "Página fictícia usada para homologar o fluxo de PSD para web.",
+    "viewport": true,
+    "h1": 1,
+    "canonical": null,
+    "og_image": false,
+    "dados_estruturados": 0
+   },
+   "erros": [],
+   "axe": []
+  }
+ ],
+ "impeditivos": [],
+ "avisos": [
+  "SEO: canonical ausente",
+  "SEO: og_image ausente",
+  "SEO: dados_estruturados ausente"
+ ],
+ "hosts_externos_sem_interacao": [],
+ "etiquetas_carregadas_sem_interacao": []
+}

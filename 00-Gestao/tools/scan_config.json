@@ -1,0 +1,70 @@
+{
+  "prune_dir_names": [
+    "node_modules",
+    "__pycache__",
+    ".venv",
+    "venv",
+    "site-packages",
+    "$RECYCLE.BIN",
+    "System Volume Information",
+    "Windows",
+    "WindowsApps",
+    "WpSystem",
+    "SteamLibrary",
+    "Steam",
+    "Games",
+    "Riot Games",
+    "XboxGames",
+    "Program Files",
+    "Program Files (x86)",
+    ".Encrypted",
+    "Code Cache",
+    "GPUCache",
+    "CachedData",
+    ".cache",
+    "file-history",
+    "shell-snapshots",
+    "session-env",
+    "telemetry",
+    ".sandbox-secrets",
+    ".sandbox",
+    "sessions",
+    "archived_sessions",
+    "scratch-workspaces",
+    "dist",
+    "build",
+    "Cookies",
+    "OneDriveTemp",
+    "AppData"
+  ],
+  "prune_paths": [
+    "%USERPROFILE%\\.cache",
+    "%USERPROFILE%\\.ollama\\models"
+  ],
+  "roots": [
+    {
+      "label": "home",
+      "env": "usuario-atual",
+      "path": "%USERPROFILE%",
+      "budget_s": 420
+    },
+    {
+      "label": "claude-data",
+      "env": "usuario-atual",
+      "path": "%LOCALAPPDATA%\\Claude-Data",
+      "budget_s": 240
+    },
+    {
+      "label": "claude-roaming",
+      "env": "usuario-atual",
+      "path": "%APPDATA%\\Claude",
+      "budget_s": 120
+    },
+    {
+      "label": "d",
+      "env": "maquina",
+      "path": "D:\\",
+      "budget_s": 420
+    }
+  ]
+}

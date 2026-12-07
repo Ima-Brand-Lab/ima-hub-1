@@ -1,0 +1,27 @@
+{
+ "schema": "pacote/1",
+ "nome": "inteligencia-operacional",
+ "versao": "0.1",
+ "criado": "2026-12-06",
+ "estado": "staging",
+ "files": {
+  "contexto/ESTRATEGIA-CONTEXTO.md": "8ded210100ab9ac7868e84a74a859cfcd4d74ddacfb7933468cf5d116104e8b1",
+  "contexto/MEMORIA-EM-CAMADAS.md": "4bd031685b1943d1444119617b26dfbc3a27691b6803d6364b7cee58d3a1a692",
+  "curadoria/candidates.json": "7631a7baf9297424d32bd268e0180d0561ae57b7606117514fa822cf5fd645b1",
+  "curadoria/CURADORIA-TECNOLOGICA.md": "2c129f22d65fc3f5312243d38eb6b5666acac4235c8180df9cfe5b48e06f65ea",
+  "curadoria/curadoria.py": "6570e80f3988f68faf672cbc748699538140004e8109a9463678172824d326bf",
+  "eficiencia/eficiencia_report.py": "c273c33741b36acae3d6d7011533d6df25daed815a1f8a688b8a52180f1eddc7",
+  "eficiencia/LOG-EFICIENCIA.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "eficiencia/PROTOCOLO-EFICIENCIA.md": "34946a632b75f866ce642e94504a2caeea409324471a921c90a5777cf8cf2aa6",
+  "handoff/handoff_check.py": "7b18e0bd6dbaf74671d15efcb3558531af51d1726e23e7a96b19829037745457",
+  "handoff/PROTOCOLO-HANDOFF-UNIVERSAL.md": "0fd478c868840b7aa82be6692a25205eae6d295a84d69c34338235fa6ae52cbc",
+  "handoff/RETOMADA.md": "7ce35e139450a9f93c1a0f3505180ecaf56d8ec4ba1923df9063e0fe6af6acc5",
+  "handoff/TEMPLATE-HANDOFF.md": "b1fe60a8e79705ecc08f45686b039b0d98e85b6d7834b4107d8a78b1bdc9da26",
+  "README.md": "209698926d29e4961e88075bc90cd5d33bc6d27ad4ade39a51800251ed04fcb4",
+  "ROLLBACK.md": "0495b49dfd659d3220067e9ed496cf608bbf233f0c505ab1f8e413f90d40cd27",
+  "selecao/REGRAS-SELECAO.md": "ff63e38c9d3468fdfdeb940b00bf703d4fcfcdd7445c550292ea88972fd5c1b2",
+  "tests/RESULTADOS.md": "fea34f2a38e18508efab560c450943ea31dd914411ce985077e627958e8860be",
+  "tests/test_pacote.py": "6a1b2343e179486c4dbafebb9ab9a580fcaab9b6fb6abaf116deb147b79b7a09",
+  "verificar_manifest.py": "861ccbe4e21a232827787056a1c09f32bf94345938b3f7b194e86e1fb304d875"
+ }
+}

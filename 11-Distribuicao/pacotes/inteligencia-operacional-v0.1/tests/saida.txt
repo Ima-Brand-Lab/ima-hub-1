@@ -1,0 +1,16 @@
+test_afirmacao_sem_rotulo (__main__.T.test_afirmacao_sem_rotulo) ... ok
+test_caminho_absoluto_ou_inexistente (__main__.T.test_caminho_absoluto_ou_inexistente) ... ok
+test_commit_diverge (__main__.T.test_commit_diverge) ... ok
+test_curadoria_real_valida (__main__.T.test_curadoria_real_valida) ... ok
+test_hash_diverge_apos_edicao (__main__.T.test_hash_diverge_apos_edicao) ... ok
+test_pontuacao_parcial_sem_faixa_e_bloqueio (__main__.T.test_pontuacao_parcial_sem_faixa_e_bloqueio) ... ok
+test_proxima_acao_vazia (__main__.T.test_proxima_acao_vazia) ... ok
+test_retomar_ok_nao_exige_rotulos (__main__.T.test_retomar_ok_nao_exige_rotulos) ... ok
+test_secao_ausente (__main__.T.test_secao_ausente) ... ok
+test_segredo (__main__.T.test_segredo) ... ok
+test_valido (__main__.T.test_valido) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 10.262s
+
+OK

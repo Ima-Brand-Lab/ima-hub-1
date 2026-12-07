@@ -1,0 +1,59 @@
+carga CPU antes: 93
+## A/B rodada 1 base
+/br/               perf 100 a11y 100 bp 100 seo 69 | LCP 1.20s (1.2-1.2) CLS 0.000 TBT 25 787KB
+/us/web-design/    perf 96 a11y 100 bp 100 seo 69 | LCP 2.70s (2.56-2.7) CLS 0.000 TBT 17 1188KB
+## A/B rodada 1 hospedagem
+/br/               perf 100 a11y 100 bp 100 seo 69 | LCP 0.91s (0.9-0.91) CLS 0.000 TBT 22 741KB
+/us/web-design/    perf 97 a11y 100 bp 100 seo 69 | LCP 2.48s (2.41-2.48) CLS 0.000 TBT 22 1146KB
+## A/B rodada 2 base
+/br/               perf 100 a11y 100 bp 100 seo 69 | LCP 1.20s (1.2-1.2) CLS 0.000 TBT 24 787KB
+/us/web-design/    perf 96 a11y 100 bp 100 seo 69 | LCP 2.70s (2.7-2.7) CLS 0.000 TBT 24 1188KB
+## A/B rodada 2 hospedagem
+/br/               perf 100 a11y 100 bp 100 seo 69 | LCP 0.91s (0.9-0.91) CLS 0.000 TBT 18 741KB
+/us/web-design/    perf 97 a11y 100 bp 100 seo 69 | LCP 2.48s (2.41-2.48) CLS 0.000 TBT 22 1146KB
+## CLS/LCP rede limitada
+base  /us/blog/  {"cls_mediana":0.16,"cls_pior":0.16,"lcp_mediana_s":2.14,"lcp_min":2.14,"lcp_max":2.36}
+base  /it/blog/  {"cls_mediana":0.169,"cls_pior":0.169,"lcp_mediana_s":2.16,"lcp_min":2.13,"lcp_max":2.18}
+base  /br/blog/  {"cls_mediana":0,"cls_pior":0.003,"lcp_mediana_s":1.76,"lcp_min":1.74,"lcp_max":1.77}
+base  /es/blog/  {"cls_mediana":0,"cls_pior":0.002,"lcp_mediana_s":2.16,"lcp_min":2.14,"lcp_max":2.19}
+base  /pt/blog/  {"cls_mediana":0,"cls_pior":0,"lcp_mediana_s":2.17,"lcp_min":2.16,"lcp_max":2.2}
+c1    /us/blog/  {"cls_mediana":0,"cls_pior":0,"lcp_mediana_s":2.19,"lcp_min":2.17,"lcp_max":2.2}
+c1    /it/blog/  {"cls_mediana":0,"cls_pior":0,"lcp_mediana_s":2.21,"lcp_min":2.2,"lcp_max":2.22}
+c1    /br/blog/  {"cls_mediana":0,"cls_pior":0.003,"lcp_mediana_s":1.79,"lcp_min":1.76,"lcp_max":1.82}
+c1    /es/blog/  {"cls_mediana":0,"cls_pior":0,"lcp_mediana_s":2.2,"lcp_min":2.19,"lcp_max":2.22}
+c1    /pt/blog/  {"cls_mediana":0,"cls_pior":0,"lcp_mediana_s":2.2,"lcp_min":2.18,"lcp_max":2.2}
+c8    /us/blog/  {"cls_mediana":0.164,"cls_pior":0.164,"lcp_mediana_s":1.52,"lcp_min":1.5,"lcp_max":1.54}
+c8    /it/blog/  {"cls_mediana":0.172,"cls_pior":0.172,"lcp_mediana_s":1.52,"lcp_min":1.51,"lcp_max":1.55}
+c8    /br/blog/  {"cls_mediana":0.003,"cls_pior":0.003,"lcp_mediana_s":1.13,"lcp_min":1.12,"lcp_max":1.13}
+c8    /es/blog/  {"cls_mediana":0.002,"cls_pior":0.002,"lcp_mediana_s":1.55,"lcp_min":1.52,"lcp_max":1.59}
+c8    /pt/blog/  {"cls_mediana":0.002,"cls_pior":0.002,"lcp_mediana_s":1.54,"lcp_min":1.51,"lcp_max":1.56}
+## formulario
+base {"enviando":{"status":"Saving the request…","ocupado":true},"depois_de_4s":{"status":"Saving the request…","ocupado":true},"pedidos_apos_reenvio":1,"reenvio_mesmo_id":null,"pedidos_apos_alteracao":1,"alterado_ganha_id_novo":null}
+c6 {"enviando":{"status":"Saving the request…","ocupado":true},"depois_de_4s":{"status":"The request failed. Your answers are still here: try again.","ocupado":false},"pedidos_apos_reenvio":2,"reenvio_mesmo_id":true,"pedidos_apos_alteracao":3,"alterado_ganha_id_novo":true}
+## visual: base contra base (ruido)
+capturado base
+capturado base
+36 capturas; 0 com diferenca
+## visual: base contra final
+capturado final
+36 capturas; 0 com diferenca
+## Lighthouse final
+/br/               perf 100 a11y 100 bp 100 seo 69 | LCP 0.91s (0.9-0.91) CLS 0.000 TBT 0 741KB
+/us/branding/      perf 100 a11y 100 bp 96 seo 69 | LCP 1.10s (0.91-1.1) CLS 0.000 TBT 50 1708KB
+/us/web-design/    perf 98 a11y 100 bp 100 seo 69 | LCP 2.48s (2.4-2.48) CLS 0.000 TBT 14 1146KB
+/us/saas-lab/      perf 100 a11y 100 bp 100 seo 69 | LCP 1.45s (1.45-1.46) CLS 0.000 TBT 0 838KB
+/us/start/         perf 100 a11y 100 bp 100 seo 69 | LCP 0.91s (0.9-0.9) CLS 0.000 TBT 21 420KB
+/us/blog/          perf 100 a11y 100 bp 100 seo 69 | LCP 1.81s (1.81-1.81) CLS 0.000 TBT 0 495KB
+/it/blog/          perf 100 a11y 100 bp 100 seo 69 | LCP 1.81s (1.81-1.81) CLS 0.000 TBT 0 495KB
+## testes na variante final
+build-subdir terminou: --- saida 0
+build-domains terminou: --- saida 0
+check_build terminou: --- saida 0
+check_seo terminou: --- saida 0
+unit_platform terminou: --- saida 0
+unit_panel terminou: --- saida 0
+browser terminou: --- saida 1
+e2e terminou: --- saida 0
+cortes terminou: --- saida 0
+carga CPU depois: 13
+FIM

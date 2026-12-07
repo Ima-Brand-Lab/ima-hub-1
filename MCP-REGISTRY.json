@@ -1,0 +1,1320 @@
+{
+ "gerado_em": "2026-12-05T14:15:42",
+ "gerado_por": "00-Gestao/tools/registries.py (não editar à mão)",
+ "servidores": [
+  {
+   "nome": "Navegador interno",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "Claude_Browser",
+   "tipo": "conector ou extensão",
+   "chamadas": 1051,
+   "ferramentas_usadas": {
+    "browser_batch": 259,
+    "computer": 242,
+    "find": 48,
+    "form_input": 1,
+    "get_page_text": 18,
+    "javascript_tool": 370,
+    "navigate": 35,
+    "preview_start": 30,
+    "preview_stop": 3,
+    "read_console_messages": 3,
+    "read_network_requests": 2,
+    "read_page": 12,
+    "resize_window": 11,
+    "tabs_close": 2,
+    "tabs_context": 8,
+    "tabs_create": 3,
+    "tabs_select": 4
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW-CI-Places--Home-office---AYA-AUREA-POSTS-LAN-AMENTO-17tvpatvuzn-COORDENACAO-V01": 325,
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 180,
+    "I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-URBAN-GARDEN-LAB-CRIATIVO": 180,
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-MAPILA-TAREFA": 123,
+    "H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab": 85,
+    "H--Meu-Drive--NEWW-RPG-TAVERNA-INFINITA-GURPS": 61,
+    "I--Drives-compartilhados-01-2026-CRIA--O-B3-HOTELS-QUINTA-SANTA-BARBARA-17tvpau4a57-QSB-Black-Week": 46,
+    "C--Users-PC-Gamer-AppData-Local-Claude-Data-claude-pzs8sxrjxfjjc-scratch-workspaces-6ab9e795-3585-4a42-935b-83a3a5e8eb6d-1c4dfae0-4d86-4808-a234-f6b01090f510-scratch-2026-11-17-ec8cf7": 20,
+    "H--Meu-Drive--NEWW--VISTTO-PROTOTIPO-MITOS-VERDADES": 9,
+    "H--Meu-Drive--NEWW-CI-BeLi-Utilidades---Piloto-3D": 8,
+    "H--Meu-Drive--REELS-COMUNISTAS-A-RAIZ-DA-QUEST-O-RAIZ-DA-QUESTAO-EP05-EP06-CLAUDE-2026-11-19": 6,
+    "H--Meu-Drive--NEWW--HEITOR-LIMA-PORTUGAL-HABITACAO-R01": 4
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ccd_turn",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "ccd_turn",
+   "tipo": "nativo do aplicativo Claude",
+   "chamadas": 849,
+   "ferramentas_usadas": {
+    "update_plan": 756,
+    "wrap_up": 93
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 298,
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO": 121,
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO-Claude-Skills-Hub": 96,
+    "I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-URBAN-GARDEN-LAB-CRIATIVO": 79,
+    "H--Meu-Drive--NEWW-CI-Places--Home-office---AYA-AUREA-POSTS-LAN-AMENTO-17tvpatvuzn-COORDENACAO-V01": 38,
+    "I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-Urban-Garden---Campanha-de-Sustenta--o-03-Produ--o-11-E1-Mote-e-vista-Varia--o-Claude": 30,
+    "H--Meu-Drive--NEWW-RPG-TAVERNA-INFINITA-GURPS": 24,
+    "H--Meu-Drive--NEWW--SUZI-PACOTE-CLAUDE-CALENDARIOS-2028": 21,
+    "H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab": 20,
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-MAPILA-TAREFA": 14,
+    "H--Meu-Drive--NEWW--HEITOR-LIMA-PORTUGAL-HABITACAO-R01": 13,
+    "C--Users-PC-Gamer-AppData-Local-Claude-Data-claude-pzs8sxrjxfjjc-scratch-workspaces-6ab9e795-3585-4a42-935b-83a3a5e8eb6d-1c4dfae0-4d86-4808-a234-f6b01090f510-scratch-2026-11-17-ec8cf7": 12
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "Controle do computador",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "computer-use",
+   "tipo": "conector ou extensão",
+   "chamadas": 447,
+   "ferramentas_usadas": {
+    "computer_batch": 224,
+    "get_page_text": 1,
+    "key": 1,
+    "left_click": 18,
+    "left_click_drag": 1,
+    "list_granted_applications": 1,
+    "open_application": 40,
+    "read_clipboard": 14,
+    "request_access": 11,
+    "screenshot": 55,
+    "wait": 45,
+    "write_clipboard": 29,
+    "zoom": 7
+   },
+   "sessoes_por_pasta": {
+    "I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-URBAN-GARDEN-LAB-CRIATIVO": 442,
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO": 3,
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 1,
+    "H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab": 1
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "openbot",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "openbot",
+   "tipo": "conector ou extensão",
+   "chamadas": 109,
+   "ferramentas_usadas": {
+    "attach_files_to_response": 4,
+    "list_agents": 4,
+    "routine_no_update": 23,
+    "send_message": 27,
+    "tool_call": 43,
+    "tool_describe": 3,
+    "tool_search": 5
+   },
+   "sessoes_por_pasta": {
+    "C--Users-PC-Gamer-OpenBot-Agents-agent-ae38dec5-4145-4be6-8ba2-b4114031400b": 42,
+    "C--Users-PC-Gamer-OpenBot-Agents-agent-6a71beb9-a92e-4f4a-ac8b-87a4f5ba25ea": 41,
+    "C--Users-PC-Gamer-OpenBot-Agents-agent-701a5240-ab34-4afa-b8f0-cb422a5b239b": 7,
+    "C--Users-PC-Gamer-OpenBot-Agents-agent-d78d9a49-390d-493b-a4da-1b66c42041aa": 7,
+    "C--Users-PC-Gamer-OpenBot-Agents-agent-2182364f-0d98-4e0b-91a7-0b13a11c19dd": 6,
+    "C--Users-PC-Gamer-OpenBot-Agents-agent-1bb147a9-abc7-4f6b-b532-94f94b8d3a6f": 3,
+    "C--Users-PC-Gamer-OpenBot-Agents-agent-0d389ca3-8ea9-45ef-8735-f2f661e2815b": 2,
+    "C--Users-PC-Gamer-OpenBot-Agents-agent-945c7f85-06ad-46ba-9807-975579558c2f": 1
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "Claude in Chrome",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "claude-in-chrome",
+   "tipo": "conector ou extensão",
+   "chamadas": 77,
+   "ferramentas_usadas": {
+    "browser_batch": 24,
+    "computer": 14,
+    "file_upload": 6,
+    "find": 2,
+    "javascript_tool": 11,
+    "list_connected_browsers": 7,
+    "navigate": 3,
+    "tabs_close_mcp": 2,
+    "tabs_context_mcp": 7,
+    "tabs_create_mcp": 1
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-MAPILA-TAREFA": 40,
+    "H--Meu-Drive--NEWW-CI-Places--Home-office---AYA-AUREA-POSTS-LAN-AMENTO-17tvpatvuzn-COORDENACAO-V01": 31,
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 2,
+    "H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab": 2,
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO-Claude-Skills-Hub": 1,
+    "I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-URBAN-GARDEN-LAB-CRIATIVO": 1
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ccd_session_mgmt",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "ccd_session_mgmt",
+   "tipo": "nativo do aplicativo Claude",
+   "chamadas": 44,
+   "ferramentas_usadas": {
+    "get_usage": 11,
+    "list_events": 12,
+    "list_sessions": 12,
+    "search_session_transcripts": 9
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 28,
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO": 10,
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO-Claude-Skills-Hub": 5,
+    "H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab": 1
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "Google Drive",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "c7eac455-7eb4-46e0-ac71-7424656b95fc",
+   "tipo": "conector ou extensão",
+   "chamadas": 28,
+   "ferramentas_usadas": {
+    "create_file": 1,
+    "get_file_metadata": 1,
+    "list_file_revisions": 1,
+    "read_file_content": 4,
+    "search_files": 21
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW--SUZI-PACOTE-CLAUDE-CALENDARIOS-2028": 14,
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 4,
+    "H--Meu-Drive--NEWW-CI-Places--Home-office---AYA-AUREA-POSTS-LAN-AMENTO-17tvpatvuzn-COORDENACAO-V01": 3,
+    "I--Drives-compartilhados-01-2026-CRIA--O-AUREA-LE-PARC-INTERLAGOS-17tvpaud4zp-Le-Parc-Interlagos---Produ--o-de-Criativos-em-Reels---Tr-fego-Pago": 3,
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO-Claude-Skills-Hub": 2,
+    "I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-URBAN-GARDEN-LAB-CRIATIVO": 2
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "terminal",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "terminal",
+   "tipo": "nativo do aplicativo Claude",
+   "chamadas": 18,
+   "ferramentas_usadas": {
+    "list_terminal_tabs": 1,
+    "read_terminal": 11,
+    "run_in_terminal": 5,
+    "stop_terminal_tab": 1
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 18
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ccd_view",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "ccd_view",
+   "tipo": "nativo do aplicativo Claude",
+   "chamadas": 16,
+   "ferramentas_usadas": {
+    "show_pane": 16
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 13,
+    "H--Meu-Drive--NEWW-CI-Places--Home-office---AYA-AUREA-POSTS-LAN-AMENTO-17tvpatvuzn-COORDENACAO-V01": 2,
+    "H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab": 1
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ClickUp",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "e0816908-7d4c-477a-85c7-45db14eb6e19",
+   "tipo": "conector ou extensão",
+   "chamadas": 8,
+   "ferramentas_usadas": {
+    "clickup_download_task_attachment": 1,
+    "clickup_get_task": 4,
+    "clickup_get_task_comments": 2,
+    "clickup_search": 1
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO-Claude-Skills-Hub": 3,
+    "I--Drives-compartilhados-01-2026-CRIA--O-AUREA-VISTTA-JK-RESIDENCE-17tvpaud4r1-Vistta-JK---Produ--o-de-Criativos-em-Reels---Tr-fego-Pago": 3,
+    "I--Drives-compartilhados-01-2026-CRIA--O-AUREA-LE-PARC-INTERLAGOS-17tvpaud4zp-Le-Parc-Interlagos---Produ--o-de-Criativos-em-Reels---Tr-fego-Pago": 2
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "claude-artifacts",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "claude-artifacts",
+   "tipo": "conector ou extensão",
+   "chamadas": 8,
+   "ferramentas_usadas": {
+    "guide": 4,
+    "publish_files": 4
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW--SUZI-PACOTE-CLAUDE-CALENDARIOS-2028": 7,
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 1
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ccd_session",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "ccd_session",
+   "tipo": "nativo do aplicativo Claude",
+   "chamadas": 6,
+   "ferramentas_usadas": {
+    "mark_chapter": 5,
+    "start_session": 1
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 6
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ccd_host",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "ccd_host",
+   "tipo": "nativo do aplicativo Claude",
+   "chamadas": 5,
+   "ferramentas_usadas": {
+    "reveal_path": 5
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 4,
+    "I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-URBAN-GARDEN-LAB-CRIATIVO": 1
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "Meta Ads",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "dd0514da-c780-4d7a-bd4c-4924a5d874a0",
+   "tipo": "conector ou extensão",
+   "chamadas": 2,
+   "ferramentas_usadas": {
+    "ads_library_search": 2
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab": 2
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ccd_connectors",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "ccd_connectors",
+   "tipo": "nativo do aplicativo Claude",
+   "chamadas": 2,
+   "ferramentas_usadas": {
+    "session_connectors_status": 2
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 2
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ccd_directory",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "ccd_directory",
+   "tipo": "nativo do aplicativo Claude",
+   "chamadas": 2,
+   "ferramentas_usadas": {
+    "change_directory": 1,
+    "request_directory": 1
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO-Claude-Skills-Hub": 1,
+    "H--Meu-Drive--NEWW-CI-Places--Home-office---AYA-AUREA-POSTS-LAN-AMENTO-17tvpatvuzn-COORDENACAO-V01": 1
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "mcp-registry",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "mcp-registry",
+   "tipo": "conector ou extensão",
+   "chamadas": 2,
+   "ferramentas_usadas": {
+    "list_connectors": 1,
+    "search_mcp_registry": 1
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01": 2
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ccd_settings",
+   "declarado_em": [],
+   "transporte": "gerido pela conta/aplicativo",
+   "hosts": [],
+   "comandos": [],
+   "id_na_sessao": "ccd_settings",
+   "tipo": "nativo do aplicativo Claude",
+   "chamadas": 1,
+   "ferramentas_usadas": {
+    "get_settings": 1
+   },
+   "sessoes_por_pasta": {
+    "H--Meu-Drive--NEWW--AG-NCIA-DO-RENZO-Claude-Skills-Hub": 1
+   },
+   "estado": "utilizada-com-evidencias",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "Adobe",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01293zvwbPSkzLtyCCXMzoR3\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\99e053e3-cca2-4a53-aacf-77440a3d23c6\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "adobe-creativity.adobe.io"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "ai-video-editor",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01Ku4QNWNtWowH6cm4aNzS1W\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\2098d177-3b66-40cc-832b-9e45416f7f07\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "manymotions.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "airtable",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\airtable\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.airtable.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "animatedwebs",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01DjxtUtp94zgX9TpNFzbohA\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\0a8fcfe9-d227-4401-8c7d-13dd127b45a4\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.animatedwebs.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "asana",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.asana.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "atlassian",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.atlassian.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "atlassian-rovo",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\atlassian-rovo\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.atlassian.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "canva",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\canva\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.canva.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "chrome-devtools",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\nextlevelbuilder__ui-ux-pro-max-skill\\stack\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "npx"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "clickup",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\clickup\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.clickup.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "cloudflare-api",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.cloudflare.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "codex-security",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\codex-security\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "launch_codex_security_mcp"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "codex_app",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-bundled\\codex-app-tools\\26.1123.101703\\.mcp.json",
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\bundled-marketplaces\\openai-bundled\\plugins\\codex-app-tools\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "cmd.exe"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "computer_use",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\config.toml"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "openbot-mcp"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "consensus",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\consensus\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.consensus.app"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "creative-claw",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_013XFbhRopbP8StBiDvUnHPu\\.mcp.json",
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_013XFbhRopbP8StBiDvUnHPu\\mcp.json",
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_013XFbhRopbP8StBiDvUnHPu\\.codex-plugin\\mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\3b9e3067-1092-46a5-b613-f52ddf9476ca\\.codex-plugin\\mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "app.creativeclaw.co"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "creative_production_mcp",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\creative-production\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "node"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "cua_repl",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-bundled\\unified-computer-use\\26.1123.101703\\.mcp.json",
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\bundled-marketplaces\\openai-bundled\\plugins\\unified-computer-use\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "node_repl.exe",
+    "node"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "dataAnalyticsWidgets",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\data-analytics\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "node"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "datadog",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\datadog\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.datadoghq.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "daybreak-local",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\defense-factory\\0.1.15\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "launch_codex_security_mcp"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "dropbox",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\dropbox\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.dropbox.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "figma",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01FJdrzSCN4gqee2nazRYW8u\\.mcp.json",
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01FJdrzSCN4gqee2nazRYW8u\\mcp.json",
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01FJdrzSCN4gqee2nazRYW8u\\figma-power\\mcp.json",
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\figma\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\ab67d1d0-40de-460f-9d00-61fb989b8f43\\figma-power\\mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.figma.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "github",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\github\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "api.githubcopilot.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "gmail",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\gmail\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json"
+   ],
+   "transporte": "?",
+   "hosts": [
+    "gmailmcp.googleapis.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "google calendar",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json"
+   ],
+   "transporte": "?",
+   "hosts": [],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "google-calendar",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\google-calendar\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "calendarmcp.googleapis.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "google-drive",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\google-drive\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "drivemcp.googleapis.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "granola",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\granola\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.granola.ai"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "heygen",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\heygen\\4.10.0\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.heygen.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "higgsfield",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\higgsfield\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.higgsfield.ai"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "intercom",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.intercom.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "linear",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\linear\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.linear.app"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "monday-com",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\monday-com\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.monday.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "node_repl",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\config.toml"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "node_repl.exe"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "notion",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\notion\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.notion.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "open-design",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\nexu-io__open-design\\plugins\\open-design\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "od"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "openai-api-key-local-confirmation",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\openai-developers\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "node"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "openbot_clickup",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\config.toml"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "127.0.0.1"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "playwright",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\nextlevelbuilder__ui-ux-pro-max-skill\\stack\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "npx"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "posthog",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\posthog\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.posthog.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "runway",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\app-6a05e3b201788191be12b590b43e6ce3\\1.6.0\\mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.runwayml.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "runway-dev",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01V8tRY6dxkPM2YqwJgPZoYR\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\f69f72a3-29aa-443e-b14a-d192df6933ac\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "dev.runwayml.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "sentry",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\sentry\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.sentry.dev"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "shadcn",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.gemini\\antigravity-acp\\brain\\25030896-2954-404f-9261-ad55895f69b2\\scratch\\repos\\nextlevelbuilder__ui-ux-pro-max-skill\\stack\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "npx"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "shopify",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\shopify\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "setup.shopify.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "slack",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_01BJyUTWdE5wt92pvTVz4hdN\\.mcp.json",
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\slack\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\afe29730-8d0c-470c-801a-a52a510c0510\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.slack.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "stripe",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\stripe\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.stripe.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "supabase",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\supabase\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.supabase.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "tactiq",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\plugins\\cache\\openai-curated-remote\\tactiq\\1.0.0\\mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.tactiq.io"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "uxkin",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\rpm\\6ab9e795\\1c4dfae0\\plugin_012BoEmmYjDo5Vzfi92Tapuk\\.mcp.json",
+    "C:\\Users\\USUARIO\\.claude\\plugins\\synced\\1c4dfae0-4d86-4808-a234-f6b01090f510_6ab9e795-3585-4a42-935b-83a3a5e8eb6d\\1c733bea-1060-4a27-8c95-946337650cc0\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "uxkin.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "vercel",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\vercel\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.vercel.com"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "xcodebuildmcp",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\build-ios-apps\\.mcp.json"
+   ],
+   "transporte": "stdio",
+   "hosts": [],
+   "comandos": [
+    "npx"
+   ],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  },
+  {
+   "nome": "zoom",
+   "declarado_em": [
+    "C:\\Users\\USUARIO\\.codex\\.tmp\\plugins\\plugins\\zoom\\.mcp.json"
+   ],
+   "transporte": "http",
+   "hosts": [
+    "mcp.zoom.us"
+   ],
+   "comandos": [],
+   "estado": "disponivel",
+   "autenticacao": "não inspecionada; refazer o login em outra conta ou computador",
+   "permissoes": "controladas pelo modo de permissão do aplicativo e do serviço; não inspecionadas",
+   "projetos_beneficiados": []
+  }
+ ]
+}

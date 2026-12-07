@@ -1,0 +1,1547 @@
+[
+ {
+  "id": "taste-skill",
+  "nome": "Taste Skill (design-taste-frontend)",
+  "categoria": "2-competencias",
+  "definicao": "Skill de direção visual para interfaces",
+  "finalidade": "Critério de hierarquia, composição e crítica",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [
+   "Skill em C:\\Users\\USUARIO\\.claude\\skills"
+  ],
+  "versao": "2.5.1",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\SKILLS_USO.md"
+  ],
+  "aplicacoes": [
+   "Heróis e crítica em branding",
+   "Direções do site"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Pode impor estética genérica sobre manual de marca"
+  ],
+  "restricoes": [
+   "Scripts e gate da skill não foram executados"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Testar o gate em um site antes de homologar",
+   "Comparar com e sem a skill"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "impeccable",
+  "nome": "Impeccable",
+  "categoria": "2-competencias",
+  "definicao": "Skill de revisão e refinamento de interfaces",
+  "finalidade": "Acabamento e crítica de UI",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [
+   "Skill em C:\\Users\\USUARIO\\.claude\\skills"
+  ],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\af6091e6-2a73-4e70-92cb-5285c2fbfde1.jsonl"
+  ],
+  "aplicacoes": [
+   "Craft-floor aplicado à mão no site e painel"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Sem invocação pela ferramenta Skill; launcher e comandos não executados"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Teste funcional completo"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "web-design-guidelines",
+  "nome": "Web Design Guidelines (Web Interface Guidelines)",
+  "categoria": "6-qualidade",
+  "definicao": "Regras de revisão de interface obtidas de repositório público",
+  "finalidade": "Checagem de acessibilidade e UX",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [
+   "Skill em C:\\Users\\USUARIO\\.claude\\skills"
+  ],
+  "versao": "1.1.0 (registro do Hub)",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl"
+  ],
+  "aplicacoes": [
+   "Formulários, foco, imagens e movimento no site"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Regras buscadas na internet podem mudar"
+  ],
+  "restricoes": [
+   "Conferência por amostragem"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "motion-design",
+  "nome": "motion-design",
+  "categoria": "2-competencias",
+  "definicao": "Skill de ofício de motion",
+  "finalidade": "Continuidade visual, ritmo e roteiro",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [
+   "Skill em C:\\Users\\USUARIO\\.claude\\skills"
+  ],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\SKILLS_USO.md",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\d5c11a15-e714-4f71-acfe-8bae27a9b2e0.jsonl"
+  ],
+  "aplicacoes": [
+   "Motion v2 das marcas",
+   "Método citado na Toca do Leão"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab",
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Avaliar em tarefa de teste controlada"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "frontend-design",
+  "nome": "frontend-design",
+  "categoria": "2-competencias",
+  "definicao": "Skill de direção estética de UI",
+  "finalidade": "Evitar interface genérica",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [
+   "Skill em C:\\Users\\USUARIO\\.claude\\skills"
+  ],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-MAPILA-TAREFA\\2d2e9dd9-0a06-412e-9ba2-b8958ac65379.jsonl"
+  ],
+  "aplicacoes": [
+   "Protótipo Mapila"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "skill-pptx",
+  "nome": "Skill pptx",
+  "categoria": "2-competencias",
+  "definicao": "Skill para criar e validar apresentações",
+  "finalidade": "Proposta editável",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [
+   "Skill em C:\\Users\\USUARIO\\.claude\\skills"
+  ],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\fefde4d5-ec1b-4c10-b98b-18ae42501b8b.jsonl"
+  ],
+  "aplicacoes": [
+   "Proposta R01"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Validador não rodou na R01 por módulo ausente"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "superpowers",
+  "nome": "Superpowers (plugin)",
+  "categoria": "2-competencias",
+  "definicao": "Skills de processo com hook de início de sessão",
+  "finalidade": "Abertura de tarefa e depuração",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\fefde4d5-ec1b-4c10-b98b-18ae42501b8b.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\233b6aae-44cb-4558-a878-c0a78a6cb501.jsonl"
+  ],
+  "aplicacoes": [
+   "brainstorming",
+   "systematic-debugging"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Hook injeta instruções no início da sessão"
+  ],
+  "restricoes": [
+   "Perguntas de brainstorming dispensadas quando o pedido mandava executar"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "places-entregaveis-projeto",
+  "nome": "places-entregaveis-projeto",
+  "categoria": "7-persistencia",
+  "definicao": "Skill de organização de entregáveis",
+  "finalidade": "Pasta, versões e LEIA-ME",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW-CI-Places--Home-office---PLURI-Marca-Ima\\d38a60d4-df36-4b65-927e-d992e8608373.jsonl"
+  ],
+  "aplicacoes": [
+   "Kit de identidade da Ímã"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "plugin",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "agent-skills",
+  "nome": "Agent Skills (mecanismo)",
+  "categoria": "2-competencias",
+  "definicao": "Pacotes de instruções carregados sob demanda",
+  "finalidade": "Dar competência específica à sessão",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [
+   "C:\\Users\\USUARIO\\.claude\\clickeria\\INDICE-SKILLS.md"
+  ],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl"
+  ],
+  "aplicacoes": [
+   "18 invocações pela ferramenta Skill nas 12 sessões contadas"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "plataforma",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "subagentes",
+  "nome": "Subagentes",
+  "categoria": "3-agentes",
+  "definicao": "Agentes auxiliares acionados pela sessão",
+  "finalidade": "Pesquisa, inventário, tradução",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\fefde4d5-ec1b-4c10-b98b-18ae42501b8b.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\77a69d1b-c8a6-49d8-ad52-e33738a3b663.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\af6091e6-2a73-4e70-92cb-5285c2fbfde1.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW-CI-Places--Home-office---PLURI--m----Prospec--o-de-branding\\45a348d3-e3bd-4ad1-9cfb-b62452886ec4.jsonl"
+  ],
+  "aplicacoes": [
+   "34 acionamentos"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Resultado de subagente é saída de modelo e precisa conferência"
+  ],
+  "restricoes": [],
+  "custos": "consome tokens do plano",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "sessoes-paralelas",
+  "nome": "Sessões paralelas coordenadas por arquivos",
+  "categoria": "3-agentes",
+  "definicao": "Várias sessões com pastas de escrita separadas",
+  "finalidade": "Produzir frentes ao mesmo tempo e consolidar",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\README.md",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\fefde4d5-ec1b-4c10-b98b-18ae42501b8b.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\61bbbca4-5a33-4d19-93c1-f433f71f44a6.jsonl"
+  ],
+  "aplicacoes": [
+   "Pilotos de 03 e 04/12"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Usar material ainda não aprovado de outra sessão"
+  ],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Padronizar manifesto de materiais aprovados"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "modelos-claude",
+  "nome": "Modelos Claude (Opus 5.5, Sonnet 5.5, Haiku 5.5)",
+  "categoria": "3-agentes",
+  "definicao": "Modelos usados nas sessões e subagentes",
+  "finalidade": "Produção e pesquisa",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "5.5",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW-CI-Places--Home-office---PLURI-Marca-Ima\\d38a60d4-df36-4b65-927e-d992e8608373.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-MAPILA-TAREFA\\2d2e9dd9-0a06-412e-9ba2-b8958ac65379.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl"
+  ],
+  "aplicacoes": [
+   "Ver case ima"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "plano Claude; R03.1 relata sem uso extra pago na janela medida",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "mcp-navegador",
+  "nome": "MCP de navegador (navegador do app e Claude in Chrome)",
+  "categoria": "4-integracao",
+  "definicao": "Ferramentas para operar páginas",
+  "finalidade": "Conferir sites, operar Flow, capturar",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-MAPILA-TAREFA\\2d2e9dd9-0a06-412e-9ba2-b8958ac65379.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\2b6e04b8-efd9-4f05-8314-5521e6151f9c.jsonl"
+  ],
+  "aplicacoes": [
+   "QA visual",
+   "Geração no Flow"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Páginas são conteúdo não confiável",
+   "Instabilidade ao dividir o Chrome do usuário"
+  ],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "mcp-drive",
+  "nome": "MCP conector Google Drive",
+  "categoria": "4-integracao",
+  "definicao": "Busca de arquivos no Drive",
+  "finalidade": "Localizar materiais",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\fefde4d5-ec1b-4c10-b98b-18ae42501b8b.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\d5c11a15-e714-4f71-acfe-8bae27a9b2e0.jsonl"
+  ],
+  "aplicacoes": [
+   "Buscas pontuais"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "mcp-sessoes",
+  "nome": "MCP de sessões e terminal do app",
+  "categoria": "4-integracao",
+  "definicao": "Listar, ler e iniciar sessões; ler terminal",
+  "finalidade": "Coordenar frentes",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\fefde4d5-ec1b-4c10-b98b-18ae42501b8b.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\77a69d1b-c8a6-49d8-ad52-e33738a3b663.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\61bbbca4-5a33-4d19-93c1-f433f71f44a6.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl"
+  ],
+  "aplicacoes": [
+   "Consolidação da R03",
+   "Sessão de alinhamento de preços"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Acesso a histórico de outras sessões"
+  ],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "cli",
+  "nome": "CLI local (Bash e PowerShell)",
+  "categoria": "4-integracao",
+  "definicao": "Execução de programas locais",
+  "finalidade": "Rodar Python, Node, FFmpeg, Adobe",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\61bbbca4-5a33-4d19-93c1-f433f71f44a6.jsonl"
+  ],
+  "aplicacoes": [
+   "Todas as frentes"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "apis-produto",
+  "nome": "APIs de LLM e mídia no produto",
+  "categoria": "4-integracao",
+  "definicao": "Integração por API paga",
+  "finalidade": "Automação futura",
+  "origem_descoberta": "Briefing e proposta",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "descoberta",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\_PRODUCAO",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\COMUM\\TECNOLOGIAS_E_APLICABILIDADE.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "não contratado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "viewmax",
+  "nome": "ViewMax (image-to-video, MCP)",
+  "categoria": "4-integracao",
+  "definicao": "Serviço de geração de vídeo",
+  "finalidade": "Filmes de imóveis",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "em-investigacao",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\2b6e04b8-efd9-4f05-8314-5521e6151f9c.jsonl",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\CINEMATIC_PROPERTY_FILMS_P001\\00_RELATORIO_PILOTO.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Direitos das fotos",
+   "Gasto de créditos"
+  ],
+  "restricoes": [
+   "Linha abandonada na R03; sem geração comprovada"
+  ],
+  "custos": "registrado zero crédito",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "google-flow",
+  "nome": "Google Flow (Nano Banana)",
+  "categoria": "5-producao",
+  "definicao": "Geração de imagem com referência",
+  "finalidade": "Fotografia de campanha",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã x Mapila",
+  "referencias": [],
+  "versao": "Nano Banana 2.1 e Pro (registro)",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-MAPILA-TAREFA\\2d2e9dd9-0a06-412e-9ba2-b8958ac65379.jsonl",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_MAPILA_TAREFA\\04_DIRECAO_FOTOGRAFICA\\PROMPTS_E_DECISAO_IMAGENS.md"
+  ],
+  "aplicacoes": [
+   "Campanha do protótipo Mapila"
+  ],
+  "projetos_beneficiados": [
+   "Ímã x Mapila"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Erro em textos de rótulo",
+   "Rótulo regulado"
+  ],
+  "restricoes": [
+   "Login manual; uso comercial a conferir"
+  ],
+  "custos": "registrado 0 crédito no plano do usuário",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "adobe-com",
+  "nome": "Adobe Illustrator, Photoshop e InDesign 2026 via COM/JSX",
+  "categoria": "5-producao",
+  "definicao": "Automação local dos aplicativos",
+  "finalidade": "Entregar nativos editáveis",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "AI 30.8.1; PSD 27.10.0; ID 21.5.1.73",
+  "dependencias": [
+   "Licença Adobe",
+   "Windows"
+  ],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\SKILLS_USO.md",
+   "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\source"
+  ],
+  "aplicacoes": [
+   "Brand Lab",
+   "Toca do Leão"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab",
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Afetar documento aberto do usuário (mitigado com trava)"
+  ],
+  "restricoes": [],
+  "custos": "assinatura existente",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "baixa: caminhos e COM do Windows",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "motor-ima-layout",
+  "nome": "Motor de layout próprio (ima.py: PDF e PPTX)",
+  "categoria": "5-producao",
+  "definicao": "Descrição única gera PDF vetorial e PPTX",
+  "finalidade": "Apresentações com identidade fiel",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [
+   "Python",
+   "PyMuPDF",
+   "python-pptx",
+   "fontes da marca"
+  ],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\_PRODUCAO\\build",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_VERBO_CLAUDE_R01\\05_QA\\Relatorio_Final.md"
+  ],
+  "aplicacoes": [
+   "Kit",
+   "Verbo",
+   "Proposta Heitor"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "PPTX precisa das fontes instaladas"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Candidato a ferramenta reutilizável após revisão do código"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "média",
+  "escopo": "projeto",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "python-graficos",
+  "nome": "Python gráfico (PyMuPDF, fontTools, Pillow, numpy, OpenCV, python-pptx)",
+  "categoria": "5-producao",
+  "definicao": "Bibliotecas locais",
+  "finalidade": "Vetores, PDF, mockups, QA",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "Python 3.13",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\fefde4d5-ec1b-4c10-b98b-18ae42501b8b.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\d5c11a15-e714-4f71-acfe-8bae27a9b2e0.jsonl"
+  ],
+  "aplicacoes": [
+   "Todas as frentes"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Conferir licenças das bibliotecas antes de distribuir"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "chrome-headless",
+  "nome": "Chrome headless via DevTools + Node",
+  "categoria": "5-producao",
+  "definicao": "Render de HTML/SVG sem dependências",
+  "finalidade": "PNG, PDF, quadros e testes",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "Node 26.13.1",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\source\\render.mjs",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\SKILLS_USO.md"
+  ],
+  "aplicacoes": [
+   "Marcas",
+   "Site",
+   "Filme",
+   "Toca"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab",
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Colisão de porta e pasta temporária em renders simultâneos"
+  ],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "média",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "ffmpeg",
+  "nome": "FFmpeg",
+  "categoria": "5-producao",
+  "definicao": "Codificação e montagem",
+  "finalidade": "MP4 e inspeção",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "9.0.2",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\61bbbca4-5a33-4d19-93c1-f433f71f44a6.jsonl",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\d5c11a15-e714-4f71-acfe-8bae27a9b2e0.jsonl"
+  ],
+  "aplicacoes": [
+   "Motions e filme"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab",
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "alta",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "motion-em-codigo",
+  "nome": "Motion como código (quadro em função do tempo)",
+  "categoria": "5-producao",
+  "definicao": "SVG/HTML animado e renderizado",
+  "finalidade": "Motion de marca reproduzível",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\source",
+   "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\source\\mk.py"
+  ],
+  "aplicacoes": [
+   "Marcas",
+   "Toca"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab",
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Documentar como procedimento"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "média",
+  "escopo": "projeto",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "audio-sintetizado",
+  "nome": "Trilha sintetizada em numpy",
+  "categoria": "5-producao",
+  "definicao": "Áudio original gerado por código",
+  "finalidade": "Evitar material de terceiros",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Toca do Leão",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\source\\audio.py",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\61bbbca4-5a33-4d19-93c1-f433f71f44a6.jsonl"
+  ],
+  "aplicacoes": [
+   "Brand film da Toca"
+  ],
+  "projetos_beneficiados": [
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "No filme da Ímã a trilha sintetizada foi reprovada"
+  ],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "hyperframes",
+  "nome": "HyperFrames",
+  "categoria": "5-producao",
+  "definicao": "Vídeo a partir de HTML",
+  "finalidade": "Motion",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [
+   "Skill em C:\\Users\\USUARIO\\.claude\\skills"
+  ],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "em-investigacao",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\61bbbca4-5a33-4d19-93c1-f433f71f44a6.jsonl",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\ENTREGA"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Na Ímã apenas consultado"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "remotion",
+  "nome": "Remotion",
+  "categoria": "5-producao",
+  "definicao": "Vídeo programático em React",
+  "finalidade": "Motion",
+  "origem_descoberta": "Skills instaladas e projeto adjacente",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "4.0.545 no projeto adjacente",
+  "dependencias": [],
+  "estado": "instalada",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@HEITOR LIMA\\PORTUGAL_HABITACAO_R01\\qa\\relatorio.md"
+  ],
+  "aplicacoes": [
+   "Usado fora do escopo Ímã (vídeo de habitação)"
+  ],
+  "projetos_beneficiados": [
+   "Heitor Lima / Habitação Portugal"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Sem uso na operação Ímã"
+  ],
+  "custos": "verificar licença comercial",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "after-effects",
+  "nome": "After Effects",
+  "categoria": "5-producao",
+  "definicao": "Motion e composição",
+  "finalidade": "Motion avançado",
+  "origem_descoberta": "Briefing",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "descoberta",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\COMUM\\TECNOLOGIAS_E_APLICABILIDADE.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Não usado"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "whisper",
+  "nome": "Whisper (transcrição local)",
+  "categoria": "5-producao",
+  "definicao": "Transcrição de fala",
+  "finalidade": "Sincronizar locução e legendas",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "em-investigacao",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\61bbbca4-5a33-4d19-93c1-f433f71f44a6.jsonl",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_NEXT_CHAPTER\\producao\\tools\\transcrever.py"
+  ],
+  "aplicacoes": [
+   "Locução do filme (indício forte)"
+  ],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "cms-crm-local",
+  "nome": "Plataforma própria: site multi-mercado, painel, CMS e CRM locais",
+  "categoria": "5-producao",
+  "definicao": "Aplicação local construída nas sessões",
+  "finalidade": "Administrar o site internacional",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [
+   "Python",
+   "banco local"
+  ],
+  "estado": "testada",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\site\\docs\\PLATAFORMA.md",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\HOMOLOGACAO_V04\\MATRIZ_HOMOLOGACAO.md"
+  ],
+  "aplicacoes": [
+   "Site V04"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Servidor de desenvolvimento",
+   "Dados pessoais se publicado"
+  ],
+  "restricoes": [
+   "Não publicado; teste de laboratório"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "projeto",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "quality-gates",
+  "nome": "Quality gates com aprovação humana (Gate A/B)",
+  "categoria": "6-qualidade",
+  "definicao": "Paradas de aprovação antes de escalar",
+  "finalidade": "Evitar retrabalho e promessas",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\COMUM\\GATES_E_HANDOFF.md",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\DECISIONS.md"
+  ],
+  "aplicacoes": [
+   "Branding e web"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "alta",
+  "escopo": "método",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "qa-render",
+  "nome": "QA por render, inspeção visual e testes próprios",
+  "categoria": "6-qualidade",
+  "definicao": "Checagens de layout, build, SEO, navegador e flashes",
+  "finalidade": "Achar defeitos antes da entrega",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\QA.md",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\site\\tests",
+   "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\LEIA-ME.md"
+  ],
+  "aplicacoes": [
+   "Propostas, marcas, site, Toca"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab",
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Heurística própria não substitui ferramenta ou olho humano"
+  ],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "média",
+  "escopo": "método",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "evals-formais",
+  "nome": "Evals formais",
+  "categoria": "6-qualidade",
+  "definicao": "Avaliação padronizada e repetível",
+  "finalidade": "Medir qualidade e regressão",
+  "origem_descoberta": "Briefing e R03.1",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "descoberta",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\COMUM\\TECNOLOGIAS_E_APLICABILIDADE.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Não implementado"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Criar conjunto mínimo de casos"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "playwright",
+  "nome": "Playwright",
+  "categoria": "6-qualidade",
+  "definicao": "Testes de navegador",
+  "finalidade": "Capturas e interação",
+  "origem_descoberta": "Briefing",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "descoberta",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\SKILLS_USO.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Não instalado nas frentes; substituído por Chrome DevTools"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "skill-creator",
+  "nome": "Skill Creator",
+  "categoria": "2-competencias",
+  "definicao": "Skill para criar e avaliar skills",
+  "finalidade": "Transformar procedimento aprovado em skill",
+  "origem_descoberta": "Briefing e R03.1",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "instalada",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\COMUM\\TECNOLOGIAS_E_APLICABILIDADE.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Sem invocação na Ímã"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Candidato: gate de publicação por mercado"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "rag",
+  "nome": "RAG / recuperação de conhecimento",
+  "categoria": "1-conhecimento",
+  "definicao": "Recuperar acervo relevante antes de produzir",
+  "finalidade": "Reuso de referências aprovadas",
+  "origem_descoberta": "Briefing e R03.1",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "descoberta",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\COMUM\\TECNOLOGIAS_E_APLICABILIDADE.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Só leitura manual de arquivos; sem índice"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Começar por índice de arquivos aprovados"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "global do computador",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "design-system",
+  "nome": "Design system: DESIGN.md, brandbooks e tokens",
+  "categoria": "1-conhecimento",
+  "definicao": "Regras de marca e interface documentadas",
+  "finalidade": "Consistência",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\site\\DESIGN.md",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\RODADA_02",
+   "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\06_BRANDBOOK"
+  ],
+  "aplicacoes": [
+   "Site",
+   "Marcas",
+   "Toca"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab",
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "projeto",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "base-mercado",
+  "nome": "Base de inteligência de mercado em JSON",
+  "categoria": "1-conhecimento",
+  "definicao": "Pesquisa por país com fontes e manifesto",
+  "finalidade": "Alimentar o site e a oferta",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\GLOBAL_MARKET_INTELLIGENCE",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\77a69d1b-c8a6-49d8-ad52-e33738a3b663.jsonl"
+  ],
+  "aplicacoes": [
+   "Site V04"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Dados envelhecem; preços são hipóteses"
+  ],
+  "restricoes": [
+   "Confidencial"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "projeto",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "memoria-operacional",
+  "nome": "Memória operacional do projeto (memory/*.md)",
+  "categoria": "7-persistencia",
+  "definicao": "Notas persistentes entre sessões",
+  "finalidade": "Guardar decisões, vetos e caminhos",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\memory",
+   "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-MAPILA-TAREFA\\memory"
+  ],
+  "aplicacoes": [
+   "Vetos de design, estado das frentes, receita do Flow"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab",
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Nota desatualizada"
+  ],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "média",
+  "escopo": "projeto e máquina",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "registro-aplicabilidade",
+  "nome": "Registros STATUS, DECISIONS, SKILLS_USO, QA",
+  "categoria": "7-persistencia",
+  "definicao": "Rastro de ferramentas, decisões e testes",
+  "finalidade": "Auditoria e retomada",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\SKILLS_USO.md",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\DECISIONS.md"
+  ],
+  "aplicacoes": [
+   "Pilotos"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Adotar como padrão do Hub"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "alta",
+  "escopo": "método",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "biblioteca-prompts",
+  "nome": "Pacotes de briefing e prompts",
+  "categoria": "7-persistencia",
+  "definicao": "ZIPs com MDs, prompt inicial e limites",
+  "finalidade": "Iniciar sessões com escopo claro",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\PROMPT_BRANDING.txt",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\PROMPT_INICIAR.txt",
+   "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_VERBO_CLAUDE_R01\\PROMPT_CLAUDE.txt"
+  ],
+  "aplicacoes": [
+   "Proposta, pilotos, Mapila, Verbo"
+  ],
+  "projetos_beneficiados": [
+   "Ímã Brand Lab"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [
+   "Conter dados de cliente"
+  ],
+  "restricoes": [
+   "Não há biblioteca catalogada"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "alta",
+  "escopo": "método",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ },
+ {
+  "id": "biblioteca-workflows",
+  "nome": "Biblioteca de workflows (scripts reaproveitáveis)",
+  "categoria": "7-persistencia",
+  "definicao": "Scripts copiados e adaptados entre projetos",
+  "finalidade": "Acelerar novos trabalhos",
+  "origem_descoberta": "Transcrições e registros do case Ímã",
+  "projeto_origem": "Ímã Brand Lab",
+  "referencias": [],
+  "versao": "não registrada",
+  "dependencias": [],
+  "estado": "utilizadas-com-evidencias",
+  "evidencias": [
+   "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\source\\adobe_ai.py",
+   "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\source\\book_indd.py"
+  ],
+  "aplicacoes": [
+   "Ímã -> Toca"
+  ],
+  "projetos_beneficiados": [
+   "Toca do Leão"
+  ],
+  "compatibilidade": "Claude Code no Windows",
+  "riscos": [],
+  "restricoes": [
+   "Reuso por cópia; sem catálogo, versão ou testes comuns"
+  ],
+  "custos": "sem custo adicional registrado",
+  "proximas_acoes": [
+   "Extrair módulos comuns em cópia homologada"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "média",
+  "escopo": "projeto",
+  "procedencia": "não verificada nesta investigação",
+  "avaliacao_seguranca": "nao-avaliada"
+ }
+]

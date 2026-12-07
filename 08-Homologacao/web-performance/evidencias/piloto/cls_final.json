@@ -1,0 +1,43 @@
+{
+ "condicoes": "Chrome headless 390x844 @2x, 1,6 Mbps, 150 ms, CPU 4x, sem cache, servidor sem compressao",
+ "execucoes": 5,
+ "resultado": {
+  "final": {
+   "/us/blog/": {
+    "cls_mediana": 0.003,
+    "cls_pior": 0.003,
+    "lcp_mediana_s": 1.54,
+    "lcp_min": 1.52,
+    "lcp_max": 1.57
+   },
+   "/it/blog/": {
+    "cls_mediana": 0.002,
+    "cls_pior": 0.002,
+    "lcp_mediana_s": 1.52,
+    "lcp_min": 1.52,
+    "lcp_max": 1.53
+   },
+   "/br/blog/": {
+    "cls_mediana": 0.003,
+    "cls_pior": 0.003,
+    "lcp_mediana_s": 1.13,
+    "lcp_min": 1.11,
+    "lcp_max": 1.18
+   },
+   "/es/blog/": {
+    "cls_mediana": 0.002,
+    "cls_pior": 0.002,
+    "lcp_mediana_s": 1.51,
+    "lcp_min": 1.5,
+    "lcp_max": 1.54
+   },
+   "/pt/blog/": {
+    "cls_mediana": 0.002,
+    "cls_pior": 0.002,
+    "lcp_mediana_s": 1.52,
+    "lcp_min": 1.51,
+    "lcp_max": 1.55
+   }
+  }
+ }
+}

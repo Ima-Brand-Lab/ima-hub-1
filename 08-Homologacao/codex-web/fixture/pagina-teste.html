@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Exemplo · página fictícia de teste</title>
+<meta name="description" content="Página fictícia usada para homologar o fluxo de PSD para web.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<style>
+:root{--creme:#F6EFE6;--verde:#154941;--escuro:#112722;--acento:#FF5627;--texto:#425A54;--claro:#EBE2D4;
+  --titulo:Georgia,serif;--corpo:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--creme);color:var(--escuro);font-family:var(--corpo)}
+.faixa{position:relative;overflow:hidden}
+.miolo{max-width:1440px;margin:0 auto;position:relative;padding:0 120px;height:100%}
+header{height:120px;background:#fff}
+.marca{display:flex;align-items:center;gap:16px;padding-top:36px;font:700 28px/48px var(--corpo)}
+.marca i{width:48px;height:48px;background:var(--acento)}
+.hero{height:760px;background:var(--verde);color:#fff}
+h1{font:700 72px/84px var(--titulo);padding-top:193px}
+.hero p{font:400 24px/28px var(--corpo);color:var(--claro);margin-top:67px}
+.botao{display:flex;align-items:center;width:300px;height:72px;background:var(--acento);color:var(--escuro);
+  font:700 22px/26px var(--corpo);text-decoration:none;margin-top:54px;padding:2px 0 0 48px}
+.botao:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.casa{position:absolute;left:780px;top:240px;width:520px;height:520px;background:#CCA47A}
+.casa::before{content:"";position:absolute;left:80px;top:100px;width:180px;height:220px;background:#8BB3C5}
+.casa::after{content:"";position:absolute;left:320px;top:200px;width:120px;height:320px;background:#533729}
+.beneficios{height:620px}
+h2{font:700 48px/56px var(--titulo);padding-top:105px}
+.cartoes{display:grid;grid-template-columns:repeat(3,368px);gap:48px;list-style:none;margin-top:59px}
+.cartoes li{height:300px;background:#fff;padding:32px}
+.cartoes i{display:block;width:56px;height:56px;background:var(--acento)}
+h3{font:700 28px/32px var(--corpo);margin-top:31px}
+.cartoes p{font:400 18px/28px var(--corpo);color:var(--texto);margin-top:-1px;max-width:304px}
+.final{height:500px;background:var(--escuro);color:#fff}
+.final h2{font-size:56px;line-height:64px;padding-top:149px}
+.botao2{margin-top:57px;padding-left:70px}
+@media (max-width:1320px){.casa{display:none}.miolo{padding:0 clamp(20px,8vw,120px)}.cartoes{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  .hero,.beneficios,.final{height:auto;padding-bottom:64px}}
+@media (max-width:700px){h1{font-size:40px;line-height:48px;padding-top:64px}h1 br{display:none}.hero p{font-size:18px;margin-top:24px}
+  h2{font-size:32px;line-height:40px;padding-top:56px}.final h2{font-size:34px;line-height:42px;padding-top:56px}
+  .botao{width:100%;max-width:300px;margin-top:32px;justify-content:center;padding:0}.cartoes{margin-top:32px}.cartoes li{height:auto}.cartoes p{margin-top:8px}}
+</style>
+</head>
+<body>
+<header class="faixa"><div class="miolo"><div class="marca"><i aria-hidden="true"></i><span>CASA EXEMPLO</span></div></div></header>
+<main>
+<section class="faixa hero"><div class="miolo">
+  <div class="casa" aria-hidden="true"></div>
+  <h1>Sua casa pronta<br> em outro ritmo</h1>
+  <p>Exemplo fictício para testar a reconstrução em HTML.</p>
+  <a class="botao" href="#contato">AGENDAR VISITA</a>
+</div></section>
+<section class="faixa beneficios"><div class="miolo">
+  <h2>Por que escolher</h2>
+  <ul class="cartoes">
+    <li><i aria-hidden="true"></i><h3>Prazo curto</h3><p>Texto fictício com acentuação: informação, atenção e ação.</p></li>
+    <li><i aria-hidden="true"></i><h3>Conforto</h3><p>Texto fictício com acentuação: informação, atenção e ação.</p></li>
+    <li><i aria-hidden="true"></i><h3>Garantia</h3><p>Texto fictício com acentuação: informação, atenção e ação.</p></li>
+  </ul>
+</div></section>
+<section class="faixa final" id="contato"><div class="miolo">
+  <h2>Venha conhecer de perto</h2>
+  <a class="botao botao2" href="#contato">FALAR AGORA</a>
+</div></section>
+</main>
+</body>
+</html>

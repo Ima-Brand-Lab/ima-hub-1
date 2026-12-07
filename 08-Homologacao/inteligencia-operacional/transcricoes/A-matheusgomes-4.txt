@@ -1,0 +1,25 @@
+[000.0-002.9] Essa dica aqui vai ser pra quem tá com euro, real e dólar no bolso, tá?
+[003.0-004.2] E tá forrado, vou te explicar o porquê.
+[004.4-006.9] Eu tenho a assinatura do Cloud20X e do Codex20X.
+[007.0-008.8] Então se você não tá usando dois agentes, já pula esse vídeo.
+[009.0-010.2] Mas pra que serve isso que eu vou mostrar pra vocês?
+[010.5-012.6] Quando você tá fazendo uma coisa mirabolante no código,
+[013.0-016.0] geralmente eu rodo com o Cloud e peço pro Codex validar depois.
+[016.3-018.4] Achar erro, validar tudo que foi feito, fazer uma auditoria.
+[018.7-019.4] Só que qual que é o problema?
+[019.6-021.9] Ele não entende o contexto, ele não pega o contexto de tudo que foi falado.
+[021.9-023.1] Mas tem uma forma muito simples de fazer isso.
+[023.3-023.9] Pausa a tela aí.
+[024.3-025.7] Isso que eu acabei de mostrar pra vocês é,
+[025.7-027.8] só você voltar e tirar um print, ele serve pra...
+[027.8-030.9] É uma skill que pega todo o contexto e joga pra outro agente.
+[031.0-031.6] É o handoff.
+[031.8-033.5] E essa skill aí serve pra fazer exatamente isso.
+[033.7-035.1] Passar o contexto de um agente pra outro.
+[035.3-037.7] E não fazer o agente dizer tudo pra trás e entender tudo.
+[037.8-040.1] Porque só dele dizer tudo pra trás, ele vai perder todo o contexto.
+[040.2-042.6] Ele vai ter que compactar um monte de informação e vai ser inútil.
+[042.7-043.9] Grande parte do que você passar pra ele.
+[044.0-046.4] Então já aproveita, segue, compartilha esse vídeo com um amigo deve seu.
+[046.6-047.3] E salva ele, tá?
+[047.5-048.2] E não esquece de me seguir.

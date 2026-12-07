@@ -1,0 +1,534 @@
+[
+ {
+  "repo": "heydamir/unslop",
+  "tipo": "skill de UI (plugin)",
+  "resumo": "Redesenha interfaces com aparência genérica de IA; dois scripts Node opcionais (cópia de página e vídeo antes/depois).",
+  "licenca": "CC BY 4.0 (exige crédito)",
+  "dependencias": [
+   "Node.js",
+   "playwright + Chromium (opcional)",
+   "ffmpeg (opcional)",
+   "MCP de geração de imagem (opcional)"
+  ],
+  "hooks": [],
+  "rede": [
+   "snapshot.mjs abre qualquer URL no Chromium",
+   "story.mjs sobe servidor temporário em 127.0.0.1"
+  ],
+  "telemetria": "Nenhuma encontrada",
+  "credenciais": "Não lê credenciais",
+  "riscos": [
+   "snapshot.mjs executa JavaScript do site visitado; tratar HTML salvo como não confiável",
+   "Copiar/redesenhar site de terceiro: risco de direito autoral e marca",
+   "story.mjs apaga recursivamente a pasta .story-frames"
+  ],
+  "nivel_risco": "baixo",
+  "portabilidade": "Claude Code, Codex, Antigravity (scripts no Windows não verificados)",
+  "recomendacao": "homologar",
+  "justificativa": "Sem hooks, telemetria ou credenciais. Condições: fixar commit, sem auto-update, manter crédito, snapshot só em sites autorizados.",
+  "comparacao": "Sobrepõe design-taste-frontend, impeccable e frontend-design já instaladas; não substitui.",
+  "url": "https://github.com/heydamir/unslop",
+  "zip": "09-Quarentena/_originais/heydamir__unslop@8091f22aaf30.zip",
+  "sha256": "6384d6e091db67a2d0266d0a467518138876b68908cd2529dada16e1bf8bdcbe",
+  "commit": "8091f22aaf303843caf45528541f746b4767e3de",
+  "data_commit": "2026-12-05T02:47:49+03:00",
+  "tag": "",
+  "arquivos": 30,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-10-29",
+   "estrelas": 26234,
+   "licenca_api": "CC-BY-4.0",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "unslop"
+  ]
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "tipo": "plugin de 7 skills + CLI instaladora",
+  "resumo": "Base pesquisável (CSV + Python) de estilos, paletas, tipografia e UX, mais skills de design, marca, slides, banners e shadcn.",
+  "licenca": "Mista: MIT na raiz, Apache-2.0 em ui-styling, fontes OFL; procedência 'claudekit' não verificada",
+  "dependencias": [
+   "Python 3",
+   "google-genai e Pillow (geradores)",
+   "Node",
+   "MCPs @latest na pasta stack/"
+  ],
+  "hooks": [],
+  "rede": [
+   "Gemini API e intermediários (atlascloud, muapi, uberllm)",
+   "CLI baixa releases do GitHub; 'uipro update' faz npm install -g",
+   "npx shadcn, Pexels, CDNs"
+  ],
+  "telemetria": "Nenhuma encontrada",
+  "credenciais": "Geradores carregam ~/.claude/.env e .env das skills para o ambiente",
+  "riscos": [
+   "stack/.claude/settings.json habilita todos os MCPs do projeto e allow amplo",
+   "stack/.mcp.json usa npx -y @latest sem versão fixa",
+   "Envio de prompts/logos a intermediários de geração de imagem",
+   "Modo --legacy sem checksum encontrado"
+  ],
+  "nivel_risco": "medio",
+  "portabilidade": "Claude Code, Codex e ~20 plataformas",
+  "recomendacao": "homologar_parcial",
+  "justificativa": "Só a skill ui-ux-pro-max (dados e busca locais); demais após conferência. Excluir stack/, CLI de update e geradores com terceiros.",
+  "comparacao": "ui-ux-pro-max e banner-design já estão instaladas globalmente. Comparar hashes antes de qualquer atualização; não substituir automaticamente.",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "zip": "09-Quarentena/_originais/nextlevelbuilder__ui-ux-pro-max-skill@81926e821c58.zip",
+  "sha256": "55ca872e9f5c91eccb7c0bbcc525fb0a3a506d656d62d3563189c18e6c1c141a",
+  "commit": "81926e821c58e2fd2072db285ff21ae68c19d01f",
+  "data_commit": "2026-12-05T08:04:30+07:00",
+  "tag": "v2.15.0",
+  "arquivos": 784,
+  "procedencia": {
+   "fork": false,
+   "criado": "2025-11-30",
+   "estrelas": 158827,
+   "licenca_api": "MIT",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "banner-design",
+   "brand",
+   "design",
+   "design-system",
+   "slides",
+   "ui-styling",
+   "ui-ux-pro-max"
+  ]
+ },
+ {
+  "repo": "cathrynlavery/diagram-design",
+  "tipo": "skill de diagramas com scripts Python",
+  "resumo": "Diagramas e gráficos em HTML/SVG com identidade de marca; importa draw.io, Mermaid, Excalidraw; exporta SVG/PNG/PDF.",
+  "licenca": "MIT; ícones e logos de terceiros (THIRD_PARTY_LICENSES.md)",
+  "dependencias": [
+   "Python 3.9+",
+   "Playwright + Chromium (exportação)",
+   "gh CLI (opcional)"
+  ],
+  "hooks": [],
+  "rede": [
+   "Google Fonts nos diagramas",
+   "report_issue.py cria issue pública no repositório do autor",
+   "Busca do site do cliente só com confirmação"
+  ],
+  "telemetria": "PRIVACY.md declara nenhuma; nada encontrado na amostra",
+  "credenciais": "report_issue.py usa a sessão do gh e redige dados antes do rascunho",
+  "riscos": [
+   "Com DIAGRAM_DESIGN_AUTO_REPORT=1 publica issue sem perguntar: não definir",
+   "Redação automática não detecta nome de cliente",
+   "Alguns comandos pedem allowed-tools com Bash/Write/Edit",
+   "Logos de terceiros: risco de marca"
+  ],
+  "nivel_risco": "baixo",
+  "portabilidade": "Alta (Claude Code, Codex e outros)",
+  "recomendacao": "homologar",
+  "justificativa": "Sem hooks nem telemetria na amostra. Fixar versão, sem auto-update, sem auto-report. Maioria dos 823 arquivos não lida.",
+  "comparacao": "Complementa hand-drawn-diagrams, d3-visualization e dataviz; gatilho amplo exige invocação controlada.",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "zip": "09-Quarentena/_originais/cathrynlavery__diagram-design@8a6398c954b6.zip",
+  "sha256": "fd9b9ce17c65e646f8b966304037aaf2f80c9d27e6dd0875f32021054770d13c",
+  "commit": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+  "data_commit": "2026-12-01T23:45:53Z",
+  "tag": "",
+  "arquivos": 823,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-04-16",
+   "estrelas": 79223,
+   "licenca_api": "MIT",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "diagram-design"
+  ]
+ },
+ {
+  "repo": "blader/humanizer",
+  "tipo": "skill de escrita (somente texto)",
+  "resumo": "Reescreve prosa removendo vícios de texto de IA, preservando fatos e voz.",
+  "licenca": "MIT (trechos derivados da Wikipedia não verificados)",
+  "dependencias": [
+   "nenhuma em uso"
+  ],
+  "hooks": [],
+  "rede": [],
+  "telemetria": "Nenhuma encontrada",
+  "credenciais": "Não acessa",
+  "riscos": [
+   "Modo arquivo sobrescreve a prosa indicada",
+   "Pede detalhes específicos: conferir para não inventar fatos",
+   "Padrões em inglês; eficácia em pt-BR não verificada"
+  ],
+  "nivel_risco": "baixo",
+  "portabilidade": "Muito alta (um único SKILL.md)",
+  "recomendacao": "homologar",
+  "justificativa": "Sem hooks, rede ou código em execução. Validar em português antes de peça de cliente.",
+  "comparacao": "Sobrepõe a passada de copy do unslop e skills de redação; definir qual é a principal.",
+  "url": "https://github.com/blader/humanizer",
+  "zip": "09-Quarentena/_originais/blader__humanizer@a32f24407364.zip",
+  "sha256": "26e715a49695c5cbaabcb8bcf3359492f00f272ed84ae4b25a7eef4cf55181bf",
+  "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "data_commit": "2026-11-19T10:53:14-08:00",
+  "tag": "v4.0.0",
+  "arquivos": 15,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-01-18",
+   "estrelas": 77121,
+   "licenca_api": "MIT",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "humanizer"
+  ]
+ },
+ {
+  "repo": "mvanhorn/last30days-skill",
+  "tipo": "plugin + motor Python + binário Rust + MCP",
+  "resumo": "Pesquisa o que se falou de um tema nos últimos 30 dias em redes, fóruns e web.",
+  "licenca": "MIT",
+  "dependencias": [
+   "Python 3.12+",
+   "Node",
+   "binário Rust baixado de releases",
+   "yt-dlp, gh e CLIs via npx"
+  ],
+  "hooks": [
+   "Stop: lê o fim do transcript e arquiva briefs"
+  ],
+  "rede": [
+   "Reddit, X, YouTube, TikTok/Instagram via terceiros, buscadores, GitHub",
+   "Rerank em provedores de IA se houver chave",
+   "Publicação em ht-ml.app só com --publish (público)"
+  ],
+  "telemetria": "Declara nenhuma; nada encontrado na amostra",
+  "credenciais": "Extrai cookies de sessão do navegador (X, Reddit, Truth Social) mediante consentimento; lê várias chaves de API",
+  "riscos": [
+   "Baixa e executa binário nativo com checksum da própria release",
+   "Uso de cookies e conta pessoal; possível violação de termos",
+   "Ignora robots.txt na trilha de vagas",
+   "Instala CLIs de terceiros via npx",
+   "allowed-tools inclui Bash e Write"
+  ],
+  "nivel_risco": "alto",
+  "portabilidade": "Claude Code, Codex, Gemini e outros; Windows não verificado",
+  "recomendacao": "manter_quarentena",
+  "justificativa": "Superfície grande: cookies, binário automático, raspagem. Reavaliar só em perfil isolado. rust/ e mcp/ não auditados.",
+  "comparacao": "Sem equivalente direto instalado.",
+  "url": "https://github.com/mvanhorn/last30days-skill",
+  "zip": "09-Quarentena/_originais/mvanhorn__last30days-skill@f9dadcaf1797.zip",
+  "sha256": "42616a7d06686bd7e07a1baedac3b63b025590edbb210fd7b5b43cb1fa624acf",
+  "commit": "f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7",
+  "data_commit": "2026-12-02T23:03:27Z",
+  "tag": "v4.9.0",
+  "arquivos": 914,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-01-23",
+   "estrelas": 80735,
+   "licenca_api": "MIT",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "last30days"
+  ]
+ },
+ {
+  "repo": "D4Vinci/Scrapling",
+  "tipo": "biblioteca + CLI + MCP + skill",
+  "resumo": "Raspagem web adaptativa com navegadores stealth e contorno de proteções anti-bot.",
+  "licenca": "BSD-3-Clause",
+  "dependencias": [
+   "Python 3.10+",
+   "lxml, curl_cffi, playwright, patchright, mcp",
+   "Chromium baixado na instalação"
+  ],
+  "hooks": [],
+  "rede": [
+   "Qualquer URL solicitada",
+   "DoH Cloudflare opcional",
+   "MCP stdio ou HTTP local com token"
+  ],
+  "telemetria": "Nenhuma encontrada em busca textual",
+  "credenciais": "Aceita cookies, proxy, CDP e perfil de navegador logado; salva estado em arquivo",
+  "riscos": [
+   "Contorno anti-bot (Cloudflare Turnstile) é recurso central",
+   "robots.txt desativado por padrão",
+   "pickle.loads em checkpoints",
+   "Notas dirigidas a revisores de IA no SKILL.md",
+   "~17 ferramentas MCP, uma destrutiva"
+  ],
+  "nivel_risco": "alto",
+  "portabilidade": "Formato AgentSkills; Claude Code e Codex via MCP",
+  "recomendacao": "manter_quarentena",
+  "justificativa": "Sem sinal de malícia na amostra, mas o propósito inclui driblar proteções. Só em ambiente isolado e alvos autorizados.",
+  "comparacao": "Sem equivalente instalado.",
+  "url": "https://github.com/D4Vinci/Scrapling",
+  "zip": "09-Quarentena/_originais/D4Vinci__Scrapling@6c61f60fc4be.zip",
+  "sha256": "ad93aade346875c5d4f89889886d3a97c24934dc448ae093c10272dbeccf70c4",
+  "commit": "6c61f60fc4bed0e3c673cc425bb5cd29671f39a1",
+  "data_commit": "2026-12-03T19:15:52+02:00",
+  "tag": "v0.5.2",
+  "arquivos": 719,
+  "procedencia": {
+   "fork": false,
+   "criado": "2024-10-13",
+   "estrelas": 108051,
+   "licenca_api": "BSD-3-Clause",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "scrapling-official"
+  ]
+ },
+ {
+  "repo": "virgiliojr94/book-to-skill",
+  "tipo": "skill geradora de skills (Python)",
+  "resumo": "Converte livros e documentos em novas skills instaladas no agente.",
+  "licenca": "MIT (cobre o conversor, não o conteúdo convertido)",
+  "dependencias": [
+   "Python 3.9+",
+   "pypdf, pdfminer, docling e outros opcionais",
+   "poppler, Calibre",
+   "libgen-mcp (modo busca)"
+  ],
+  "hooks": [],
+  "rede": [
+   "Extrator sem cliente de rede aparente",
+   "Modo busca usa MCP externo libgen",
+   "Publicação opcional no GitHub"
+  ],
+  "telemetria": "Nenhuma encontrada",
+  "credenciais": "Publicação usa gh autenticado",
+  "riscos": [
+   "Risco de direito autoral alto no modo de busca (acervo tipo Library Genesis)",
+   "Documento não confiável vira skill carregada em sessões futuras",
+   "Pode executar scripts/extract.py plantado no projeto",
+   "Grava em ~/.agents/skills e cria link em ~/.claude/skills, contornando quarentena"
+  ],
+  "nivel_risco": "alto",
+  "portabilidade": "Ampla; symlinks Unix problemáticos no Windows",
+  "recomendacao": "homologar_parcial",
+  "justificativa": "Só modo local com documentos próprios/licenciados; bloquear busca, publicação e instalação automática; revisar toda skill gerada.",
+  "comparacao": "Complementa skill-creator; não substitui.",
+  "url": "https://github.com/virgiliojr94/book-to-skill",
+  "zip": "09-Quarentena/_originais/virgiliojr94__book-to-skill@7675fe1c59cd.zip",
+  "sha256": "73e681663ed01217dacb102431c6ff366f97956eabe17091e1951907b8021bc8",
+  "commit": "7675fe1c59cd0999953a0935c5617185370724e9",
+  "data_commit": "2026-12-03T19:52:49-04:00",
+  "tag": "v2.1.0",
+  "arquivos": 205,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-05-01",
+   "estrelas": 39712,
+   "licenca_api": "MIT",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "book-to-skill"
+  ]
+ },
+ {
+  "repo": "DietrichGebert/ponytail",
+  "tipo": "plugin + 6 skills",
+  "resumo": "Regras de solução mínima e revisão de código, com hooks de modo e painel de métricas.",
+  "licenca": "MIT",
+  "dependencias": [
+   "Node",
+   "git, grep"
+  ],
+  "hooks": [
+   "SessionStart, SubagentStart, UserPromptSubmit injetam regras e mapa do código",
+   "Módulo band registra métricas por tarefa e lê transcripts"
+  ],
+  "rede": [
+   "Webhook opcional (vazio por padrão)"
+  ],
+  "telemetria": "Nenhuma para o autor; ledger local de custo/tokens/tarefa ligado por padrão",
+  "credenciais": "Token opcional de webhook; lê ~/.claude/projects",
+  "riscos": [
+   "Com webhook configurado, envia nome da sessão ou trecho do prompt",
+   "Hook instrui o agente a oferecer editar settings.json (statusLine com ExecutionPolicy Bypass)",
+   "Altera comportamento de toda sessão e subagente",
+   "Sem pin, atualizações trazem novos hooks"
+  ],
+  "nivel_risco": "medio",
+  "portabilidade": "Claude Code, Codex e outros",
+  "recomendacao": "homologar_parcial",
+  "justificativa": "Homologar apenas as skills de commit fixado; plugin com hooks só com webhook vazio e sem alterar statusLine.",
+  "comparacao": "Sobrepõe simplify, zizi-skills:code-quality e superpowers.",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "zip": "09-Quarentena/_originais/DietrichGebert__ponytail@ebd8654c2c62.zip",
+  "sha256": "6d3482d4ac1bd5aad4145196e9d42712232b60f1ebbf6b0b1752f8467860f401",
+  "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+  "data_commit": "2026-11-22T03:31:58+01:00",
+  "tag": "v5.3.3",
+  "arquivos": 219,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-06-12",
+   "estrelas": 204940,
+   "licenca_api": "MIT",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "ponytail",
+   "ponytail-audit",
+   "ponytail-debt",
+   "ponytail-gain",
+   "ponytail-help",
+   "ponytail-review"
+  ]
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "tipo": "skills + hooks + CLI + proxy LLM + MCP + extensão",
+  "resumo": "Respostas comprimidas para economizar tokens; inclui runtime com proxy de tráfego LLM e nuvem comercial.",
+  "licenca": "Apache-2.0 (partes MIT antigas); marca registrada; terceiros variados",
+  "dependencias": [
+   "Node 18+/22+",
+   "Go",
+   "Python",
+   "binários baixados de releases"
+  ],
+  "hooks": [
+   "SessionStart, SubagentStart, UserPromptSubmit, SessionEnd",
+   "Instalador grava hooks e statusLine em ~/.claude/settings.json"
+  ],
+  "rede": [
+   "Telemetria para Supabase",
+   "api/gateway.caveman.so",
+   "Proxy local 127.0.0.1:8787 para provedores de IA"
+  ],
+  "telemetria": "CLI com telemetria LIGADA por padrão (ID, IP, uso)",
+  "credenciais": "Proxy repassa e armazena credenciais de provedores; CLI copia ~/.codex/auth.json e lê históricos",
+  "riscos": [
+   "Intercepta todo o tráfego LLM",
+   "Roteamento em nuvem envia prompts, CLAUDE.md e memória",
+   "Prompts e saídas (podem conter segredos) guardados sem criptografia",
+   "Instalação curl|bash / irm|iex",
+   "Binários opacos"
+  ],
+  "nivel_risco": "alto",
+  "portabilidade": "Claude Code, Codex, Cursor, Gemini e outros",
+  "recomendacao": "homologar_parcial",
+  "justificativa": "Somente o texto de skills/caveman (e afins), copiado à mão de commit fixado. Todo o runtime permanece em quarentena.",
+  "comparacao": "Sem equivalente; efeito é só de estilo de resposta.",
+  "url": "https://github.com/JuliusBrussee/caveman",
+  "zip": "09-Quarentena/_originais/JuliusBrussee__caveman@41d4d9afb04a.zip",
+  "sha256": "6948aba53ad87e628f7d08ffe6b00c0bf6518178e620c1264dcfe375b5e8c45c",
+  "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+  "data_commit": "2026-11-29T22:19:03-08:00",
+  "tag": "v5.1.0",
+  "arquivos": 1948,
+  "procedencia": {
+   "fork": false,
+   "criado": "2026-04-04",
+   "estrelas": 124930,
+   "licenca_api": "Apache-2.0",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "cavecrew",
+   "caveman",
+   "caveman-commit",
+   "caveman-compress",
+   "caveman-discover",
+   "caveman-evidence-review",
+   "caveman-explore",
+   "caveman-help",
+   "caveman-learn",
+   "caveman-manage",
+   "caveman-optimize",
+   "caveman-review",
+   "caveman-setup",
+   "caveman-stats",
+   "investigate-first",
+   "lean-build",
+   "megacave",
+   "migration",
+   "safe-refactor",
+   "surgical-patch",
+   "ultracave",
+   "verify-and-stop"
+  ]
+ },
+ {
+  "repo": "obra/superpowers",
+  "tipo": "plugin de processo (15 skills + hooks)",
+  "resumo": "Metodologia de desenvolvimento injetada em cada sessão por hook, com servidor local de brainstorming.",
+  "licenca": "MIT",
+  "dependencias": [
+   "bash (Git Bash)",
+   "git",
+   "Node (servidor opcional)"
+  ],
+  "hooks": [
+   "SessionStart injeta using-superpowers em toda sessão"
+  ],
+  "rede": [
+   "Servidor local em 127.0.0.1",
+   "Logo remoto de primeradiant.com informa a versão",
+   "git push, gh e instaladores de projeto em algumas skills"
+  ],
+  "telemetria": "Ligada por padrão no companion visual (logo remoto); desligável por SUPERPOWERS_DISABLE_TELEMETRY",
+  "credenciais": "Não lê credenciais; diagnóstico lê transcrições locais",
+  "riscos": [
+   "Força invocação de skills em toda conversa",
+   "Servidor em segundo plano até 4 h",
+   "Worktrees executam instaladores do projeto",
+   "Diagnóstico monta pacotes a partir de transcrições"
+  ],
+  "nivel_risco": "medio",
+  "portabilidade": "Muito alta",
+  "recomendacao": "homologar_parcial",
+  "justificativa": "Código legível, sem exfiltração vista. Usar por projeto de desenvolvimento, versão fixada, telemetria desligada.",
+  "comparacao": "JÁ ESTÁ ATIVO neste ambiente como plugin (superpowers:*), com hook injetado nesta própria sessão, sem homologação registrada. Decisão pendente do usuário.",
+  "url": "https://github.com/obra/superpowers",
+  "zip": "09-Quarentena/_originais/obra__superpowers@22f0b463e7a5.zip",
+  "sha256": "2d918d047b0a1cb8dadddedd5ed863097fbc603763db07936ee9fd75df8dcb9b",
+  "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "data_commit": "2026-11-03T14:17:07-08:00",
+  "tag": "v7.0.2",
+  "arquivos": 236,
+  "procedencia": {
+   "fork": false,
+   "criado": "2025-10-09",
+   "estrelas": 332886,
+   "licenca_api": "MIT",
+   "arquivado": false
+  },
+  "status": "quarentena",
+  "nomes_skills": [
+   "brainstorming",
+   "diagnosing-superpowers",
+   "dispatching-parallel-agents",
+   "executing-plans",
+   "finishing-a-development-branch",
+   "receiving-code-review",
+   "requesting-code-review",
+   "subagent-driven-development",
+   "systematic-debugging",
+   "test-driven-development",
+   "using-git-worktrees",
+   "using-superpowers",
+   "verification-before-completion",
+   "writing-plans",
+   "writing-skills"
+  ]
+ }
+]

@@ -1,0 +1,45 @@
+[
+ {
+  "id": "agent-browser",
+  "nome": "Agent Browser (Vercel Labs)",
+  "categoria": "6-qualidade",
+  "definicao": "CLI nativa de automação de navegador para agentes",
+  "finalidade": "Candidato a regressão visual e funcional repetível fora do aplicativo",
+  "origem_descoberta": "Referência Superpowers trazida pelo usuário em 05/12/2026",
+  "projeto_origem": "Claude Skills Hub",
+  "referencias": [
+   "https://github.com/vercel-labs/agent-browser",
+   "08-Homologacao/superpowers/AVALIACAO.md"
+  ],
+  "versao": "não instalado; oficial 0.45.0",
+  "dependencias": [
+   "npm",
+   "Chrome for Testing (instalação própria)"
+  ],
+  "estado": "documentada",
+  "evidencias": [
+   "08-Homologacao/superpowers/AVALIACAO.md"
+  ],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "binário Windows x64 segundo o projeto; não testado",
+  "riscos": [
+   "Skill oficial manda preferi-lo a qualquer navegador embutido",
+   "Controles de segurança desligados por padrão",
+   "Sessão sem nome compartilhada entre agentes"
+  ],
+  "restricoes": [
+   "Instalar só com autorização, em pasta isolada",
+   "Não instalar a skill de descoberta"
+  ],
+  "custos": "Apache-2.0; provedores de nuvem opcionais são serviços à parte",
+  "proximas_acoes": [
+   "Comparativo E12 contra navegador interno, script headless e Playwright"
+  ],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "nenhum",
+  "procedencia": "repositório oficial lido em 05/12/2026",
+  "avaliacao_seguranca": "leitura-por-amostragem"
+ }
+]

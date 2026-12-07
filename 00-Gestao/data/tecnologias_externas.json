@@ -1,0 +1,28 @@
+[
+ {
+  "id": "voicestudio",
+  "nome": "VoiceStudio (estúdio de voz local)",
+  "categoria": "5-producao",
+  "definicao": "Aplicativo local de clonagem de voz, narração, dublagem e transcrição, com API e MCP",
+  "finalidade": "Candidato a alternativa local a serviços pagos de voz",
+  "origem_descoberta": "Indicação do usuário a partir de comentário em rede social",
+  "projeto_origem": "Claude Skills Hub",
+  "referencias": ["https://github.com/debpalash/VoiceStudio"],
+  "versao": "não instalada; releases listadas 0.5.9-beta",
+  "dependencias": ["modelo de voz baixado à parte"],
+  "estado": "em-investigacao",
+  "evidencias": ["08-Homologacao/voicestudio/AVALIACAO.md"],
+  "aplicacoes": [],
+  "projetos_beneficiados": [],
+  "compatibilidade": "Windows 10/11 segundo o projeto; não testado",
+  "riscos": ["Modelo padrão OmniVoice é não comercial (CC-BY-NC)", "Instalador Windows sem assinatura", "MCP sem autenticação no transporte", "Versões beta com falhas relatadas"],
+  "restricoes": ["Não instalar sem autorização", "Clonar apenas voz própria ou autorizada", "Não usar em entrega comercial antes de confirmar a licença do modelo"],
+  "custos": "aplicativo AGPL sem custo; versão Pro paga com preço não verificado",
+  "proximas_acoes": ["Avaliar às cegas os áudios gerados e testar clonagem com voz autorizada"],
+  "places_os": "Não avaliado; nenhuma alteração no Places OS",
+  "portabilidade": "a avaliar",
+  "escopo": "candidato",
+  "procedencia": "repositório público; autenticidade e releases não auditadas",
+  "avaliacao_seguranca": "leitura-por-amostragem"
+ }
+]

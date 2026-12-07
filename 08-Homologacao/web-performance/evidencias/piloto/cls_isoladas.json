@@ -1,0 +1,117 @@
+{
+ "condicoes": "Chrome headless 390x844 @2x, 1,6 Mbps, 150 ms, CPU 4x, sem cache, servidor sem compressao",
+ "execucoes": 5,
+ "resultado": {
+  "base": {
+   "/us/blog/": {
+    "cls_mediana": 0.16,
+    "cls_pior": 0.16,
+    "lcp_mediana_s": 2.14,
+    "lcp_min": 2.14,
+    "lcp_max": 2.36
+   },
+   "/it/blog/": {
+    "cls_mediana": 0.169,
+    "cls_pior": 0.169,
+    "lcp_mediana_s": 2.16,
+    "lcp_min": 2.13,
+    "lcp_max": 2.18
+   },
+   "/br/blog/": {
+    "cls_mediana": 0,
+    "cls_pior": 0.003,
+    "lcp_mediana_s": 1.76,
+    "lcp_min": 1.74,
+    "lcp_max": 1.77
+   },
+   "/es/blog/": {
+    "cls_mediana": 0,
+    "cls_pior": 0.002,
+    "lcp_mediana_s": 2.16,
+    "lcp_min": 2.14,
+    "lcp_max": 2.19
+   },
+   "/pt/blog/": {
+    "cls_mediana": 0,
+    "cls_pior": 0,
+    "lcp_mediana_s": 2.17,
+    "lcp_min": 2.16,
+    "lcp_max": 2.2
+   }
+  },
+  "c1": {
+   "/us/blog/": {
+    "cls_mediana": 0,
+    "cls_pior": 0,
+    "lcp_mediana_s": 2.19,
+    "lcp_min": 2.17,
+    "lcp_max": 2.2
+   },
+   "/it/blog/": {
+    "cls_mediana": 0,
+    "cls_pior": 0,
+    "lcp_mediana_s": 2.21,
+    "lcp_min": 2.2,
+    "lcp_max": 2.22
+   },
+   "/br/blog/": {
+    "cls_mediana": 0,
+    "cls_pior": 0.003,
+    "lcp_mediana_s": 1.79,
+    "lcp_min": 1.76,
+    "lcp_max": 1.82
+   },
+   "/es/blog/": {
+    "cls_mediana": 0,
+    "cls_pior": 0,
+    "lcp_mediana_s": 2.2,
+    "lcp_min": 2.19,
+    "lcp_max": 2.22
+   },
+   "/pt/blog/": {
+    "cls_mediana": 0,
+    "cls_pior": 0,
+    "lcp_mediana_s": 2.2,
+    "lcp_min": 2.18,
+    "lcp_max": 2.2
+   }
+  },
+  "c8": {
+   "/us/blog/": {
+    "cls_mediana": 0.164,
+    "cls_pior": 0.164,
+    "lcp_mediana_s": 1.52,
+    "lcp_min": 1.5,
+    "lcp_max": 1.54
+   },
+   "/it/blog/": {
+    "cls_mediana": 0.172,
+    "cls_pior": 0.172,
+    "lcp_mediana_s": 1.52,
+    "lcp_min": 1.51,
+    "lcp_max": 1.55
+   },
+   "/br/blog/": {
+    "cls_mediana": 0.003,
+    "cls_pior": 0.003,
+    "lcp_mediana_s": 1.13,
+    "lcp_min": 1.12,
+    "lcp_max": 1.13
+   },
+   "/es/blog/": {
+    "cls_mediana": 0.002,
+    "cls_pior": 0.002,
+    "lcp_mediana_s": 1.55,
+    "lcp_min": 1.52,
+    "lcp_max": 1.59
+   },
+   "/pt/blog/": {
+    "cls_mediana": 0.002,
+    "cls_pior": 0.002,
+    "lcp_mediana_s": 1.54,
+    "lcp_min": 1.51,
+    "lcp_max": 1.56
+   }
+  }
+ }
+}

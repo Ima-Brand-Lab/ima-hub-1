@@ -1,0 +1,1120 @@
+{
+ "gerado_em": "2026-12-05T14:15:42",
+ "gerado_por": "00-Gestao/tools/registries.py (não editar à mão)",
+ "cases": [
+  {
+   "id": "ima",
+   "nome": "Ímã Brand Lab: nova operação internacional",
+   "prioridade": 1,
+   "situacao_da_investigacao": "Concluída em 05/12/2026 com as fontes locais (somente leitura). Lacunas listadas.",
+   "objetivo": "Estruturar e apresentar ao Heitor uma nova operação internacional da Ímã (branding, web design e SaaS Lab), com proposta comercial revisada, pilotos criativos reais, site e filme.",
+   "entregaveis": [
+    "Kit de identidade da Ímã Brand Lab (19/11): H:\\Meu Drive\\@NEWW\\CI\\Places [Home office]\\@PLURI\\Marca Ima\\ENTREGA_CLIENTE",
+    "Pesquisa de branding e aquisição B2B (20/11): projeto PLURI, 02_Pesquisa (caminho citado no pedido)",
+    "Protótipo de catálogo Ímã x Mapila (26/11): H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_MAPILA_TAREFA",
+    "Apresentação Ímã x Verbo R01, R02, R03 (01 e 02/12): H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_VERBO_CLAUDE_R01\\04_ENTREGA",
+    "Proposta Heitor R01 (26 p.), R02 (27 p.), R03 (25 p.), R03.1 (25 p.) em PDF e PPTX: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\ENTREGA",
+    "Brand Lab: Sayfold (2 rotas), Crossread e Knurl: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK",
+    "Site internacional: 3 direções, consolidação, V04 com 5 mercados, painel e homologação: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK",
+    "SaaS Lab: 3 protótipos conceituais: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\MICRO_SAAS_LAB",
+    "Inteligência de mercado (5 países): H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\GLOBAL_MARKET_INTELLIGENCE",
+    "Filme The Next Chapter (V1 aprovada, V2 em revisão) e sala HTML: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_NEXT_CHAPTER",
+    "Cinematic Property Films, piloto 001 (linha depois abandonada): H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\CINEMATIC_PROPERTY_FILMS_P001"
+   ],
+   "configuracao_disponivel": [
+    "Claude Code 2.1.325 a 2.1.335 no Windows, sessões paralelas separadas por frente, cada uma com sua pasta de escrita",
+    "Skills pessoais em C:\\Users\\USUARIO\\.claude\\skills (a maioria com pasta datada de 17/11, antes de todo trabalho da Ímã examinado)",
+    "Índice de roteamento C:\\Users\\USUARIO\\.claude\\clickeria\\INDICE-SKILLS.md",
+    "Plugin superpowers (hook de início de sessão e skills de processo)",
+    "Illustrator, Photoshop e InDesign 2026 locais; Python 3.13; Node 26.13.1; FFmpeg 9.0.2; Google Chrome"
+   ],
+   "competencias": [
+    {
+     "nome": "design-taste-frontend (Taste Skill 2.5.1)",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "Invocada pela ferramenta Skill nas sessões de branding (9ebbef97) e web (47c0912b). Registros SKILLS_USO.md: usada como critério; scripts, sorteios e gate da skill não rodados."
+    },
+    {
+     "nome": "motion-design",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "Invocada em 9ebbef97 logo após a crítica ao motion v1; SKILLS_USO.md da frente de branding."
+    },
+    {
+     "nome": "web-design-guidelines (Web Interface Guidelines)",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "Invocada em 47c0912b e regras buscadas por subagente; conferência por amostragem."
+    },
+    {
+     "nome": "Impeccable",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "Leitura de SKILL.md e referências (47c0912b, af6091e6) e aplicação manual do craft-floor no site e painel. Não há invocação pela ferramenta Skill; comandos e launcher não executados. Sem evidência de uso nas marcas conceituais."
+    },
+    {
+     "nome": "superpowers: brainstorming, using-superpowers, systematic-debugging",
+     "tipo": "skill de processo",
+     "confianca": "comprovada",
+     "evidencia": "Invocações em fefde4d5, 9ebbef97, 47c0912b e 2b6e04b8. Em branding e web a rodada de perguntas foi dispensada."
+    },
+    {
+     "nome": "pptx",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "Invocada em fefde4d5 (proposta R01)."
+    },
+    {
+     "nome": "frontend-design",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "Invocada na sessão Mapila (26/11)."
+    },
+    {
+     "nome": "places-entregaveis-projeto",
+     "tipo": "skill (plugin)",
+     "confianca": "comprovada",
+     "evidencia": "Invocada na sessão do kit de identidade (19/11)."
+    },
+    {
+     "nome": "anthropic-skills built-in-browser e chrome-browser",
+     "tipo": "skill de integração",
+     "confianca": "comprovada",
+     "evidencia": "Invocadas em Mapila, proposta, filme e Property Films."
+    },
+    {
+     "nome": "hyperframes",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "Invocada na sessão do filme (61bbbca4) e CLI consultado (versão e diagnóstico). O filme foi renderizado por código próprio: nenhuma referência a HyperFrames no projeto IMA_NEXT_CHAPTER."
+    },
+    {
+     "nome": "RAG estruturado (índice, embeddings)",
+     "tipo": "conhecimento",
+     "confianca": "nao-identificada",
+     "evidencia": "Não implementado. Houve apenas leitura local de arquivos de referência. R03.1 p.18 classifica como hipótese."
+    },
+    {
+     "nome": "Skill Creator",
+     "tipo": "skill",
+     "confianca": "nao-identificada",
+     "evidencia": "Nenhuma invocação nas sessões da Ímã; nenhuma skill nova criada."
+    },
+    {
+     "nome": "Evals formais",
+     "tipo": "qualidade",
+     "confianca": "nao-identificada",
+     "evidencia": "Não houve suíte padronizada. Existem testes próprios, matrizes PASS/FAIL e homologação do site."
+    }
+   ],
+   "ferramentas": [
+    {
+     "nome": "Adobe Illustrator 2026 (COM/JSX)",
+     "versao": "30.8.1",
+     "confianca": "comprovada",
+     "evidencia": "SKILLS_USO.md do branding; comandos na sessão; arquivos .ai"
+    },
+    {
+     "nome": "Adobe InDesign 2026 (COM/JSX)",
+     "versao": "21.5.1.73",
+     "confianca": "comprovada",
+     "evidencia": "Idem; arquivos .indd"
+    },
+    {
+     "nome": "Adobe Photoshop 2026 (COM/JSX)",
+     "versao": "27.10.0",
+     "confianca": "comprovada",
+     "evidencia": "Na Ímã, só a Sayfold (2 PSD)"
+    },
+    {
+     "nome": "Python (PyMuPDF, python-pptx, fontTools, Pillow, numpy, OpenCV)",
+     "versao": "3.13",
+     "confianca": "comprovada",
+     "evidencia": "Executado em todas as sessões de produção"
+    },
+    {
+     "nome": "Node.js + Google Chrome headless (DevTools Protocol)",
+     "versao": "Node 26.13.1",
+     "confianca": "comprovada",
+     "evidencia": "render.mjs, cdp.mjs; SKILLS_USO.md"
+    },
+    {
+     "nome": "FFmpeg / FFprobe",
+     "versao": "9.0.2",
+     "confianca": "comprovada",
+     "evidencia": "Vídeos de motion, gravações do site, filme"
+    },
+    {
+     "nome": "MCP navegador do app e Claude in Chrome",
+     "versao": "não registrada",
+     "confianca": "comprovada",
+     "evidencia": "Chamadas nas sessões; apoio a conferência, Flow e pesquisa"
+    },
+    {
+     "nome": "MCP conector Google Drive (busca)",
+     "versao": "não registrada",
+     "confianca": "comprovada",
+     "evidencia": "Poucas chamadas de busca (proposta e branding)"
+    },
+    {
+     "nome": "MCP de sessões, terminal e visualização do app",
+     "versao": "não registrada",
+     "confianca": "comprovada",
+     "evidencia": "list_sessions, list_events, start_session, read_terminal"
+    },
+    {
+     "nome": "Google Flow (Nano Banana 2.1 e Pro)",
+     "versao": "informada no registro",
+     "confianca": "comprovada",
+     "evidencia": "Mapila: PROMPTS_E_DECISAO_IMAGENS.md e chamadas de navegador"
+    },
+    {
+     "nome": "ViewMax",
+     "versao": "não registrada",
+     "confianca": "comprovada",
+     "evidencia": "Consultado e tela operada no navegador; documentação registra zero créditos gastos. Nenhum vídeo gerado por IA comprovado."
+    },
+    {
+     "nome": "Whisper (transcrição de locução)",
+     "versao": "não registrada",
+     "confianca": "fortemente-indicada",
+     "evidencia": "Comandos na sessão do filme e producao/tools/transcrever.py"
+    },
+    {
+     "nome": "ElevenLabs (locução)",
+     "versao": "não registrada",
+     "confianca": "hipotetica",
+     "evidencia": "Há documento 06_LOCUCAO_ELEVENLABS.md; a locução foi fornecida pelo usuário; geração fora deste ambiente"
+    },
+    {
+     "nome": "ChatGPT",
+     "versao": "não registrada",
+     "confianca": "hipotetica",
+     "evidencia": "Informado pelo Renzo como parte do método e como origem de pacotes; sem registro de sessão examinado"
+    },
+    {
+     "nome": "HyperFrames",
+     "versao": "não registrada",
+     "confianca": "comprovada",
+     "evidencia": "Apenas consultado"
+    },
+    {
+     "nome": "Remotion e After Effects",
+     "versao": "-",
+     "confianca": "nao-identificada",
+     "evidencia": "Sem uso na operação Ímã. Remotion foi usado em outro projeto do Heitor (vídeo de habitação em Portugal), fora deste escopo."
+    },
+    {
+     "nome": "Playwright, APIs pagas de LLM ou mídia",
+     "versao": "-",
+     "confianca": "nao-identificada",
+     "evidencia": "Playwright não instalado (registrado nas frentes); nenhuma API de produto integrada"
+    }
+   ],
+   "agentes": {
+    "descricao": "34 acionamentos de subagentes nas 12 sessões da Ímã contadas: web-fetch (pesquisa em páginas), general-purpose (inventário de frentes, pesquisa de nichos e mercados, tradução) e 1 Explore. A sessão que produziu as marcas aprovadas (branding) e a do Mapila não usaram subagentes; no Mapila o usuário pediu para evitar multiagentes. O paralelismo principal foi de sessões independentes com pastas separadas.",
+    "confianca": "comprovada",
+    "evidencia": "Agregado das transcrições em C:\\Users\\USUARIO\\.claude\\projects"
+   },
+   "modelos": [
+    "claude-opus-5-5: kit de identidade (19/11), pesquisa de branding (20/11), Mapila (26/11)",
+    "claude-sonnet-5-5: proposta R01 a R03.1, branding, web, SaaS, Property Films, filme e mercados (03 a 05/12)",
+    "claude-haiku-5-5: subagentes web-fetch e a sessão de alinhamento de preços do site",
+    "Modelo da apresentação Verbo: não identificado (sem transcrição nesta máquina)"
+   ],
+   "metodologia": "Pacote de briefing em arquivos (MD e prompt) -> sessão dedicada por frente -> produção em código (HTML, SVG, Python) -> render e inspeção visual -> portões de aprovação humana (Gate A/B) -> registros STATUS, DECISIONS, SKILLS_USO, QA -> memória do projeto -> consolidação por uma sessão que inventaria as outras.",
+   "sequencia": [
+    "19/11 Kit de identidade da Ímã",
+    "20/11 Pesquisa independente de branding",
+    "26/11 Protótipo Ímã x Mapila",
+    "01-02/12 Apresentação Verbo R01 a R03",
+    "03/12 (noite) Proposta Heitor R01 e R02",
+    "03/12 22h a 04/12 01h Pilotos paralelos: branding, web, SaaS, Property Films, filme",
+    "04/12 01h Proposta R03 e R03.1 com base nos resultados; filme V2; alinhamento de preços no site",
+    "04/12 tarde Pesquisa de 5 mercados e site V04; Toca do Leão (case separado)",
+    "04/12 noite a 05/12 Refinamento de painel, SEO e homologação V04"
+   ],
+   "interacoes_humanas": [
+    "Kit: seguir o nível do manual de referência com direção própria; ideia do til como N (newton); corrigir sobreposição de posts e troca de fonte no PowerPoint",
+    "Mapila: aprovou o rumo e pediu mais imagens, visual mais premium, transições fluidas, versão em inglês, hero refeito até os rótulos saírem certos",
+    "Proposta: R01 aprovada em estrutura; R02 com ajustes pontuais; R03 atualização estratégica; R03 aprovada com pedido de tirar o tom burocrático do fecho",
+    "Branding: aprovou duas rotas da Sayfold; criticou motion das peças; aprovou v2; rejeitou Paraph; aprovou Crossread e Knurl",
+    "Web: três direções bem recebidas; proibiu fotos pessoais; pediu atenção ao celular; pediu V04, homologação e autorizou correções",
+    "Property Films: animatics 2D rejeitados; autorizado apenas saldo grátis; linha depois abandonada",
+    "Filme: primeiro corte bem recebido; trilha sintetizada e voz do Windows reprovadas; V1 aprovada; V2 para revisão"
+   ],
+   "revisoes": [
+    {
+     "id": "R01",
+     "data": "03/12/2026",
+     "paginas": 26,
+     "mudanca": "Apresentação completa da operação (Fase 00)",
+     "retorno": "Aprovada em estrutura, identidade, diagramação e narrativa",
+     "arquivo": "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\ENTREGA"
+    },
+    {
+     "id": "R02",
+     "data": "03/12/2026",
+     "paginas": 27,
+     "mudanca": "Conceitos dos anúncios, aviso de wireframe, economia da linha de property films, fluxo de produção",
+     "retorno": "Virou base dos pilotos",
+     "arquivo": "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\ENTREGA\\RESUMO_ALTERACOES_R02.md"
+    },
+    {
+     "id": "R03",
+     "data": "04/12/2026",
+     "paginas": 25,
+     "mudanca": "Reescrita estratégica com resultados reais das frentes; property films removido; escopo em três linhas",
+     "retorno": "Aprovada em estrutura, conteúdo, resultados e hipóteses de preço",
+     "arquivo": "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\_PRODUCAO\\historico_r03_v1"
+    },
+    {
+     "id": "R03.1",
+     "data": "04/12/2026",
+     "paginas": 25,
+     "mudanca": "Encerramento reescrito em tom comercial e de ação",
+     "retorno": "Referência estratégica atual (memória do projeto)",
+     "arquivo": "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\ENTREGA"
+    },
+    {
+     "id": "Verbo R01-R03",
+     "data": "01-02/12/2026",
+     "paginas": "12, 14, 15",
+     "mudanca": "Série separada (parceria Verbo); R03 ajusta retratos, portfólio, motion e fecho",
+     "retorno": "Não identificado",
+     "arquivo": "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_VERBO_CLAUDE_R01\\05_QA"
+    }
+   ],
+   "fatores_sucesso": [
+    {
+     "fator": "Crítica humana específica, seguida de refação (motion, hero do Mapila, fecho da proposta)",
+     "confianca": "fortemente-indicada",
+     "evidencia": "Sequência pedido -> correção -> aprovação nas transcrições"
+    },
+    {
+     "fator": "Ativos oficiais da Ímã e motor de layout próprio reaproveitado (ima.py -> PDF e PPTX)",
+     "confianca": "fortemente-indicada",
+     "evidencia": "Registro de producao.md, memória ima-identidade-e-fontes.md, scripts"
+    },
+    {
+     "fator": "Briefings em arquivo com limites claros e portões de aprovação",
+     "confianca": "fortemente-indicada",
+     "evidencia": "00_START_CLAUDE.md, COMUM/GATES_E_HANDOFF.md"
+    },
+    {
+     "fator": "Sessões separadas por frente, sem escrita cruzada",
+     "confianca": "fortemente-indicada",
+     "evidencia": "README do pacote de pilotos e QA"
+    },
+    {
+     "fator": "Render e inspeção do resultado antes de entregar",
+     "confianca": "fortemente-indicada",
+     "evidencia": "Retrabalhos de corte e sobreposição registrados em QA"
+    },
+    {
+     "fator": "Ganho trazido por skills específicas (Taste, motion-design, guidelines, Impeccable)",
+     "confianca": "hipotetica",
+     "evidencia": "Foram usadas, mas não há comparação controlada; a própria R03.1 diz que não mede o ganho"
+    }
+   ],
+   "problemas": [
+    "Fontes da marca sem registro no Windows: PowerPoint trocava por Calibri",
+    "Primeiro motion das peças virou troca de imagens",
+    "Imagens geradas erravam textos pequenos de rótulo",
+    "Animatics de imóveis sem qualidade comercial; integração ViewMax não concluída",
+    "Branding_Lab_Piloto_001_V2 não localizado na R01 (chegou depois, na frente de branding)",
+    "Preços antigos no site depois da R03.1 (corrigidos em sessão própria)",
+    "Site: cortes de acentos e de preço (corrigidos); pendências P0 de fontes no build, formulário simulado, contato e textos legais"
+   ],
+   "correcoes": [
+    "Fontes carregadas só na sessão para teste do PowerPoint; PDF com fontes embutidas",
+    "Motion v2 construído a partir das formas, com objeto condutor",
+    "Híbrido cena gerada + packshot original; hero regenerado",
+    "Property Films retirado da proposta e do site",
+    "Sessão ec3d92ae alinhou o site à R03.1; teste tests/cortes.mjs"
+   ],
+   "resultados": "Proposta até R03.1; três marcas conceituais aprovadas; site V04 local homologado em laboratório (matriz de 90 itens: 49 implementados e testados); três protótipos SaaS; filme V2 para revisão. Nada publicado; sem clientes ou receita registrados no momento da R03.1. Resultado comercial com o Heitor: não identificado.",
+   "aprendizados": [
+    "Skill instalada ou citada no briefing não é skill usada: conferir invocação ou leitura",
+    "Arquivo pronto não é arquivo aprovado: controlar materiais aprovados entre sessões paralelas",
+    "Motion precisa nascer da construção das formas",
+    "Rótulo e texto pequeno em imagem gerada exigem conferência e composição híbrida",
+    "Registrar aplicabilidade por frente (SKILLS_USO.md) permitiu auditar depois"
+   ],
+   "reutilizaveis": [
+    "Motor descrição única -> PDF + PPTX: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\_PRODUCAO\\build",
+    "Render por Chrome DevTools sem dependências: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\source\\render.mjs",
+    "Automação Adobe via COM com trava de documentos abertos: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\source",
+    "Gates e handoff: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\COMUM\\GATES_E_HANDOFF.md",
+    "Modelo de registro SKILLS_USO.md: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\SKILLS_USO.md",
+    "Testes do site: H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\site\\tests",
+    "Receita Flow (upload e retorno): memória do projeto Mapila"
+   ],
+   "limitacoes_reproducao": [
+    "Depende de Adobe 2026 licenciado, fontes da marca e caminhos Windows locais",
+    "Depende de login manual no Flow e de faixa e locução fornecidas",
+    "Qualidade dependeu de aprovação e crítica humana; horas humanas não medidas",
+    "Pesquisa de preços e mercado é uma fotografia da data",
+    "Sem medição comparativa de com e sem skills"
+   ],
+   "evidencias": [
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW-CI-Places--Home-office---PLURI-Marca-Ima\\d38a60d4-df36-4b65-927e-d992e8608373.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW-CI-Places--Home-office---PLURI--m----Prospec--o-de-branding\\45a348d3-e3bd-4ad1-9cfb-b62452886ec4.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-MAPILA-TAREFA\\2d2e9dd9-0a06-412e-9ba2-b8958ac65379.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\fefde4d5-ec1b-4c10-b98b-18ae42501b8b.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\9ebbef97-bc00-4333-9ffe-7bd4bab4e440.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\47c0912b-265c-477a-85f2-eac311f418fd.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\af6091e6-2a73-4e70-92cb-5285c2fbfde1.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\2b6e04b8-efd9-4f05-8314-5521e6151f9c.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\61bbbca4-5a33-4d19-93c1-f433f71f44a6.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\ec3d92ae-9cfc-4752-9ece-ad85e87d54cd.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\77a69d1b-c8a6-49d8-ad52-e33738a3b663.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\233b6aae-44cb-4558-a878-c0a78a6cb501.jsonl",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\memory",
+    "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\_PRODUCAO\\dados_r03\\sessoes_r03.json",
+    "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\BRANDING\\WORK\\SKILLS_USO.md",
+    "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\SKILLS_USO.md",
+    "H:\\Meu Drive\\@NEWW\\@ÍMÃ JOBS\\IMA_Proposta_Heitor_R01\\IMA_Pilotos_Criativos_V01\\WEB\\WORK\\HOMOLOGACAO_V04\\MATRIZ_HOMOLOGACAO.md"
+   ],
+   "lacunas": [
+    "Sem transcrição local da apresentação Verbo (relatórios citam unidade G:, indício de outro computador ou montagem)",
+    "Conversas no ChatGPT e no claude.ai não examinadas",
+    "Retorno do Heitor sobre qualquer revisão não encontrado",
+    "R03 original: preservada em pasta de histórico, mas não foi comparada página a página com a R03.1",
+    "Transcrições longas lidas por agregados e mensagens do usuário, não integralmente",
+    "Arquivos visuais não foram reabertos nem avaliados por mim",
+    "Atividade em sessões abertas pode ter continuado depois da leitura"
+   ],
+   "confidencial": true
+  },
+  {
+   "id": "toque-leao",
+   "nome": "Toca do Leão: Branding Lab 'A Fresta' (pedido como 'Toque Leão')",
+   "prioridade": 3,
+   "situacao_da_investigacao": "Concluída com fontes locais. Identidade entre 'Toque Leão' e 'Toca do Leão': fortemente indicada, não comprovada; confirmar com o usuário.",
+   "identificacao_nome": {
+    "conclusao": "Provavelmente o mesmo projeto",
+    "confianca": "fortemente-indicada",
+    "evidencia": [
+     "Nenhuma pasta, memória ou sessão local usa a grafia 'Toque Leão' como projeto (busca em H:\\Meu Drive até 6 níveis, projetos Claude e sessões Codex)",
+     "Há um único projeto de nome próximo: Toca do Leão, ligado à Ímã pela sessão e pela metodologia"
+    ],
+    "ressalva": "Planejamento editorial de conteúdo e estratégia comercial não fazem parte da Toca (o briefing exclui ofertas e conversão). Se o 'Toque Leão' teve esses itens, é outro trabalho ou está em fonte não examinada."
+   },
+   "objetivo": "Expandir e sistematizar a identidade de uma marca real de Goiânia (headshop e tabacaria), sem redesenho, no campo institucional e cultural.",
+   "entregaveis": [
+    "Brandbook 50 p. (InDesign, PDF com texto vivo e em curvas)",
+    "Case 21 p.",
+    "15 aplicações em mockup sobre fotos reais",
+    "6 estudos de motion e 1 brand film de 40 s",
+    "14 versões da marca e 15 grafismos (SVG, PDF, PNG)",
+    "3 arquivos AI e 3 PSD",
+    "Documentação, código-fonte e ZIP de 197 arquivos: H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO"
+   ],
+   "configuracao_disponivel": [
+    "Sessão d5c11a15: continuação (fork) da sessão de branding da Ímã, herdando contexto, skills carregadas e scripts",
+    "Adobe 2026, Python, Node, Chrome, FFmpeg já presentes; nenhuma instalação global"
+   ],
+   "competencias": [
+    {
+     "nome": "motion-design",
+     "tipo": "skill (herdada do contexto)",
+     "confianca": "comprovada",
+     "evidencia": "Carregada antes da bifurcação; o relatório final declara uso do método na Toca"
+    },
+    {
+     "nome": "design-taste-frontend",
+     "tipo": "skill (herdada do contexto)",
+     "confianca": "hipotetica",
+     "evidencia": "Invocada antes da bifurcação; sem evidência de aplicação na fase Toca"
+    },
+    {
+     "nome": "Impeccable",
+     "tipo": "skill",
+     "confianca": "nao-identificada",
+     "evidencia": "Pedida no briefing; nenhuma invocação ou leitura na fase Toca"
+    },
+    {
+     "nome": "Pesquisa visual por subagente",
+     "tipo": "agente",
+     "confianca": "comprovada",
+     "evidencia": "1 acionamento: Pesquisa cultural e de referências"
+    },
+    {
+     "nome": "Planejamento editorial de conteúdo / estratégia comercial",
+     "tipo": "estratégia",
+     "confianca": "nao-identificada",
+     "evidencia": "Fora do escopo por decisão do briefing"
+    }
+   ],
+   "ferramentas": [
+    {
+     "nome": "Adobe Illustrator, Photoshop, InDesign 2026",
+     "versao": "ver case ima",
+     "confianca": "comprovada",
+     "evidencia": "09_DOCUMENTACAO, source/adobe_ai.py, adobe_ps.py, book_indd.py e arquivos nativos"
+    },
+    {
+     "nome": "Python (fontTools, PyMuPDF, numpy, OpenCV, Pillow)",
+     "versao": "3.13",
+     "confianca": "comprovada",
+     "evidencia": "source e 04_documentacao_tecnica.md"
+    },
+    {
+     "nome": "Node + Chrome headless (DevTools)",
+     "versao": "não registrada na Toca",
+     "confianca": "comprovada",
+     "evidencia": "source/render.mjs"
+    },
+    {
+     "nome": "FFmpeg",
+     "versao": "não registrada na Toca",
+     "confianca": "comprovada",
+     "evidencia": "7 vídeos MP4; comandos na sessão"
+    },
+    {
+     "nome": "MCP navegador e busca no Drive",
+     "versao": "não registrada",
+     "confianca": "comprovada",
+     "evidencia": "Consulta pública ao Instagram sem login e 1 busca no Drive"
+    },
+    {
+     "nome": "Geração de imagem por IA, After Effects, bancos de mockup",
+     "versao": "-",
+     "confianca": "nao-identificada",
+     "evidencia": "Documentação declara que não houve"
+    }
+   ],
+   "agentes": {
+    "descricao": "Um subagente (Sonnet 5.5) para pesquisa cultural e de referências; produção na sessão principal.",
+    "confianca": "comprovada",
+    "evidencia": "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\d5c11a15-e714-4f71-acfe-8bae27a9b2e0.jsonl"
+   },
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "metodologia": "Ler materiais oficiais -> copiar vetores ponto a ponto -> curar fotos -> conceito único derivado da geometria -> sistema e aplicações -> prévias criticadas pelo usuário -> motion em código -> brandbook, case, nativos -> auditoria -> ZIP.",
+   "sequencia": [
+    "04/12 14h13 pedido com ZIP de materiais",
+    "14h19 link de fotos com exigência de curadoria",
+    "pesquisa por subagente",
+    "14h36 e 14h41 críticas às prévias",
+    "render dos motions e correções",
+    "15h22 entrega com auditoria"
+   ],
+   "interacoes_humanas": [
+    "Curar as fotos, não usar todas",
+    "Não duplicar a fumaça no símbolo",
+    "Não recortar o símbolo em caixa quadrada",
+    "Não usar foto em zoom exagerado como peça principal",
+    "Não usar o espelho em nenhuma peça nem no motion"
+   ],
+   "revisoes": [
+    {
+     "id": "prévias -> entrega",
+     "data": "04/12/2026",
+     "mudanca": "Correções pedidas nas prévias; revisão interna de negativa do logo, acentos, ordem de palavras no motion e sobreposições",
+     "retorno": "Aprovação final não registrada"
+    }
+   ],
+   "temas": {
+    "posicionamento": "Marca real preservada; território de rua, som, impresso, casa e vestir; tom institucional e cultural, calmo e sem incentivo ao consumo; selo de maioridade.",
+    "planejamento_editorial": "Não há calendário de conteúdo. Há linguagem de publicação (zine, página dupla, capas) e temas de pauta ligados à cena local.",
+    "estrategia_comercial": "Não desenvolvida: ofertas, preço, campanhas e conversão excluídos pelo briefing.",
+    "direcao_fotografica": "Luz do lugar, quadro aberto, close só como textura, tratamentos natural e em duas tintas; 74 arquivos vistos e 15 separados; sem produtos de terceiros; autorização pendente.",
+    "ambientacao": "Estudos de sinalização, placa, lambes sobre a parede, credenciais e sinais da casa; simulações, nada instalado.",
+    "comunicacao_visual": "Conceito 'A Fresta': juba, toca e fresta do símbolo geram fita, listras, eco e sinais; Mouzambik e Archivo; paleta ancorada no vermelho oficial.",
+    "conteudo": "Regras de voz (frases curtas, sem oferta nem urgência); nenhum conteúdo publicado."
+   },
+   "reaproveitado_adaptado_novo": {
+    "reaproveitado": [
+     "Pipeline vetor em Python/SVG -> Chrome headless -> FFmpeg",
+     "Automação Adobe com trava de documentos abertos",
+     "Motion como função do tempo e princípio de objeto condutor/construção",
+     "Disciplina de QA e de registro"
+    ],
+    "adaptado": [
+     "render.mjs com porta própria",
+     "JSX do Illustrator lido do script da Sayfold e renomeado",
+     "Método de InDesign com arte vinculada e texto vivo (cópia adaptada)"
+    ],
+    "novo": [
+     "Conceito e grafismos próprios",
+     "Mockups compostos sobre fotos reais (nas marcas conceituais eram vetoriais)",
+     "Trilha original sintetizada (os vídeos conceituais aprovados não tinham áudio)",
+     "Curadoria fotográfica e pesquisa cultural",
+     "Brandbook mais extenso, 50 p."
+    ],
+    "nao_reaproveitado": [
+     "Estética, ativos, portfólio e site da Ímã"
+    ]
+   },
+   "fatores_sucesso": [
+    {
+     "fator": "Contexto e scripts herdados da sessão de branding aceleraram a produção",
+     "confianca": "fortemente-indicada",
+     "evidencia": "Entrega em cerca de 1h10; scripts declaram cópia adaptada"
+    },
+    {
+     "fator": "Fidelidade aos vetores oficiais",
+     "confianca": "comprovada",
+     "evidencia": "Auditoria relatada: diferença de 1 a 2 px"
+    },
+    {
+     "fator": "Críticas humanas cedo evitaram propagar erros ao motion",
+     "confianca": "fortemente-indicada",
+     "evidencia": "Mensagens antes da derivação"
+    },
+    {
+     "fator": "Qualidade equivalente às marcas conceituais",
+     "confianca": "hipotetica",
+     "evidencia": "Apenas autoavaliação; sem aprovação do usuário"
+    }
+   ],
+   "problemas": [
+    "Prévias com fumaça duplicada, recorte quadrado, zoom exagerado e espelho",
+    "Leão invertido em tinta clara em algumas peças",
+    "Colisão de acento e leitura trocada de palavras no motion",
+    "Cópia do ZIP dentro da pasta de pilotos da Ímã (isolamento a conferir)",
+    "Relatório avisa que a visita ao Instagram escreveu na área de transferência"
+   ],
+   "correcoes": [
+    "Peças ajustadas e espelho removido",
+    "Uso da negativa oficial",
+    "Correções de tipografia e re-render do estudo 3 e do filme"
+   ],
+   "resultados": "Entrega completa e autoauditada; aguarda avaliação. Nada publicado ou produzido fisicamente.",
+   "aprendizados": [
+    "Reaproveitar método sem reaproveitar estética",
+    "Escrever vetos do usuário em memória do projeto",
+    "Marca existente exige cópia ponto a ponto e uso das versões oficiais"
+   ],
+   "reutilizaveis": [
+    "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\source",
+    "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\09_DOCUMENTACAO",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\memory\\toca-do-leao-branding-lab.md"
+   ],
+   "limitacoes_reproducao": [
+    "Licença da Mouzambik não comprovada; fontes não vão no pacote",
+    "Fotos e grafite sem autorização confirmada",
+    "CMYK e tamanhos mínimos sem prova física",
+    "Depende de Adobe e caminhos locais; renders não podem rodar em paralelo"
+   ],
+   "evidencias": [
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\d5c11a15-e714-4f71-acfe-8bae27a9b2e0.jsonl",
+    "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\LEIA-ME.md",
+    "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\09_DOCUMENTACAO",
+    "H:\\Meu Drive\\@NEWW\\CI\\@FREELAS\\@TOCA DO LEÃO\\BRANDING_LAB\\06_BRANDBOOK",
+    "C:\\Users\\USUARIO\\.claude\\projects\\H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01\\memory\\toca-do-leao-branding-lab.md"
+   ],
+   "lacunas": [
+    "Confirmação do usuário sobre o nome 'Toque Leão'",
+    "Conversa do ChatGPT que preparou os materiais",
+    "Aprovação do usuário ou do cliente",
+    "O BRANDING_LAB.zip tem data posterior à entrega (05/12 01h44) e não foi comparado",
+    "Case PDF é em imagem: conteúdo textual não conferido; vídeos não assistidos",
+    "claude.ai e outros computadores não examinados"
+   ],
+   "confidencial": true
+  },
+  {
+   "id": "urban-garden",
+   "nome": "Urban Garden - campanha imobiliaria e referencia de direcao de arte",
+   "prioridade": "CASE 02",
+   "situacao_da_investigacao": "concluida por amostragem documental e agregados de transcricao; sem inspecao visual independente",
+   "objetivo": "Campanha de sustentacao de empreendimento pronto, com frentes de familias, compacto, investidores, vendas e relacionamento",
+   "entregaveis": [
+    "209 arquivos vigentes na Entrega 19",
+    "PDF de apresentacao ao cliente (72 paginas)",
+    "nativos Illustrator com scripts",
+    "stories, feed, carrosseis, displays, impressos, midia exterior, deck, sinalizacao, kit de objecoes"
+   ],
+   "configuracao_disponivel": [
+    "CLAUDE.md do laboratorio",
+    "handoff 00-09",
+    "registro de decisoes",
+    "memoria do projeto (2 notas)",
+    "bibliotecas JSX",
+    "pasta de extracao com propostas de skills e agentes (propostas, nao instaladas)"
+   ],
+   "competencias": [
+    {
+     "nome": "direcao de arte imobiliaria",
+     "tipo": "metodo",
+     "confianca": "comprovada",
+     "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/00_HANDOFF_CONTINUIDADE/02_DIRECAO_DE_ARTE.md"
+    },
+    {
+     "nome": "automacao de Illustrator por script",
+     "tipo": "producao",
+     "confianca": "comprovada",
+     "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/02_METODOS_DE_PRODUCAO.md; agregados da sessao"
+    },
+    {
+     "nome": "tratamento fotografico e difusao",
+     "tipo": "producao",
+     "confianca": "comprovada",
+     "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN/03_FERRAMENTAS_SCRIPTS_E_DEPENDENCIAS.md"
+    },
+    {
+     "nome": "revisao semantica de redacao",
+     "tipo": "qualidade",
+     "confianca": "comprovada",
+     "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/17_ENTREGA_17_FINAL_2026-12-02/04_CONTROLE_QA/02_RELATORIO_REVISAO_SEMANTICA.md"
+    },
+    {
+     "nome": "consolidacao, inventario e regressao",
+     "tipo": "persistencia",
+     "confianca": "comprovada",
+     "evidencia": "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/18_ENTREGA_18_FINAL_POS-AUDITORIA_2026-12-03/05_CONTROLE_QA/04_AUDITORIA_REGRESSAO.md"
+    },
+    {
+     "nome": "skill canvas-design (sessao auxiliar inicial)",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "uma invocacao em C:/Users/USUARIO/.claude/projects/I--...-11-E1-Mote-e-vista-Varia--o-Claude; contribuicao nao identificada"
+    }
+   ],
+   "ferramentas": [
+    {
+     "nome": "Adobe Illustrator via COM",
+     "versao": "2026",
+     "confianca": "comprovada",
+     "evidencia": "sessao principal e extracao"
+    },
+    {
+     "nome": "Adobe Photoshop (COM)",
+     "versao": "2026 (27.10)",
+     "confianca": "comprovada",
+     "evidencia": "estados da variacao E1, com falha de disco"
+    },
+    {
+     "nome": "Adobe InDesign",
+     "versao": "2026",
+     "confianca": "comprovada",
+     "evidencia": "sessoes auxiliares e V06"
+    },
+    {
+     "nome": "Python com Pillow, numpy, PyMuPDF, openpyxl",
+     "versao": "3.13",
+     "confianca": "comprovada",
+     "evidencia": "extracao 03"
+    },
+    {
+     "nome": "Node (checagem de sintaxe)",
+     "versao": "nao-identificada",
+     "confianca": "comprovada",
+     "evidencia": "extracao 03"
+    },
+    {
+     "nome": "ChatGPT desktop e GPT Image",
+     "versao": "nao-identificada",
+     "confianca": "comprovada",
+     "evidencia": "pareceres brutos salvos"
+    },
+    {
+     "nome": "Google Flow, Nano Banana",
+     "versao": "2.1",
+     "confianca": "comprovada",
+     "evidencia": "extracao 02 e 03"
+    },
+    {
+     "nome": "controle de computador e navegador embutido do app Claude",
+     "versao": "nao-identificada",
+     "confianca": "comprovada",
+     "evidencia": "agregados da sessao"
+    },
+    {
+     "nome": "Claude Code",
+     "versao": "2.1.328 a 2.1.334",
+     "confianca": "comprovada",
+     "evidencia": "transcricoes"
+    },
+    {
+     "nome": "Codex e FreeBuff (outros agentes)",
+     "versao": "nao-identificada",
+     "confianca": "fortemente-indicada",
+     "evidencia": "documentos da pasta; sessoes nao analisadas"
+    }
+   ],
+   "agentes": {
+    "descricao": "Uma sessao principal longa e 2 subagentes genericos (condicoes comerciais; adaptacoes de formato). Auditoria QA independente registrada na R8. Outras ferramentas de agente atuaram na mesma pasta.",
+    "confianca": "comprovada",
+    "evidencia": "agregados de transcricao; QA_AUDITORIA_R8.md; _AVISO_CLAUDE_conflito_R10.md"
+   },
+   "modelos": [
+    "claude-opus-5-5",
+    "ChatGPT desktop (modelo nao identificado)",
+    "GPT Image",
+    "Nano Banana 2.1 (Flow)"
+   ],
+   "metodologia": "Laboratorio em etapas com aprovacao humana; peca matriz; familias de composicao; producao nativa por script; conferencia visual; segunda direcao de arte por outro modelo; feedback humano peca a peca; preservacao por rodada com sha256",
+   "sequencia": [
+    "mapeamento e curadoria",
+    "aprovacao de geometria, tipografia, fotografia e grafismos",
+    "piloto e matriz",
+    "pilotos e extras",
+    "diversidade por familias",
+    "producao integral em lotes",
+    "consolidacao e PDF",
+    "correcao e revisao semantica",
+    "auditoria de escopo",
+    "plano pos-auditoria",
+    "apresentacao ao cliente"
+   ],
+   "interacoes_humanas": [
+    "autorizacao de autonomia e de validacao com ChatGPT",
+    "irritacao com espera ociosa",
+    "gradiente cobrindo imagem criticado",
+    "correcao de fato sobre area comum do predio",
+    "selo promocional recortado reprovado",
+    "correcao do nome da submarca",
+    "PDF em baixa e imagem de piscina reprovados",
+    "itens nao executados cobrados na ultima rodada"
+   ],
+   "revisoes": [
+    "matriz E1: R01 preferida e combinada em R03",
+    "R6: diversidade e menos recorte",
+    "E16: correcao de regressoes",
+    "E17: revisao semantica",
+    "E18: pos-auditoria",
+    "E19: ajustes pontuais; sem validacao por ChatGPT"
+   ],
+   "fatores_sucesso": [
+    {
+     "fator": "matriz aprovada antes do volume",
+     "confianca": "fortemente-indicada",
+     "evidencia": "registro de decisoes D-08"
+    },
+    {
+     "fator": "feedback humano com preservar/mudar",
+     "confianca": "fortemente-indicada",
+     "evidencia": "03_FEEDBACK_E_HISTORICO_DE_APROVACOES.md"
+    },
+    {
+     "fator": "nativos por script com correcao localizada",
+     "confianca": "fortemente-indicada",
+     "evidencia": "E16 regressoes; E18 auditoria"
+    },
+    {
+     "fator": "inventario sha256 contra regressao",
+     "confianca": "fortemente-indicada",
+     "evidencia": "relatorios E17 a E19"
+    },
+    {
+     "fator": "segunda direcao de arte por outro modelo",
+     "confianca": "hipotetica",
+     "evidencia": "notas salvas; nao detectou erro anatomico grave"
+    },
+    {
+     "fator": "skills instaladas",
+     "confianca": "nao-identificada",
+     "evidencia": "nenhuma invocacao na sessao principal"
+    }
+   ],
+   "problemas": [
+    "validacao por IA deixou passar anatomia errada",
+    "correcao declarada e nao feita (auditoria R8)",
+    "sobrescrita de arquivo de outro agente",
+    "falhas de COM, codificacao e canvas",
+    "renders pendentes com script ja corrigido",
+    "identificacao de IA retirada dos displays por decisao do usuario: risco juridico"
+   ],
+   "correcoes": [
+    "correcao do asset na origem com rastreio de usos",
+    "processo separado por script e UTF-8 com BOM",
+    "patch de texto em nativo aprovado",
+    "troca de interiores gerados por fotos reais",
+    "pasta nova por rodada"
+   ],
+   "resultados": "Entrega 19 montada e inventariada; ultima nota registrada do ChatGPT 9,3 na E18; sem aprovacao do cliente ou do diretor de criacao; nada liberado para veiculacao; sem metrica de mercado",
+   "aprendizados": [
+    "nota nao e aprovacao",
+    "inspecionar anatomia ampliada no asset",
+    "display nao e redimensionamento",
+    "um dono por pasta quando ha varios agentes",
+    "distinguir script corrigido de peca renderizada"
+   ],
+   "reutilizaveis": [
+    "matriz antes de escalar",
+    "familias de composicao como metodo",
+    "impeditivos antes da nota",
+    "correcao na origem",
+    "manifesto com sha256",
+    "difusao parametrizavel",
+    "runner de Illustrator por processo"
+   ],
+   "limitacoes_reproducao": [
+    "identidade e regras sao exclusivas do cliente",
+    "Illustrator, fontes Adobe e caminhos absolutos",
+    "dependencia de interface do ChatGPT e do Flow",
+    "feedback humano especializado",
+    "nao generalizar criterios imobiliarios para branding da Ima"
+   ],
+   "evidencias": [
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/CLAUDE.md",
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/00_DOCUMENTACAO/03_REGISTRO_DECISOES.md",
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/00_HANDOFF_CONTINUIDADE",
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/EXTRACAO_CLAUDE_URBAN_GARDEN",
+    "I:/Drives compartilhados/01.2026/CRIAÇÃO/ÉTICA INCORPORADORA/URBAN GARDEN/URBAN_GARDEN_LAB_CRIATIVO/20_ENTREGA_19_APRESENTACAO_CLIENTE_2026-12-03/00_RELATORIO_ENTREGA19.md",
+    "C:/Users/USUARIO/.claude/projects/I--Drives-compartilhados-01-2026-CRIA--O--TICA-INCORPORADORA-URBAN-GARDEN-URBAN-GARDEN-LAB-CRIATIVO"
+   ],
+   "lacunas": [
+    "conversas da maquina antiga",
+    "conversas completas do ChatGPT e do Flow",
+    "sessoes do Codex e do FreeBuff",
+    "nativos, PDFs e imagens nao abertos",
+    "rodadas R8 a R14 por amostragem",
+    "outras frentes da pasta do cliente nao investigadas",
+    "aprovacao do cliente inexistente nos registros"
+   ],
+   "confidencial": true
+  },
+  {
+   "id": "flex-on",
+   "nome": "Flex ON - Growth Pitch Lab",
+   "prioridade": "CASE 04",
+   "situacao_da_investigacao": "retrato de 05/12/2026 ~02h20 local; projeto ativo (R03 em andamento); somente leitura",
+   "objetivo": "Demonstracao comercial para prospect B2B de saude corporativa: marca expandida, fotografia, motion, web, campanha, pitch e minuta",
+   "entregaveis": [
+    "R01: pitch em video, deck, site demonstrativo, mini brand book, motion, social, minuta sem precos (em revisao, depois reprovada como padrao criativo)",
+    "R02 parcial: site de varias paginas, 20 PNG de digitais, 5 clipes Flow, styleframes (pausada e direcao reprovada)",
+    "R03: curadoria e primeiros estudos"
+   ],
+   "configuracao_disponivel": [
+    "CLAUDE.md por rodada",
+    "9 agentes e 4 skills locais na R01",
+    "CONTROLE/ com status, decisoes, contrato, evidencias e manifesto",
+    "pacotes de brief R02 e R03"
+   ],
+   "competencias": [
+    {
+     "nome": "estrategia, oferta e funil",
+     "tipo": "negocio",
+     "confianca": "comprovada",
+     "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES/06_GROWTH e 07_COMMERCIAL; H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/02_NEGOCIO/01_ESCOPO.md"
+    },
+    {
+     "nome": "pesquisa com evidencia e claims",
+     "tipo": "qualidade",
+     "confianca": "comprovada",
+     "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES/01_RESEARCH/CLAIMS_LIBERADOS.md"
+    },
+    {
+     "nome": "branding com preservacao de marca",
+     "tipo": "metodo",
+     "confianca": "comprovada",
+     "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE/CONTRATO_MARCA.md"
+    },
+    {
+     "nome": "direcao de arte contemporanea e fotografia",
+     "tipo": "metodo",
+     "confianca": "comprovada",
+     "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE/DECISOES.md; H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/WORK_R03/00_curadoria; qualidade ainda nao aceita"
+    },
+    {
+     "nome": "aplicacoes digitais e QA funcional",
+     "tipo": "producao",
+     "confianca": "comprovada",
+     "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES/05_WEB; H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/WORK_R02/02_web/qa/QA_FUNCIONAL.md"
+    },
+    {
+     "nome": "frontend-design",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "invocada na R01 e na R02; efeito causal nao identificado"
+    },
+    {
+     "nome": "motion-design",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "invocada na R01"
+    },
+    {
+     "nome": "hyperframes",
+     "tipo": "skill",
+     "confianca": "comprovada",
+     "evidencia": "invocada na R02; nenhum filme renderizado encontrado no retrato"
+    },
+    {
+     "nome": "skills locais do pacote R01",
+     "tipo": "skill",
+     "confianca": "nao-identificada",
+     "evidencia": "sem invocacao nem leitura nas transcricoes"
+    }
+   ],
+   "ferramentas": [
+    {
+     "nome": "Node",
+     "versao": "26 (declarado no preflight R01)",
+     "confianca": "comprovada",
+     "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE/PREFLIGHT_FERRAMENTAS.md"
+    },
+    {
+     "nome": "Chrome headless",
+     "versao": "158 (declarado)",
+     "confianca": "comprovada",
+     "evidencia": "preflight R01"
+    },
+    {
+     "nome": "FFmpeg",
+     "versao": "9.0.2 (declarado)",
+     "confianca": "comprovada",
+     "evidencia": "preflight R01"
+    },
+    {
+     "nome": "Python (PyMuPDF, Pillow, numpy, fontTools)",
+     "versao": "3.13",
+     "confianca": "comprovada",
+     "evidencia": "preflight R01"
+    },
+    {
+     "nome": "Google Flow, Nano Banana",
+     "versao": "2.1",
+     "confianca": "comprovada",
+     "evidencia": "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/SHARED/foto/LEIA-ME.md"
+    },
+    {
+     "nome": "navegador embutido do app Claude",
+     "versao": "nao-identificada",
+     "confianca": "comprovada",
+     "evidencia": "agregados"
+    },
+    {
+     "nome": "biblioteca de anuncios via conector Meta Ads",
+     "versao": "nao-identificada",
+     "confianca": "comprovada",
+     "evidencia": "2 buscas no agente de pesquisa; diverge do preflight"
+    },
+    {
+     "nome": "Adobe (instalado)",
+     "versao": "2026",
+     "confianca": "nao-identificada",
+     "evidencia": "declarado nao testado na R01"
+    },
+    {
+     "nome": "Claude Code",
+     "versao": "2.1.335 (R01)",
+     "confianca": "comprovada",
+     "evidencia": "transcricao"
+    }
+   ],
+   "agentes": {
+    "descricao": "R01: coordenador e 8 subagentes por frente (research, growth, commercial, web, motion, creative, brand, pitch), com mensagens de seguimento; qa-playbook definido e nao disparado. R02: producao pela sessao principal do ambiente Ima, um agente de verificacao web no trecho.",
+    "confianca": "comprovada",
+    "evidencia": "transcricoes e metadados de subagentes"
+   },
+   "modelos": [
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5 (leitura web na R02)",
+    "Nano Banana 2.1 (Flow)",
+    "modelo de video do Flow nao identificado"
+   ],
+   "metodologia": "Preflight, frentes paralelas com dono unico por arquivo, contrato de marca e claims como gate, versoes preservadas; R02/R03: auditoria negativa, styleframes e piloto antes de escalar, validacao humana unica na R03",
+   "sequencia": [
+    "preflight",
+    "pesquisa e inventario de marca",
+    "contrato V1",
+    "producao paralela",
+    "fotografia ampliada (V2/V3)",
+    "integracao V2.1",
+    "reprovacao criativa",
+    "R02 nova direcao",
+    "pausa e reprovacao",
+    "R03 curadoria"
+   ],
+   "interacoes_humanas": [
+    "login no Flow e download manual inicial",
+    "pedido de autonomia para salvar downloads",
+    "pedido de muito mais exploracao fotografica",
+    "adendo ampliando o universo fotografico",
+    "anulacao da premissa de tres logos",
+    "reprovacao de R01 e R02 como direcao"
+   ],
+   "revisoes": [
+    "R01 V1 a V2.1/V3 do banco",
+    "R02 nova direcao derivada da logo",
+    "R03 retomada criativa"
+   ],
+   "fatores_sucesso": [
+    {
+     "fator": "paralelismo por frentes para volume e prazo",
+     "confianca": "comprovada",
+     "evidencia": "STATUS e manifesto R01; nao implicou aceite criativo"
+    },
+    {
+     "fator": "claims com ID e separacao interno/externo",
+     "confianca": "fortemente-indicada",
+     "evidencia": "CLAIMS_LIBERADOS e verificacao da pasta do prospect"
+    },
+    {
+     "fator": "auditoria negativa da rodada anterior",
+     "confianca": "hipotetica",
+     "evidencia": "R02 e R03; efeito ainda desconhecido"
+    },
+    {
+     "fator": "skills invocadas melhoraram o resultado",
+     "confianca": "nao-identificada",
+     "evidencia": "sem comparacao controlada"
+    }
+   ],
+   "problemas": [
+    "direcao criativa reprovada duas vezes",
+    "video com cara de slides na R01",
+    "repeticao mecanica de mascaras na R02",
+    "fotos de baixa resolucao ampliadas",
+    "sem QA independente na R01",
+    "audio sem escuta humana",
+    "preflight diverge do uso do conector Meta Ads",
+    "gate de styleframes da R02 nao evitou reprovacao"
+   ],
+   "correcoes": [
+    "banco fotografico ampliado",
+    "R02 e R03 reiniciam a linguagem preservando estrategia e logo",
+    "R03 exige piloto e validacao humana antes de escalar"
+   ],
+   "resultados": "Sem aceite final; R01 em revisao e reprovada como linguagem; R02 pausada; R03 em andamento; sem resposta do prospect registrada",
+   "aprendizados": [
+    "QA tecnico aprovado nao mede direcao de arte",
+    "validar direcao com pessoa antes de multiplicar",
+    "variar fundo nao e variar familia de composicao",
+    "fotografia IA precisa de rotulo e revisao de seguranca do trabalho"
+   ],
+   "reutilizaveis": [
+    "motor de render local",
+    "contrato de marca e claims",
+    "manifesto de entregas",
+    "teste funcional de site local",
+    "ficha de antirreferencias",
+    "matriz de prova de qualidade por frente"
+   ],
+   "limitacoes_reproducao": [
+    "depende de Flow autenticado",
+    "depende do ambiente de skills do usuario",
+    "regras regulatorias especificas do tema",
+    "gosto e decisao humana",
+    "projeto inacabado"
+   ],
+   "evidencias": [
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CLAUDE.md",
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/CONTROLE",
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab/FRENTES",
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/00_AUDITORIA/LEIA.md",
+    "H:/Meu Drive/@NEWW/@VISTTO/FLEX ON - Growth Pitch Lab R02/WORK_R03/00_curadoria",
+    "C:/Users/USUARIO/Downloads/FLEX_ON_Prompt_Retomada_R03.md",
+    "C:/Users/USUARIO/.claude/projects/H--Meu-Drive--NEWW--VISTTO-FLEX-ON---Growth-Pitch-Lab",
+    "C:/Users/USUARIO/.claude/projects/H--Meu-Drive--NEWW---M--JOBS-IMA-Proposta-Heitor-R01 (trecho R02/R03)"
+   ],
+   "lacunas": [
+    "videos, PDFs, imagens e site nao inspecionados",
+    "PDF de estrategia e minuta nao lidos",
+    "autoria dos pacotes de brief",
+    "licenca de trilha e termos do Flow",
+    "parte Ima da sessao nao analisada",
+    "estado posterior ao retrato"
+   ],
+   "confidencial": true
+  }
+ ]
+}
